@@ -67,7 +67,7 @@ def check(d):
         sys.exit(f"[{d['slug']}] isi terlalu tipis: {words} kata (min 600)")
     if d["body_html"].count("<h2") < 3:
         sys.exit(f"[{d['slug']}] minimal 3 subjudul <h2>")
-    if not re.search(r'href=["\']/(layanan/|pbg-kota-bogor|slf-kota-bogor|harga-pbg-kota-bogor|cara-mengurus)', d["body_html"] + d["cta"]["service_link"]):
+    if not re.search(r'href=["\']/(layanan/|pbg-kota-bogor|slf-kota-bogor|pbg-slf-kabupaten-bogor|harga-pbg-kota-bogor|cara-mengurus)', d["body_html"] + d["cta"]["service_link"]):
         sys.exit(f"[{d['slug']}] wajib ada tautan ke halaman layanan")
     return words
 
