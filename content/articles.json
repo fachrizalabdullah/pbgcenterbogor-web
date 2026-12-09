@@ -40,5 +40,23 @@
   "title": "Memilih konsultan SLF di Kota Bogor: apa yang perlu ada dalam penawaran?",
   "cluster": "harga-slf",
   "date": "2026-12-04"
+ },
+ {
+  "slug": "pbg-renovasi-dan-tambah-lantai-di-kota-bogor",
+  "title": "PBG Renovasi dan Tambah Lantai di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "date": "2026-12-09"
+ },
+ {
+  "slug": "slf-hotel-panduan-lengkap-untuk-pengelola",
+  "title": "SLF Hotel: Panduan Lengkap untuk Pengelola",
+  "cluster": "slf-hotel",
+  "date": "2026-12-09"
+ },
+ {
+  "slug": "slf-rumah-sakit-dan-persyaratan-teknis-bangunan-kemenkes",
+  "title": "SLF Rumah Sakit dan Persyaratan Teknis Bangunan dari Kemenkes",
+  "cluster": "slf-rumah-sakit",
+  "date": "2026-12-09"
  }
 ]

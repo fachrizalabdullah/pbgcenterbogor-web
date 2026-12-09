@@ -165,7 +165,8 @@
   "title": "PBG Renovasi dan Tambah Lantai di Kota Bogor",
   "cluster": "pbg-bogor",
   "service_link": "/pbg-kota-bogor",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-09"
  },
  {
   "slug": "pbg-perubahan-fungsi-rumah-jadi-tempat-usaha",
@@ -284,7 +285,8 @@
   "title": "SLF Hotel: Panduan Lengkap untuk Pengelola",
   "cluster": "slf-hotel",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-09"
  },
  {
   "slug": "slf-hotel-di-kota-bogor-persiapan-dokumen",
@@ -375,7 +377,8 @@
   "title": "SLF Rumah Sakit dan Persyaratan Teknis Bangunan dari Kemenkes",
   "cluster": "slf-rumah-sakit",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-09"
  },
  {
   "slug": "pemeriksaan-proteksi-kebakaran-pada-slf-rumah-sakit",
