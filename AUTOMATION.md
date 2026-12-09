@@ -11,7 +11,7 @@ Brand: PBG Center Bogor, konsultan swasta jasa PBG & SLF untuk seluruh Bogor: Ko
 ## Memilih judul
 - Ambil judul berstatus `planned` dari `plan/titles.json`, bergiliran antar `cluster` (slf-bogor, pbg-bogor, pbg-kab-bogor, slf-kab-bogor, slf-hotel, slf-rumah-sakit, slf-bangunan-gedung, harga-pbg, harga-slf, umum-bogor). Usahakan tiap proses memuat minimal 1 artikel Kabupaten Bogor.
 - Lewati judul yang topiknya sudah dibahas artikel lain di `content/articles.json` (hindari kanibalisasi). Tandai `skipped` dengan alasan.
-- Jika judul `planned` tersisa < 15, tambahkan 100 judul baru yang benar-benar berbeda (kecamatan Kota/Kabupaten Bogor, fungsi bangunan, tahap proses). Target total sekitar 1000. Jangan memaksakan judul yang mirip.
+- Daftar sudah berisi 1000 judul (target tercapai, Des 2026). Jangan menambah judul baru otomatis; tambah hanya jika pemilik meminta. Judul yang dilewati karena mirip tetap ditandai `skipped`.
 
 ## Menulis
 - Bahasa Indonesia yang wajar dan jelas, 650-1100 kata, minimal 3 `<h2>`, contoh kasus nyata yang masuk akal, FAQ bila relevan.

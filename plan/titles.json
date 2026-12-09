@@ -1401,5 +1401,5605 @@
   "cluster": "umum-bogor",
   "service_link": "/pbg-kota-bogor",
   "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-di-kawasan-perumahan-babakan-madang",
+  "title": "PBG Rumah di Kawasan Perumahan, Babakan Madang",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-vila-dan-rumah-peristirahatan-di-babakan-madang",
+  "title": "PBG Vila dan Rumah Peristirahatan di Babakan Madang",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-vila-dan-rumah-peristirahatan-di-babakan-madang",
+  "title": "SLF Vila dan Rumah Peristirahatan di Babakan Madang",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-usaha-dekat-kawasan-wisata-babakan-madang",
+  "title": "PBG Bangunan Usaha dekat Kawasan Wisata, Babakan Madang",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-dekat-stasiun-bojonggede",
+  "title": "PBG Rumah dekat Stasiun, Bojonggede",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-kontrakan-petak-di-bojonggede",
+  "title": "PBG Rumah Kontrakan Petak di Bojonggede",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-ruko-di-jalan-utama-bojonggede",
+  "title": "PBG Ruko di Jalan Utama, Bojonggede",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-di-jalur-bogorsukabumi-caringin",
+  "title": "PBG Rumah di Jalur Bogor–Sukabumi, Caringin",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-gudang-di-jalur-sukabumi-caringin",
+  "title": "PBG Gudang di Jalur Sukabumi, Caringin",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gudang-di-jalur-sukabumi-caringin",
+  "title": "SLF Gudang di Jalur Sukabumi, Caringin",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-vila-di-lereng-gunung-salak-caringin",
+  "title": "PBG Vila di Lereng Gunung Salak, Caringin",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-vila-di-lereng-gunung-salak-caringin",
+  "title": "SLF Vila di Lereng Gunung Salak, Caringin",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-di-wilayah-timur-kabupaten-bogor-cariu",
+  "title": "PBG Rumah di Wilayah Timur Kabupaten Bogor, Cariu",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-pertanian-dan-gudang-hasil-panen-di-cariu",
+  "title": "PBG Bangunan Pertanian dan Gudang Hasil Panen di Cariu",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-bangunan-pertanian-dan-gudang-hasil-panen-di-cariu",
+  "title": "SLF Bangunan Pertanian dan Gudang Hasil Panen di Cariu",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-usaha-di-pusat-kecamatan-cariu",
+  "title": "PBG Bangunan Usaha di Pusat Kecamatan, Cariu",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-kos-dekat-kampus-ciampea",
+  "title": "PBG Rumah Kos dekat Kampus, Ciampea",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-ruko-di-jalan-raya-ciampea-ciampea",
+  "title": "PBG Ruko di Jalan Raya Ciampea, Ciampea",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-sekolah-dan-madrasah-di-ciampea",
+  "title": "PBG Sekolah dan Madrasah di Ciampea",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-sekolah-dan-madrasah-di-ciampea",
+  "title": "SLF Sekolah dan Madrasah di Ciampea",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-ruko-di-simpang-ciawi-ciawi",
+  "title": "PBG Ruko di Simpang Ciawi, Ciawi",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-makan-di-jalur-puncak-ciawi",
+  "title": "PBG Rumah Makan di Jalur Puncak, Ciawi",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-rumah-makan-di-jalur-puncak-ciawi",
+  "title": "SLF Rumah Makan di Jalur Puncak, Ciawi",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-gudang-dekat-gerbang-tol-ciawi",
+  "title": "PBG Gudang dekat Gerbang Tol, Ciawi",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gudang-dekat-gerbang-tol-ciawi",
+  "title": "SLF Gudang dekat Gerbang Tol, Ciawi",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-perkantoran-di-cibinong",
+  "title": "PBG Perkantoran di Cibinong",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-perkantoran-di-cibinong",
+  "title": "SLF Perkantoran di Cibinong",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-di-perumahan-baru-cibinong",
+  "title": "PBG Rumah di Perumahan Baru, Cibinong",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-gudang-dan-bengkel-di-cibinong",
+  "title": "PBG Gudang dan Bengkel di Cibinong",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gudang-dan-bengkel-di-cibinong",
+  "title": "SLF Gudang dan Bengkel di Cibinong",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-tinggal-di-cibungbulang",
+  "title": "PBG Rumah Tinggal di Cibungbulang",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-usaha-kecil-di-cibungbulang",
+  "title": "PBG Bangunan Usaha Kecil di Cibungbulang",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-tempat-ibadah-di-cibungbulang",
+  "title": "PBG Tempat Ibadah di Cibungbulang",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-pabrik-air-minum-dan-industri-di-cigombong",
+  "title": "PBG Pabrik Air Minum dan Industri di Cigombong",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-pabrik-air-minum-dan-industri-di-cigombong",
+  "title": "SLF Pabrik Air Minum dan Industri di Cigombong",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-di-dekat-jalur-tol-bocimi-cigombong",
+  "title": "PBG Rumah di dekat Jalur Tol Bocimi, Cigombong",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-vila-dan-penginapan-di-cigombong",
+  "title": "PBG Vila dan Penginapan di Cigombong",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-vila-dan-penginapan-di-cigombong",
+  "title": "SLF Vila dan Penginapan di Cigombong",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-tinggal-di-wilayah-barat-cigudeg",
+  "title": "PBG Rumah Tinggal di Wilayah Barat, Cigudeg",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-usaha-di-pusat-kecamatan-cigudeg",
+  "title": "PBG Bangunan Usaha di Pusat Kecamatan, Cigudeg",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-sekolah-dan-pesantren-di-cigudeg",
+  "title": "PBG Sekolah dan Pesantren di Cigudeg",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-sekolah-dan-pesantren-di-cigudeg",
+  "title": "SLF Sekolah dan Pesantren di Cigudeg",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-vila-dan-penginapan-di-cijeruk",
+  "title": "PBG Vila dan Penginapan di Cijeruk",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-vila-dan-penginapan-di-cijeruk",
+  "title": "SLF Vila dan Penginapan di Cijeruk",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-di-kaki-gunung-salak-cijeruk",
+  "title": "PBG Rumah di Kaki Gunung Salak, Cijeruk",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-kafe-dengan-pemandangan-alam-di-cijeruk",
+  "title": "PBG Kafe dengan Pemandangan Alam di Cijeruk",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-kafe-dengan-pemandangan-alam-di-cijeruk",
+  "title": "SLF Kafe dengan Pemandangan Alam di Cijeruk",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-perumahan-skala-besar-di-cileungsi",
+  "title": "PBG Perumahan Skala Besar di Cileungsi",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-ruko-di-kawasan-komersial-cileungsi",
+  "title": "PBG Ruko di Kawasan Komersial, Cileungsi",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bengkel-dan-workshop-di-cileungsi",
+  "title": "PBG Bengkel dan Workshop di Cileungsi",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-bengkel-dan-workshop-di-cileungsi",
+  "title": "SLF Bengkel dan Workshop di Cileungsi",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-kontrakan-di-ciomas",
+  "title": "PBG Rumah Kontrakan di Ciomas",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-ruko-dan-toko-di-ciomas",
+  "title": "PBG Ruko dan Toko di Ciomas",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-sekolah-swasta-di-ciomas",
+  "title": "PBG Sekolah Swasta di Ciomas",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-sekolah-swasta-di-ciomas",
+  "title": "SLF Sekolah Swasta di Ciomas",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-vila-yang-disewakan-di-cisarua",
+  "title": "PBG Vila yang Disewakan di Cisarua",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-vila-yang-disewakan-di-cisarua",
+  "title": "SLF Vila yang Disewakan di Cisarua",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-hotel-dan-penginapan-di-cisarua",
+  "title": "PBG Hotel dan Penginapan di Cisarua",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-hotel-dan-penginapan-di-cisarua",
+  "title": "SLF Hotel dan Penginapan di Cisarua",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-restoran-di-jalur-puncak-cisarua",
+  "title": "PBG Restoran di Jalur Puncak, Cisarua",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-restoran-di-jalur-puncak-cisarua",
+  "title": "SLF Restoran di Jalur Puncak, Cisarua",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-tinggal-di-ciseeng",
+  "title": "PBG Rumah Tinggal di Ciseeng",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-usaha-di-jalan-parungciseeng-ciseeng",
+  "title": "PBG Bangunan Usaha di Jalan Parung–Ciseeng, Ciseeng",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-tempat-ibadah-dan-majelis-taklim-di-ciseeng",
+  "title": "PBG Tempat Ibadah dan Majelis Taklim di Ciseeng",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-karyawan-dan-kontrakan-di-citeureup",
+  "title": "PBG Rumah Karyawan dan Kontrakan di Citeureup",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-gudang-di-citeureup",
+  "title": "PBG Gudang di Citeureup",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gudang-di-citeureup",
+  "title": "SLF Gudang di Citeureup",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-ruko-dan-minimarket-di-citeureup",
+  "title": "PBG Ruko dan Minimarket di Citeureup",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-ruko-dekat-kampus-ipb-dramaga",
+  "title": "PBG Ruko dekat Kampus IPB, Dramaga",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-kafe-dan-tempat-makan-mahasiswa-di-dramaga",
+  "title": "PBG Kafe dan Tempat Makan Mahasiswa di Dramaga",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-kafe-dan-tempat-makan-mahasiswa-di-dramaga",
+  "title": "SLF Kafe dan Tempat Makan Mahasiswa di Dramaga",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-asrama-dan-rumah-kos-eksklusif-di-dramaga",
+  "title": "PBG Asrama dan Rumah Kos Eksklusif di Dramaga",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-asrama-dan-rumah-kos-eksklusif-di-dramaga",
+  "title": "SLF Asrama dan Rumah Kos Eksklusif di Dramaga",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-perumahan-di-gunung-putri",
+  "title": "PBG Perumahan di Gunung Putri",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-ruko-dan-rumah-usaha-di-gunung-putri",
+  "title": "PBG Ruko dan Rumah Usaha di Gunung Putri",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-kantor-kawasan-industri-gunung-putri",
+  "title": "PBG Bangunan Kantor Kawasan Industri, Gunung Putri",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-bangunan-kantor-kawasan-industri-gunung-putri",
+  "title": "SLF Bangunan Kantor Kawasan Industri, Gunung Putri",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-tinggal-dekat-perbatasan-tangerang-selatan-gunung-sindur",
+  "title": "PBG Rumah Tinggal dekat Perbatasan Tangerang Selatan, Gunung Sindur",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-pabrik-skala-kecil-di-gunung-sindur",
+  "title": "PBG Pabrik Skala Kecil di Gunung Sindur",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-pabrik-skala-kecil-di-gunung-sindur",
+  "title": "SLF Pabrik Skala Kecil di Gunung Sindur",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-sekolah-dan-pesantren-di-gunung-sindur",
+  "title": "PBG Sekolah dan Pesantren di Gunung Sindur",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-sekolah-dan-pesantren-di-gunung-sindur",
+  "title": "SLF Sekolah dan Pesantren di Gunung Sindur",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-tinggal-di-jasinga",
+  "title": "PBG Rumah Tinggal di Jasinga",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-usaha-di-pusat-kecamatan-jasinga",
+  "title": "PBG Bangunan Usaha di Pusat Kecamatan, Jasinga",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-pertanian-di-jasinga",
+  "title": "PBG Bangunan Pertanian di Jasinga",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-perumahan-baru-di-jonggol",
+  "title": "PBG Perumahan Baru di Jonggol",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-ruko-di-jonggol",
+  "title": "PBG Ruko di Jonggol",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-gudang-dan-pergudangan-di-jonggol",
+  "title": "PBG Gudang dan Pergudangan di Jonggol",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gudang-dan-pergudangan-di-jonggol",
+  "title": "SLF Gudang dan Pergudangan di Jonggol",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-di-kawasan-perumahan-kemang",
+  "title": "PBG Rumah di Kawasan Perumahan, Kemang",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-ruko-di-jalan-raya-parung-kemang",
+  "title": "PBG Ruko di Jalan Raya Parung, Kemang",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-usaha-keluarga-di-kemang",
+  "title": "PBG Bangunan Usaha Keluarga di Kemang",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-gudang-dan-pergudangan-di-klapanunggal",
+  "title": "PBG Gudang dan Pergudangan di Klapanunggal",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gudang-dan-pergudangan-di-klapanunggal",
+  "title": "SLF Gudang dan Pergudangan di Klapanunggal",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-pabrik-di-klapanunggal",
+  "title": "PBG Pabrik di Klapanunggal",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-pabrik-di-klapanunggal",
+  "title": "SLF Pabrik di Klapanunggal",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-perumahan-karyawan-di-klapanunggal",
+  "title": "PBG Perumahan Karyawan di Klapanunggal",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-ruko-di-pusat-kecamatan-leuwiliang",
+  "title": "PBG Ruko di Pusat Kecamatan, Leuwiliang",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-klinik-dan-apotek-di-leuwiliang",
+  "title": "PBG Klinik dan Apotek di Leuwiliang",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-klinik-dan-apotek-di-leuwiliang",
+  "title": "SLF Klinik dan Apotek di Leuwiliang",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-sekolah-di-leuwiliang",
+  "title": "PBG Sekolah di Leuwiliang",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-sekolah-di-leuwiliang",
+  "title": "SLF Sekolah di Leuwiliang",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-tinggal-di-leuwisadeng",
+  "title": "PBG Rumah Tinggal di Leuwisadeng",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-usaha-kecil-di-leuwisadeng",
+  "title": "PBG Bangunan Usaha Kecil di Leuwisadeng",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-tempat-ibadah-di-leuwisadeng",
+  "title": "PBG Tempat Ibadah di Leuwisadeng",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-vila-di-megamendung",
+  "title": "PBG Vila di Megamendung",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-vila-di-megamendung",
+  "title": "SLF Vila di Megamendung",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-kafe-dan-restoran-di-megamendung",
+  "title": "PBG Kafe dan Restoran di Megamendung",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-kafe-dan-restoran-di-megamendung",
+  "title": "SLF Kafe dan Restoran di Megamendung",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-glamping-dan-penginapan-alam-di-megamendung",
+  "title": "PBG Glamping dan Penginapan Alam di Megamendung",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-tinggal-di-nanggung",
+  "title": "PBG Rumah Tinggal di Nanggung",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-penunjang-wisata-alam-di-nanggung",
+  "title": "PBG Bangunan Penunjang Wisata Alam di Nanggung",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-sekolah-di-nanggung",
+  "title": "PBG Sekolah di Nanggung",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-sekolah-di-nanggung",
+  "title": "SLF Sekolah di Nanggung",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-penginapan-dekat-wisata-curug-pamijahan",
+  "title": "PBG Penginapan dekat Wisata Curug, Pamijahan",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-penginapan-dekat-wisata-curug-pamijahan",
+  "title": "SLF Penginapan dekat Wisata Curug, Pamijahan",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-tinggal-di-pamijahan",
+  "title": "PBG Rumah Tinggal di Pamijahan",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-usaha-wisata-di-pamijahan",
+  "title": "PBG Bangunan Usaha Wisata di Pamijahan",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-tinggal-di-parung",
+  "title": "PBG Rumah Tinggal di Parung",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-pertokoan-di-pasar-parung-parung",
+  "title": "PBG Pertokoan di Pasar Parung, Parung",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-gudang-di-parung",
+  "title": "PBG Gudang di Parung",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gudang-di-parung",
+  "title": "SLF Gudang di Parung",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-di-perumahan-dekat-stasiun-parung-panjang",
+  "title": "PBG Rumah di Perumahan dekat Stasiun, Parung Panjang",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-ruko-di-parung-panjang",
+  "title": "PBG Ruko di Parung Panjang",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-gudang-material-di-parung-panjang",
+  "title": "PBG Gudang Material di Parung Panjang",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gudang-material-di-parung-panjang",
+  "title": "SLF Gudang Material di Parung Panjang",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-tinggal-di-rancabungur",
+  "title": "PBG Rumah Tinggal di Rancabungur",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-usaha-kecil-di-rancabungur",
+  "title": "PBG Bangunan Usaha Kecil di Rancabungur",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-kandang-dan-bangunan-peternakan-di-rancabungur",
+  "title": "PBG Kandang dan Bangunan Peternakan di Rancabungur",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-tinggal-di-rumpin",
+  "title": "PBG Rumah Tinggal di Rumpin",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-usaha-di-rumpin",
+  "title": "PBG Bangunan Usaha di Rumpin",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-gudang-di-rumpin",
+  "title": "PBG Gudang di Rumpin",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gudang-di-rumpin",
+  "title": "SLF Gudang di Rumpin",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-tinggal-di-sukajaya",
+  "title": "PBG Rumah Tinggal di Sukajaya",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-sekolah-di-sukajaya",
+  "title": "PBG Sekolah di Sukajaya",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-sekolah-di-sukajaya",
+  "title": "SLF Sekolah di Sukajaya",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-tempat-ibadah-di-sukajaya",
+  "title": "PBG Tempat Ibadah di Sukajaya",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-tinggal-di-sukamakmur",
+  "title": "PBG Rumah Tinggal di Sukamakmur",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-penginapan-wisata-alam-di-sukamakmur",
+  "title": "PBG Penginapan Wisata Alam di Sukamakmur",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-penginapan-wisata-alam-di-sukamakmur",
+  "title": "SLF Penginapan Wisata Alam di Sukamakmur",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-pertanian-di-sukamakmur",
+  "title": "PBG Bangunan Pertanian di Sukamakmur",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-di-perumahan-sukaraja",
+  "title": "PBG Rumah di Perumahan, Sukaraja",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-ruko-di-jalan-raya-sukaraja-sukaraja",
+  "title": "PBG Ruko di Jalan Raya Sukaraja, Sukaraja",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-klinik-di-sukaraja",
+  "title": "PBG Klinik di Sukaraja",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-klinik-di-sukaraja",
+  "title": "SLF Klinik di Sukaraja",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-tinggal-di-tajurhalang",
+  "title": "PBG Rumah Tinggal di Tajurhalang",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-ruko-di-tajurhalang",
+  "title": "PBG Ruko di Tajurhalang",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-sekolah-di-tajurhalang",
+  "title": "PBG Sekolah di Tajurhalang",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-sekolah-di-tajurhalang",
+  "title": "SLF Sekolah di Tajurhalang",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-vila-dan-penginapan-di-tamansari",
+  "title": "PBG Vila dan Penginapan di Tamansari",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-vila-dan-penginapan-di-tamansari",
+  "title": "SLF Vila dan Penginapan di Tamansari",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-tinggal-di-tamansari",
+  "title": "PBG Rumah Tinggal di Tamansari",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-kafe-dan-tempat-wisata-di-tamansari",
+  "title": "PBG Kafe dan Tempat Wisata di Tamansari",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-kafe-dan-tempat-wisata-di-tamansari",
+  "title": "SLF Kafe dan Tempat Wisata di Tamansari",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-tinggal-di-tanjungsari",
+  "title": "PBG Rumah Tinggal di Tanjungsari",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-pertanian-di-tanjungsari",
+  "title": "PBG Bangunan Pertanian di Tanjungsari",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-penginapan-wisata-alam-di-tanjungsari",
+  "title": "PBG Penginapan Wisata Alam di Tanjungsari",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-penginapan-wisata-alam-di-tanjungsari",
+  "title": "SLF Penginapan Wisata Alam di Tanjungsari",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-dekat-perbatasan-tangerang-tenjo",
+  "title": "PBG Rumah dekat Perbatasan Tangerang, Tenjo",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-gudang-di-tenjo",
+  "title": "PBG Gudang di Tenjo",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gudang-di-tenjo",
+  "title": "SLF Gudang di Tenjo",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-usaha-di-tenjo",
+  "title": "PBG Bangunan Usaha di Tenjo",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-tinggal-di-tenjolaya",
+  "title": "PBG Rumah Tinggal di Tenjolaya",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-penginapan-dekat-kawasan-wisata-gunung-salak-tenjolaya",
+  "title": "PBG Penginapan dekat Kawasan Wisata Gunung Salak, Tenjolaya",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-penginapan-dekat-kawasan-wisata-gunung-salak-tenjolaya",
+  "title": "SLF Penginapan dekat Kawasan Wisata Gunung Salak, Tenjolaya",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-usaha-kecil-di-tenjolaya",
+  "title": "PBG Bangunan Usaha Kecil di Tenjolaya",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "alur-pengajuan-pbg-di-kabupaten-bogor-dari-awal-sampai-terbit",
+  "title": "Alur Pengajuan PBG di Kabupaten Bogor dari Awal sampai Terbit",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "dokumen-tanah-yang-diterima-untuk-pbg-di-kabupaten-bogor",
+  "title": "Dokumen Tanah yang Diterima untuk PBG di Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-di-kabupaten-bogor-untuk-tanah-girik-dan-letter-c",
+  "title": "PBG di Kabupaten Bogor untuk Tanah Girik dan Letter C",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-perumahan-untuk-pengembang-kecil-di-kabupaten-bogor",
+  "title": "PBG Perumahan untuk Pengembang Kecil di Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-contoh-dan-kantor-pemasaran-perumahan",
+  "title": "PBG Rumah Contoh dan Kantor Pemasaran Perumahan",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-di-kawasan-resapan-air-kabupaten-bogor",
+  "title": "PBG Bangunan di Kawasan Resapan Air Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-di-zona-hijau-dan-lahan-pertanian-kabupaten-bogor",
+  "title": "PBG di Zona Hijau dan Lahan Pertanian Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-di-dekat-sungai-cisadane-dan-ciliwung",
+  "title": "PBG Bangunan di Dekat Sungai Cisadane dan Ciliwung",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-di-pinggir-jalan-nasional-kabupaten-bogor",
+  "title": "PBG Bangunan di Pinggir Jalan Nasional Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-tambah-lantai-rumah-di-kabupaten-bogor",
+  "title": "PBG Tambah Lantai Rumah di Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-usaha-mikro-di-kabupaten-bogor",
+  "title": "PBG Bangunan Usaha Mikro di Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bengkel-dan-cucian-mobil-di-kabupaten-bogor",
+  "title": "PBG Bengkel dan Cucian Mobil di Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-minimarket-di-kabupaten-bogor",
+  "title": "PBG Minimarket di Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-spbu-dan-pom-mini-di-kabupaten-bogor",
+  "title": "PBG SPBU dan Pom Mini di Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-tower-telekomunikasi-di-kabupaten-bogor",
+  "title": "PBG Tower Telekomunikasi di Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-pesantren-dan-asrama-santri-di-kabupaten-bogor",
+  "title": "PBG Pesantren dan Asrama Santri di Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-masjid-dan-musala-di-kabupaten-bogor",
+  "title": "PBG Masjid dan Musala di Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-gereja-di-kabupaten-bogor",
+  "title": "PBG Gereja di Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-gedung-serbaguna-dan-gedung-pertemuan-di-kabupaten-bogor",
+  "title": "PBG Gedung Serbaguna dan Gedung Pertemuan di Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-sekolah-swasta-di-kabupaten-bogor",
+  "title": "PBG Sekolah Swasta di Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-sakit-dan-klinik-utama-di-kabupaten-bogor",
+  "title": "PBG Rumah Sakit dan Klinik Utama di Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-apotek-dan-praktik-dokter-di-kabupaten-bogor",
+  "title": "PBG Apotek dan Praktik Dokter di Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-hotel-dan-resort-di-kabupaten-bogor",
+  "title": "PBG Hotel dan Resort di Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-restoran-besar-di-jalur-wisata-kabupaten-bogor",
+  "title": "PBG Restoran Besar di Jalur Wisata Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-pabrik-di-kawasan-industri-kabupaten-bogor",
+  "title": "PBG Pabrik di Kawasan Industri Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-gudang-berpendingin-di-kabupaten-bogor",
+  "title": "PBG Gudang Berpendingin di Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-kolam-renang-dan-fasilitas-olahraga-di-kabupaten-bogor",
+  "title": "PBG Kolam Renang dan Fasilitas Olahraga di Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-wisata-alam-dan-wahana-di-kabupaten-bogor",
+  "title": "PBG Bangunan Wisata Alam dan Wahana di Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-semi-permanen-di-kabupaten-bogor",
+  "title": "PBG Bangunan Semi Permanen di Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-pagar-dan-tembok-penahan-tanah-di-kabupaten-bogor",
+  "title": "PBG Pagar dan Tembok Penahan Tanah di Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "revisi-gambar-pbg-yang-sering-diminta-di-kabupaten-bogor",
+  "title": "Revisi Gambar PBG yang Sering Diminta di Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "status-permohonan-pbg-kabupaten-bogor-yang-lama-tidak-bergerak",
+  "title": "Status Permohonan PBG Kabupaten Bogor yang Lama Tidak Bergerak",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "retribusi-pbg-kabupaten-bogor-untuk-bangunan-usaha",
+  "title": "Retribusi PBG Kabupaten Bogor untuk Bangunan Usaha",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "retribusi-pbg-kabupaten-bogor-untuk-rumah-tinggal",
+  "title": "Retribusi PBG Kabupaten Bogor untuk Rumah Tinggal",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pemutihan-bangunan-lama-di-kabupaten-bogor-jalurnya-lewat-pbg",
+  "title": "Pemutihan Bangunan Lama di Kabupaten Bogor: Jalurnya Lewat PBG",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "imb-lama-kabupaten-bogor-masih-berlaku-atau-perlu-pbg",
+  "title": "IMB Lama Kabupaten Bogor: Masih Berlaku atau Perlu PBG",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "bangunan-warisan-tanpa-imb-di-kabupaten-bogor",
+  "title": "Bangunan Warisan Tanpa IMB di Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-untuk-bangunan-di-lahan-bekas-perkebunan-kabupaten-bogor",
+  "title": "PBG untuk Bangunan di Lahan Bekas Perkebunan Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "sanksi-membangun-tanpa-pbg-di-kabupaten-bogor",
+  "title": "Sanksi Membangun Tanpa PBG di Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "penertiban-bangunan-liar-di-kabupaten-bogor-dan-cara-menghindarinya",
+  "title": "Penertiban Bangunan Liar di Kabupaten Bogor dan Cara Menghindarinya",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "tata-ruang-kabupaten-bogor-dan-pengaruhnya-pada-pbg",
+  "title": "Tata Ruang Kabupaten Bogor dan Pengaruhnya pada PBG",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-untuk-usaha-homestay-di-desa-wisata-kabupaten-bogor",
+  "title": "PBG untuk Usaha Homestay di Desa Wisata Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-panggung-dan-rumah-kayu-di-kabupaten-bogor",
+  "title": "PBG Rumah Panggung dan Rumah Kayu di Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-di-daerah-rawan-longsor-kabupaten-bogor",
+  "title": "PBG Bangunan di Daerah Rawan Longsor Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "alur-pengajuan-slf-di-kabupaten-bogor",
+  "title": "Alur Pengajuan SLF di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-bangunan-lama-di-kabupaten-bogor-yang-belum-pernah-diperiksa",
+  "title": "SLF Bangunan Lama di Kabupaten Bogor yang Belum Pernah Diperiksa",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-ruko-dua-lantai-di-kabupaten-bogor",
+  "title": "SLF Ruko Dua Lantai di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-minimarket-di-kabupaten-bogor",
+  "title": "SLF Minimarket di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gedung-kantor-di-cibinong",
+  "title": "SLF Gedung Kantor di Cibinong",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-pesantren-dan-asrama-di-kabupaten-bogor",
+  "title": "SLF Pesantren dan Asrama di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-masjid-besar-di-kabupaten-bogor",
+  "title": "SLF Masjid Besar di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gedung-olahraga-dan-gor-di-kabupaten-bogor",
+  "title": "SLF Gedung Olahraga dan GOR di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-kolam-renang-umum-di-kabupaten-bogor",
+  "title": "SLF Kolam Renang Umum di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-bangunan-wahana-wisata-alam-di-kabupaten-bogor",
+  "title": "SLF Bangunan Wahana Wisata Alam di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-cold-storage-di-kabupaten-bogor",
+  "title": "SLF Cold Storage di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-pergudangan-sewa-di-kabupaten-bogor",
+  "title": "SLF Pergudangan Sewa di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-pabrik-makanan-dan-minuman-di-kabupaten-bogor",
+  "title": "SLF Pabrik Makanan dan Minuman di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-pabrik-garmen-di-kabupaten-bogor",
+  "title": "SLF Pabrik Garmen di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gedung-parkir-di-kabupaten-bogor",
+  "title": "SLF Gedung Parkir di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-bangunan-kantor-pemasaran-perumahan",
+  "title": "SLF Bangunan Kantor Pemasaran Perumahan",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-rumah-susun-sewa-di-kabupaten-bogor",
+  "title": "SLF Rumah Susun Sewa di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-apotek-dan-klinik-kecil-di-kabupaten-bogor",
+  "title": "SLF Apotek dan Klinik Kecil di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-laboratorium-klinik-di-kabupaten-bogor",
+  "title": "SLF Laboratorium Klinik di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gedung-kampus-swasta-di-kabupaten-bogor",
+  "title": "SLF Gedung Kampus Swasta di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-bangunan-pertemuan-di-kawasan-sentul",
+  "title": "SLF Bangunan Pertemuan di Kawasan Sentul",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-hotel-bintang-di-kawasan-puncak",
+  "title": "SLF Hotel Bintang di Kawasan Puncak",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-bangunan-setelah-kebakaran-di-kabupaten-bogor",
+  "title": "SLF Bangunan Setelah Kebakaran di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-bangunan-setelah-gempa-atau-longsor-di-kabupaten-bogor",
+  "title": "SLF Bangunan Setelah Gempa atau Longsor di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "perpanjangan-slf-pabrik-di-kabupaten-bogor",
+  "title": "Perpanjangan SLF Pabrik di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "perpanjangan-slf-gudang-di-kabupaten-bogor",
+  "title": "Perpanjangan SLF Gudang di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "perpanjangan-slf-hotel-di-kawasan-puncak",
+  "title": "Perpanjangan SLF Hotel di Kawasan Puncak",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-struktur-untuk-slf-bangunan-industri-di-kabupaten-bogor",
+  "title": "Pemeriksaan Struktur untuk SLF Bangunan Industri di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-listrik-untuk-slf-pabrik-di-kabupaten-bogor",
+  "title": "Pemeriksaan Listrik untuk SLF Pabrik di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-air-limbah-untuk-slf-pabrik-di-kabupaten-bogor",
+  "title": "Pemeriksaan Air Limbah untuk SLF Pabrik di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-dan-izin-lingkungan-untuk-pabrik-di-kabupaten-bogor",
+  "title": "SLF dan Izin Lingkungan untuk Pabrik di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-untuk-syarat-sertifikat-standar-usaha-di-kabupaten-bogor",
+  "title": "SLF untuk Syarat Sertifikat Standar Usaha di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-bangunan-sewa-yang-dipakai-penyewa-untuk-usaha-di-kabupaten-bogor",
+  "title": "SLF Bangunan Sewa yang Dipakai Penyewa untuk Usaha di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "kesalahan-umum-pengajuan-slf-di-kabupaten-bogor",
+  "title": "Kesalahan Umum Pengajuan SLF di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-ruko-di-kawasan-suryakencana-kecamatan-bogor-tengah",
+  "title": "PBG Ruko di Kawasan Suryakencana, Kecamatan Bogor Tengah",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-ruko-di-kawasan-suryakencana-kecamatan-bogor-tengah",
+  "title": "SLF Ruko di Kawasan Suryakencana, Kecamatan Bogor Tengah",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-usaha-di-pusat-kota-kecamatan-bogor-tengah",
+  "title": "PBG Bangunan Usaha di Pusat Kota, Kecamatan Bogor Tengah",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-bangunan-usaha-di-pusat-kota-kecamatan-bogor-tengah",
+  "title": "SLF Bangunan Usaha di Pusat Kota, Kecamatan Bogor Tengah",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-tua-di-kawasan-bersejarah-kecamatan-bogor-tengah",
+  "title": "PBG Rumah Tua di Kawasan Bersejarah, Kecamatan Bogor Tengah",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-kantor-di-sekitar-kebun-raya-kecamatan-bogor-tengah",
+  "title": "PBG Kantor di Sekitar Kebun Raya, Kecamatan Bogor Tengah",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-kantor-di-sekitar-kebun-raya-kecamatan-bogor-tengah",
+  "title": "SLF Kantor di Sekitar Kebun Raya, Kecamatan Bogor Tengah",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-di-perumahan-kecamatan-bogor-utara",
+  "title": "PBG Rumah di Perumahan, Kecamatan Bogor Utara",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-ruko-di-jalan-pemuda-dan-sekitarnya-kecamatan-bogor-utara",
+  "title": "PBG Ruko di Jalan Pemuda dan Sekitarnya, Kecamatan Bogor Utara",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-ruko-di-jalan-pemuda-dan-sekitarnya-kecamatan-bogor-utara",
+  "title": "SLF Ruko di Jalan Pemuda dan Sekitarnya, Kecamatan Bogor Utara",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-gudang-dan-bengkel-di-kecamatan-bogor-utara",
+  "title": "PBG Gudang dan Bengkel di Kecamatan Bogor Utara",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gudang-dan-bengkel-di-kecamatan-bogor-utara",
+  "title": "SLF Gudang dan Bengkel di Kecamatan Bogor Utara",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-sekolah-di-kecamatan-bogor-utara",
+  "title": "PBG Sekolah di Kecamatan Bogor Utara",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-sekolah-di-kecamatan-bogor-utara",
+  "title": "SLF Sekolah di Kecamatan Bogor Utara",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-di-lahan-berkontur-kecamatan-bogor-selatan",
+  "title": "PBG Rumah di Lahan Berkontur, Kecamatan Bogor Selatan",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-kos-di-kecamatan-bogor-selatan",
+  "title": "PBG Rumah Kos di Kecamatan Bogor Selatan",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-rumah-kos-di-kecamatan-bogor-selatan",
+  "title": "SLF Rumah Kos di Kecamatan Bogor Selatan",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-ruko-di-jalan-raya-batutulis-dan-bondongan-kecamatan-bogor-selatan",
+  "title": "PBG Ruko di Jalan Raya Batutulis dan Bondongan, Kecamatan Bogor Selatan",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-ruko-di-jalan-raya-batutulis-dan-bondongan-kecamatan-bogor-selatan",
+  "title": "SLF Ruko di Jalan Raya Batutulis dan Bondongan, Kecamatan Bogor Selatan",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-makan-di-kecamatan-bogor-selatan",
+  "title": "PBG Rumah Makan di Kecamatan Bogor Selatan",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-rumah-makan-di-kecamatan-bogor-selatan",
+  "title": "SLF Rumah Makan di Kecamatan Bogor Selatan",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-di-kawasan-baranangsiang-dan-tajur-kecamatan-bogor-timur",
+  "title": "PBG Rumah di Kawasan Baranangsiang dan Tajur, Kecamatan Bogor Timur",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-factory-outlet-dan-toko-di-kecamatan-bogor-timur",
+  "title": "PBG Factory Outlet dan Toko di Kecamatan Bogor Timur",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-factory-outlet-dan-toko-di-kecamatan-bogor-timur",
+  "title": "SLF Factory Outlet dan Toko di Kecamatan Bogor Timur",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-hotel-dan-penginapan-di-kecamatan-bogor-timur",
+  "title": "PBG Hotel dan Penginapan di Kecamatan Bogor Timur",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-hotel-dan-penginapan-di-kecamatan-bogor-timur",
+  "title": "SLF Hotel dan Penginapan di Kecamatan Bogor Timur",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-kafe-di-kecamatan-bogor-timur",
+  "title": "PBG Kafe di Kecamatan Bogor Timur",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-kafe-di-kecamatan-bogor-timur",
+  "title": "SLF Kafe di Kecamatan Bogor Timur",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-di-perumahan-kecamatan-bogor-barat",
+  "title": "PBG Rumah di Perumahan, Kecamatan Bogor Barat",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-kos-dekat-kampus-kecamatan-bogor-barat",
+  "title": "PBG Rumah Kos dekat Kampus, Kecamatan Bogor Barat",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-rumah-kos-dekat-kampus-kecamatan-bogor-barat",
+  "title": "SLF Rumah Kos dekat Kampus, Kecamatan Bogor Barat",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-ruko-di-jalan-merdeka-dan-sekitarnya-kecamatan-bogor-barat",
+  "title": "PBG Ruko di Jalan Merdeka dan Sekitarnya, Kecamatan Bogor Barat",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-ruko-di-jalan-merdeka-dan-sekitarnya-kecamatan-bogor-barat",
+  "title": "SLF Ruko di Jalan Merdeka dan Sekitarnya, Kecamatan Bogor Barat",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-klinik-di-kecamatan-bogor-barat",
+  "title": "PBG Klinik di Kecamatan Bogor Barat",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-klinik-di-kecamatan-bogor-barat",
+  "title": "SLF Klinik di Kecamatan Bogor Barat",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-tinggal-di-kecamatan-tanah-sareal",
+  "title": "PBG Rumah Tinggal di Kecamatan Tanah Sareal",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-ruko-di-jalan-kh-sholeh-iskandar-kecamatan-tanah-sareal",
+  "title": "PBG Ruko di Jalan KH Sholeh Iskandar, Kecamatan Tanah Sareal",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-ruko-di-jalan-kh-sholeh-iskandar-kecamatan-tanah-sareal",
+  "title": "SLF Ruko di Jalan KH Sholeh Iskandar, Kecamatan Tanah Sareal",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-gudang-di-kecamatan-tanah-sareal",
+  "title": "PBG Gudang di Kecamatan Tanah Sareal",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gudang-di-kecamatan-tanah-sareal",
+  "title": "SLF Gudang di Kecamatan Tanah Sareal",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-sekolah-di-kecamatan-tanah-sareal",
+  "title": "PBG Sekolah di Kecamatan Tanah Sareal",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-sekolah-di-kecamatan-tanah-sareal",
+  "title": "SLF Sekolah di Kecamatan Tanah Sareal",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "alur-pbg-kota-bogor-di-simbg-langkah-demi-langkah",
+  "title": "Alur PBG Kota Bogor di SIMBG Langkah demi Langkah",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "membuat-akun-simbg-untuk-pengajuan-pbg-kota-bogor",
+  "title": "Membuat Akun SIMBG untuk Pengajuan PBG Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "data-pemohon-yang-harus-benar-saat-mengisi-simbg",
+  "title": "Data Pemohon yang Harus Benar Saat Mengisi SIMBG",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "unggah-dokumen-pbg-di-simbg-format-dan-ukuran-file",
+  "title": "Unggah Dokumen PBG di SIMBG: Format dan Ukuran File",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "arti-status-verifikasi-dokumen-pbg-di-simbg",
+  "title": "Arti Status Verifikasi Dokumen PBG di SIMBG",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "penjadwalan-konsultasi-pbg-dan-cara-menghadirinya",
+  "title": "Penjadwalan Konsultasi PBG dan Cara Menghadirinya",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "catatan-perbaikan-dari-tim-profesi-ahli-dan-cara-membalasnya",
+  "title": "Catatan Perbaikan dari Tim Profesi Ahli dan Cara Membalasnya",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pernyataan-pemenuhan-standar-teknis-dalam-pbg",
+  "title": "Pernyataan Pemenuhan Standar Teknis dalam PBG",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "skrd-pbg-kapan-terbit-dan-cara-membayarnya",
+  "title": "SKRD PBG: Kapan Terbit dan Cara Membayarnya",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "setelah-pbg-terbit-apa-saja-yang-wajib-dilakukan",
+  "title": "Setelah PBG Terbit: Apa Saja yang Wajib Dilakukan",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "inspeksi-saat-pembangunan-setelah-pbg-terbit",
+  "title": "Inspeksi Saat Pembangunan Setelah PBG Terbit",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "papan-pbg-di-lokasi-proyek-perlukah-dipasang",
+  "title": "Papan PBG di Lokasi Proyek: Perlukah Dipasang",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-tumbuh-membangun-bertahap-dengan-satu-pbg",
+  "title": "PBG Rumah Tumbuh: Membangun Bertahap dengan Satu PBG",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-deret-dan-townhouse-di-kota-bogor",
+  "title": "PBG Rumah Deret dan Townhouse di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-toko-tiga-lantai-di-kota-bogor",
+  "title": "PBG Rumah Toko Tiga Lantai di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-kantor-kecil-dan-rumah-kantor-di-kota-bogor",
+  "title": "PBG Kantor Kecil dan Rumah Kantor di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-minimarket-di-kota-bogor",
+  "title": "PBG Minimarket di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-klinik-pratama-di-kota-bogor",
+  "title": "PBG Klinik Pratama di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-apotek-di-kota-bogor",
+  "title": "PBG Apotek di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-sekolah-dan-bimbel-di-kota-bogor",
+  "title": "PBG Sekolah dan Bimbel di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-tempat-ibadah-di-kota-bogor",
+  "title": "PBG Tempat Ibadah di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-hotel-kecil-dan-guest-house-di-kota-bogor",
+  "title": "PBG Hotel Kecil dan Guest House di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-restoran-dan-kafe-di-kota-bogor",
+  "title": "PBG Restoran dan Kafe di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-gudang-di-kota-bogor",
+  "title": "PBG Gudang di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bengkel-motor-dan-mobil-di-kota-bogor",
+  "title": "PBG Bengkel Motor dan Mobil di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-cucian-mobil-dan-motor-di-kota-bogor",
+  "title": "PBG Cucian Mobil dan Motor di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-laundry-kiloan-di-kota-bogor",
+  "title": "PBG Laundry Kiloan di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-kos-eksklusif-di-kota-bogor",
+  "title": "PBG Kos Eksklusif di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-di-kawasan-cagar-budaya-kota-bogor",
+  "title": "PBG Bangunan di Kawasan Cagar Budaya Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-di-sekitar-kebun-raya-bogor",
+  "title": "PBG Bangunan di Sekitar Kebun Raya Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-di-sempadan-sungai-ciliwung-dan-cisadane-kota-bogor",
+  "title": "PBG Bangunan di Sempadan Sungai Ciliwung dan Cisadane Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-di-gang-sempit-kota-bogor",
+  "title": "PBG Rumah di Gang Sempit Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-dengan-basement-di-kota-bogor",
+  "title": "PBG Bangunan dengan Basement di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rooftop-dan-lantai-atap-terbuka",
+  "title": "PBG Rooftop dan Lantai Atap Terbuka",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-kanopi-carport-dan-teras-di-kota-bogor",
+  "title": "PBG Kanopi, Carport, dan Teras di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-pagar-dan-dinding-penahan-tanah-di-kota-bogor",
+  "title": "PBG Pagar dan Dinding Penahan Tanah di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-reklame-dan-papan-nama-usaha-perlukah",
+  "title": "PBG Reklame dan Papan Nama Usaha: Perlukah",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-menara-bts-di-kota-bogor",
+  "title": "PBG Menara BTS di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-untuk-bangunan-milik-yayasan",
+  "title": "PBG untuk Bangunan Milik Yayasan",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-atas-nama-perusahaan-vs-atas-nama-pribadi",
+  "title": "PBG Atas Nama Perusahaan vs Atas Nama Pribadi",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-untuk-bangunan-di-tanah-milik-orang-lain-dengan-izin",
+  "title": "PBG untuk Bangunan di Tanah Milik Orang Lain dengan Izin",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-yang-dibangun-kontraktor-siapa-yang-mengurus",
+  "title": "PBG Bangunan yang Dibangun Kontraktor: Siapa yang Mengurus",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-subsidi-dan-mbr-di-kota-bogor",
+  "title": "PBG Rumah Subsidi dan MBR di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pembongkaran-bangunan-dan-persetujuan-yang-diperlukan",
+  "title": "Pembongkaran Bangunan dan Persetujuan yang Diperlukan",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-pemugaran-bangunan-lama-di-kota-bogor",
+  "title": "PBG Pemugaran Bangunan Lama di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-yang-dipecah-atau-digabung-kavlingnya",
+  "title": "PBG Bangunan yang Dipecah atau Digabung Kavlingnya",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "perubahan-desain-setelah-pbg-terbit-harus-diurus-ulang",
+  "title": "Perubahan Desain Setelah PBG Terbit: Harus Diurus Ulang",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "bangunan-tidak-sesuai-pbg-akibat-dan-cara-memperbaikinya",
+  "title": "Bangunan Tidak Sesuai PBG: Akibat dan Cara Memperbaikinya",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "surat-teguran-bangunan-tanpa-pbg-di-kota-bogor-langkah-yang-tepat",
+  "title": "Surat Teguran Bangunan Tanpa PBG di Kota Bogor: Langkah yang Tepat",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "penyegelan-bangunan-di-kota-bogor-penyebab-dan-jalan-keluar",
+  "title": "Penyegelan Bangunan di Kota Bogor: Penyebab dan Jalan Keluar",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-dan-persetujuan-tetangga-masih-diperlukan-atau-tidak",
+  "title": "PBG dan Persetujuan Tetangga: Masih Diperlukan atau Tidak",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-dan-analisis-dampak-lalu-lintas-untuk-bangunan-usaha",
+  "title": "PBG dan Analisis Dampak Lalu Lintas untuk Bangunan Usaha",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-dan-dokumen-lingkungan-ukl-upl-atau-sppl",
+  "title": "PBG dan Dokumen Lingkungan: UKL-UPL atau SPPL",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-dan-persetujuan-teknis-air-limbah",
+  "title": "PBG dan Persetujuan Teknis Air Limbah",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-hijau-di-kota-bogor",
+  "title": "PBG Bangunan Hijau di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "ketinggian-bangunan-maksimal-di-kota-bogor-dan-pbg",
+  "title": "Ketinggian Bangunan Maksimal di Kota Bogor dan PBG",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "koefisien-dasar-hijau-dan-taman-dalam-gambar-pbg",
+  "title": "Koefisien Dasar Hijau dan Taman dalam Gambar PBG",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "saluran-air-hujan-dan-biopori-dalam-pbg",
+  "title": "Saluran Air Hujan dan Biopori dalam PBG",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-untuk-bangunan-sudut-jalan",
+  "title": "PBG untuk Bangunan Sudut Jalan",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-untuk-bangunan-di-jalan-lingkungan-perumahan",
+  "title": "PBG untuk Bangunan di Jalan Lingkungan Perumahan",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "alur-slf-kota-bogor-di-simbg-langkah-demi-langkah",
+  "title": "Alur SLF Kota Bogor di SIMBG Langkah demi Langkah",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-ruko-yang-disewakan-ke-penyewa-di-kota-bogor",
+  "title": "SLF Ruko yang Disewakan ke Penyewa di Kota Bogor",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-minimarket-di-kota-bogor",
+  "title": "SLF Minimarket di Kota Bogor",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-apotek-di-kota-bogor",
+  "title": "SLF Apotek di Kota Bogor",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-bimbel-dan-lembaga-kursus-di-kota-bogor",
+  "title": "SLF Bimbel dan Lembaga Kursus di Kota Bogor",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gedung-kampus-swasta-di-kota-bogor",
+  "title": "SLF Gedung Kampus Swasta di Kota Bogor",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-pesantren-di-kota-bogor",
+  "title": "SLF Pesantren di Kota Bogor",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-masjid-dan-gedung-ibadah-besar-di-kota-bogor",
+  "title": "SLF Masjid dan Gedung Ibadah Besar di Kota Bogor",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gedung-pertemuan-dan-ballroom-di-kota-bogor",
+  "title": "SLF Gedung Pertemuan dan Ballroom di Kota Bogor",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-factory-outlet-di-kota-bogor",
+  "title": "SLF Factory Outlet di Kota Bogor",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-pusat-kebugaran-dan-gym-di-kota-bogor",
+  "title": "SLF Pusat Kebugaran dan Gym di Kota Bogor",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-kolam-renang-di-kota-bogor",
+  "title": "SLF Kolam Renang di Kota Bogor",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gedung-parkir-di-kota-bogor",
+  "title": "SLF Gedung Parkir di Kota Bogor",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-bengkel-resmi-kendaraan-di-kota-bogor",
+  "title": "SLF Bengkel Resmi Kendaraan di Kota Bogor",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-showroom-mobil-dan-motor-di-kota-bogor",
+  "title": "SLF Showroom Mobil dan Motor di Kota Bogor",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-bangunan-bank-dan-kantor-cabang-di-kota-bogor",
+  "title": "SLF Bangunan Bank dan Kantor Cabang di Kota Bogor",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-coworking-space-di-kota-bogor",
+  "title": "SLF Coworking Space di Kota Bogor",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-daycare-dan-paud-di-kota-bogor",
+  "title": "SLF Daycare dan PAUD di Kota Bogor",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-laboratorium-klinik-di-kota-bogor",
+  "title": "SLF Laboratorium Klinik di Kota Bogor",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-rumah-bersalin-di-kota-bogor",
+  "title": "SLF Rumah Bersalin di Kota Bogor",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-bangunan-cagar-budaya-yang-dipakai-usaha",
+  "title": "SLF Bangunan Cagar Budaya yang Dipakai Usaha",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-rumah-tinggal-kapan-diwajibkan",
+  "title": "SLF Rumah Tinggal: Kapan Diwajibkan",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-bangunan-bertingkat-rendah-di-kota-bogor",
+  "title": "SLF Bangunan Bertingkat Rendah di Kota Bogor",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-setelah-bangunan-berganti-pemilik",
+  "title": "SLF Setelah Bangunan Berganti Pemilik",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-setelah-bangunan-berganti-fungsi",
+  "title": "SLF Setelah Bangunan Berganti Fungsi",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-untuk-bangunan-yang-akan-dijual",
+  "title": "SLF untuk Bangunan yang Akan Dijual",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-untuk-syarat-tender-dan-vendor",
+  "title": "SLF untuk Syarat Tender dan Vendor",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-untuk-syarat-perizinan-berusaha",
+  "title": "SLF untuk Syarat Perizinan Berusaha",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "masa-berlaku-slf-rumah-tinggal-dan-bangunan-lain",
+  "title": "Masa Berlaku SLF Rumah Tinggal dan Bangunan Lain",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pengingat-perpanjangan-slf-cara-agar-tidak-terlewat",
+  "title": "Pengingat Perpanjangan SLF: Cara Agar Tidak Terlewat",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "dokumen-teknis-yang-diminta-saat-perpanjangan-slf",
+  "title": "Dokumen Teknis yang Diminta Saat Perpanjangan SLF",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "laporan-pengkajian-teknis-slf-isi-dan-fungsinya",
+  "title": "Laporan Pengkajian Teknis SLF: Isi dan Fungsinya",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "hasil-pemeriksaan-slf-tidak-laik-langkah-selanjutnya",
+  "title": "Hasil Pemeriksaan SLF Tidak Laik: Langkah Selanjutnya",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "rekomendasi-perbaikan-dalam-laporan-slf-dan-cara-menindaklanjutinya",
+  "title": "Rekomendasi Perbaikan dalam Laporan SLF dan Cara Menindaklanjutinya",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "uji-beban-dan-pengujian-material-dalam-slf",
+  "title": "Uji Beban dan Pengujian Material dalam SLF",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-kemiringan-dan-retak-bangunan-dalam-slf",
+  "title": "Pemeriksaan Kemiringan dan Retak Bangunan dalam SLF",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-tangga-darurat-dan-pintu-keluar-dalam-slf",
+  "title": "Pemeriksaan Tangga Darurat dan Pintu Keluar dalam SLF",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-ventilasi-dan-pencahayaan-dalam-slf",
+  "title": "Pemeriksaan Ventilasi dan Pencahayaan dalam SLF",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-toilet-dan-sanitasi-umum-dalam-slf",
+  "title": "Pemeriksaan Toilet dan Sanitasi Umum dalam SLF",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-genset-dan-panel-listrik-dalam-slf",
+  "title": "Pemeriksaan Genset dan Panel Listrik dalam SLF",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-hidran-sprinkler-dan-apar-dalam-slf",
+  "title": "Pemeriksaan Hidran, Sprinkler, dan APAR dalam SLF",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-sistem-alarm-kebakaran-dalam-slf",
+  "title": "Pemeriksaan Sistem Alarm Kebakaran dalam SLF",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-lift-dan-izin-operasionalnya-dalam-slf",
+  "title": "Pemeriksaan Lift dan Izin Operasionalnya dalam SLF",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-penangkal-petir-dalam-slf",
+  "title": "Pemeriksaan Penangkal Petir dalam SLF",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-tangki-air-dan-pompa-dalam-slf",
+  "title": "Pemeriksaan Tangki Air dan Pompa dalam SLF",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-saluran-air-limbah-dan-septic-tank-dalam-slf",
+  "title": "Pemeriksaan Saluran Air Limbah dan Septic Tank dalam SLF",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-akses-jalan-mobil-pemadam-dalam-slf",
+  "title": "Pemeriksaan Akses Jalan Mobil Pemadam dalam SLF",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-kenyamanan-termal-dan-kebisingan-dalam-slf",
+  "title": "Pemeriksaan Kenyamanan Termal dan Kebisingan dalam SLF",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "foto-dokumentasi-bangunan-untuk-pengajuan-slf",
+  "title": "Foto Dokumentasi Bangunan untuk Pengajuan SLF",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "gambar-terbangun-yang-berbeda-dari-pbg-pengaruhnya-pada-slf",
+  "title": "Gambar Terbangun yang Berbeda dari PBG: Pengaruhnya pada SLF",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "bangunan-gedung-hunian-keagamaan-usaha-sosial-budaya-dan-khusus-bedanya-dalam-slf",
+  "title": "Bangunan Gedung Hunian, Keagamaan, Usaha, Sosial Budaya, dan Khusus: Bedanya dalam SLF",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "bangunan-gedung-sederhana-tidak-sederhana-dan-khusus",
+  "title": "Bangunan Gedung Sederhana, Tidak Sederhana, dan Khusus",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "bangunan-gedung-permanen-dan-nonpermanen-dalam-slf",
+  "title": "Bangunan Gedung Permanen dan Nonpermanen dalam SLF",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "risiko-kebakaran-bangunan-dan-kebutuhan-proteksinya",
+  "title": "Risiko Kebakaran Bangunan dan Kebutuhan Proteksinya",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "kepadatan-penghuni-dan-kapasitas-jalur-keluar",
+  "title": "Kepadatan Penghuni dan Kapasitas Jalur Keluar",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "jarak-antarbangunan-dan-keselamatan-kebakaran",
+  "title": "Jarak Antarbangunan dan Keselamatan Kebakaran",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "kompartemenisasi-kebakaran-pada-gedung",
+  "title": "Kompartemenisasi Kebakaran pada Gedung",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "tangga-kebakaran-lebar-pintu-dan-penandaan",
+  "title": "Tangga Kebakaran: Lebar, Pintu, dan Penandaan",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "lampu-darurat-dan-tanda-exit-pada-gedung",
+  "title": "Lampu Darurat dan Tanda Exit pada Gedung",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "titik-kumpul-evakuasi-dan-denahnya",
+  "title": "Titik Kumpul Evakuasi dan Denahnya",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "struktur-beton-bertulang-tanda-kerusakan-yang-perlu-diwaspadai",
+  "title": "Struktur Beton Bertulang: Tanda Kerusakan yang Perlu Diwaspadai",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "struktur-baja-pada-gudang-dan-pabrik-pemeriksaan-kelaikan",
+  "title": "Struktur Baja pada Gudang dan Pabrik: Pemeriksaan Kelaikan",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "atap-bentang-lebar-dan-pemeriksaannya",
+  "title": "Atap Bentang Lebar dan Pemeriksaannya",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "fondasi-bangunan-lama-cara-menilai-kelaikan",
+  "title": "Fondasi Bangunan Lama: Cara Menilai Kelaikan",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "penurunan-tanah-dan-dampaknya-pada-bangunan",
+  "title": "Penurunan Tanah dan Dampaknya pada Bangunan",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "ketahanan-gempa-bangunan-gedung-di-jawa-barat",
+  "title": "Ketahanan Gempa Bangunan Gedung di Jawa Barat",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "perkuatan-struktur-sebelum-pengajuan-slf",
+  "title": "Perkuatan Struktur Sebelum Pengajuan SLF",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "instalasi-listrik-gedung-standar-yang-dipakai-saat-pemeriksaan",
+  "title": "Instalasi Listrik Gedung: Standar yang Dipakai Saat Pemeriksaan",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "sertifikat-laik-operasi-instalasi-listrik-dan-hubungannya-dengan-slf",
+  "title": "Sertifikat Laik Operasi Instalasi Listrik dan Hubungannya dengan SLF",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "sistem-plambing-gedung-dan-pemeriksaannya",
+  "title": "Sistem Plambing Gedung dan Pemeriksaannya",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pengelolaan-air-hujan-pada-gedung-besar",
+  "title": "Pengelolaan Air Hujan pada Gedung Besar",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "sistem-tata-udara-dan-kualitas-udara-dalam-ruang",
+  "title": "Sistem Tata Udara dan Kualitas Udara Dalam Ruang",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "aksesibilitas-ramp-toilet-difabel-dan-jalur-pemandu",
+  "title": "Aksesibilitas: Ramp, Toilet Difabel, dan Jalur Pemandu",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "fasilitas-ruang-laktasi-dan-ruang-ibadah-pada-gedung-publik",
+  "title": "Fasilitas Ruang Laktasi dan Ruang Ibadah pada Gedung Publik",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "rambu-dan-petunjuk-arah-dalam-gedung",
+  "title": "Rambu dan Petunjuk Arah dalam Gedung",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "rencana-pemeliharaan-dan-perawatan-bangunan-gedung",
+  "title": "Rencana Pemeliharaan dan Perawatan Bangunan Gedung",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "manual-pengoperasian-gedung-untuk-pengelola",
+  "title": "Manual Pengoperasian Gedung untuk Pengelola",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "petugas-pengelola-gedung-tugas-dalam-menjaga-kelaikan",
+  "title": "Petugas Pengelola Gedung: Tugas dalam Menjaga Kelaikan",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "logbook-pemeliharaan-gedung-dan-manfaatnya-saat-slf",
+  "title": "Logbook Pemeliharaan Gedung dan Manfaatnya saat SLF",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-berkala-lima-tahunan-persiapannya",
+  "title": "Pemeriksaan Berkala Lima Tahunan: Persiapannya",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "perubahan-tata-letak-ruang-dan-pengaruhnya-pada-slf",
+  "title": "Perubahan Tata Letak Ruang dan Pengaruhnya pada SLF",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "renovasi-interior-tenant-mal-dan-slf",
+  "title": "Renovasi Interior Tenant Mal dan SLF",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "penambahan-mezanin-dan-pengaruhnya-pada-slf",
+  "title": "Penambahan Mezanin dan Pengaruhnya pada SLF",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "penambahan-lantai-pada-gedung-yang-sudah-ber-slf",
+  "title": "Penambahan Lantai pada Gedung yang Sudah Ber-SLF",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "gedung-tua-yang-ingin-dipakai-kembali-jalur-slf",
+  "title": "Gedung Tua yang Ingin Dipakai Kembali: Jalur SLF",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "bangunan-mangkrak-yang-akan-difungsikan-lagi",
+  "title": "Bangunan Mangkrak yang Akan Difungsikan Lagi",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-bangunan-prasarana-menara-reservoir-dan-papan-reklame-besar",
+  "title": "SLF Bangunan Prasarana: Menara, Reservoir, dan Papan Reklame Besar",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-jembatan-penyeberangan-dan-bangunan-penghubung-antargedung",
+  "title": "SLF Jembatan Penyeberangan dan Bangunan Penghubung Antargedung",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-bangunan-data-center-dan-ruang-server",
+  "title": "SLF Bangunan Data Center dan Ruang Server",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gedung-olahraga-dan-stadion-kecil",
+  "title": "SLF Gedung Olahraga dan Stadion Kecil",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-bioskop-dan-gedung-pertunjukan",
+  "title": "SLF Bioskop dan Gedung Pertunjukan",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-pasar-tradisional-dan-pasar-modern",
+  "title": "SLF Pasar Tradisional dan Pasar Modern",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-terminal-dan-bangunan-transportasi",
+  "title": "SLF Terminal dan Bangunan Transportasi",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gedung-pemerintahan-dan-kantor-dinas",
+  "title": "SLF Gedung Pemerintahan dan Kantor Dinas",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gedung-pendidikan-milik-pemerintah",
+  "title": "SLF Gedung Pendidikan Milik Pemerintah",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-bangunan-laboratorium-dan-bahan-berbahaya",
+  "title": "SLF Bangunan Laboratorium dan Bahan Berbahaya",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gudang-bahan-kimia-dan-mudah-terbakar",
+  "title": "SLF Gudang Bahan Kimia dan Mudah Terbakar",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-rumah-susun-milik-dan-peran-perhimpunan-penghuni",
+  "title": "SLF Rumah Susun Milik dan Peran Perhimpunan Penghuni",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-kondotel-dan-hunian-campuran",
+  "title": "SLF Kondotel dan Hunian Campuran",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-bangunan-fungsi-campuran-ruko-dengan-hunian-di-atas",
+  "title": "SLF Bangunan Fungsi Campuran: Ruko dengan Hunian di Atas",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "siapa-yang-bertanggung-jawab-atas-slf-pemilik-atau-penyewa",
+  "title": "Siapa yang Bertanggung Jawab atas SLF: Pemilik atau Penyewa",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "penyedia-jasa-pengkajian-teknis-syarat-kompetensi",
+  "title": "Penyedia Jasa Pengkajian Teknis: Syarat Kompetensi",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "tenaga-ahli-bersertifikat-dalam-pemeriksaan-slf",
+  "title": "Tenaga Ahli Bersertifikat dalam Pemeriksaan SLF",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "standar-nasional-indonesia-yang-sering-dirujuk-dalam-slf",
+  "title": "Standar Nasional Indonesia yang Sering Dirujuk dalam SLF",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "peraturan-pemerintah-tentang-bangunan-gedung-dan-turunannya",
+  "title": "Peraturan Pemerintah tentang Bangunan Gedung dan Turunannya",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "perbedaan-pemeriksaan-slf-bangunan-baru-dan-perpanjangan",
+  "title": "Perbedaan Pemeriksaan SLF Bangunan Baru dan Perpanjangan",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "mengapa-permohonan-slf-bisa-dikembalikan",
+  "title": "Mengapa Permohonan SLF Bisa Dikembalikan",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "persiapan-sehari-sebelum-tim-pemeriksa-datang",
+  "title": "Persiapan Sehari Sebelum Tim Pemeriksa Datang",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "wawancara-dengan-pengelola-saat-pemeriksaan-slf",
+  "title": "Wawancara dengan Pengelola Saat Pemeriksaan SLF",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-dan-asuransi-gedung-ada-hubungannya",
+  "title": "SLF dan Asuransi Gedung: Ada Hubungannya",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-hotel-bintang-tiga-di-kota-bogor",
+  "title": "SLF Hotel Bintang Tiga di Kota Bogor",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-hotel-budget-dan-hotel-kapsul",
+  "title": "SLF Hotel Budget dan Hotel Kapsul",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-hotel-syariah",
+  "title": "SLF Hotel Syariah",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-resort-dengan-banyak-bangunan-terpisah",
+  "title": "SLF Resort dengan Banyak Bangunan Terpisah",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-cottage-dan-bungalow",
+  "title": "SLF Cottage dan Bungalow",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-homestay-dan-kamar-sewa-harian",
+  "title": "SLF Homestay dan Kamar Sewa Harian",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-villa-kolam-renang-pribadi",
+  "title": "SLF Villa Kolam Renang Pribadi",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-hotel-dengan-ballroom-dan-ruang-rapat",
+  "title": "SLF Hotel dengan Ballroom dan Ruang Rapat",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-restoran-di-dalam-hotel",
+  "title": "SLF Restoran di Dalam Hotel",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-kolam-renang-hotel",
+  "title": "SLF Kolam Renang Hotel",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-spa-dan-pusat-kebugaran-hotel",
+  "title": "SLF Spa dan Pusat Kebugaran Hotel",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-dapur-hotel-ventilasi-dan-gas",
+  "title": "SLF Dapur Hotel: Ventilasi dan Gas",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-hotel-dan-penerapan-standar-usaha-hotel",
+  "title": "SLF Hotel dan Penerapan Standar Usaha Hotel",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-hotel-setelah-ganti-manajemen",
+  "title": "SLF Hotel Setelah Ganti Manajemen",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-hotel-lama-yang-belum-punya-dokumen-lengkap",
+  "title": "SLF Hotel Lama yang Belum Punya Dokumen Lengkap",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-hotel-yang-menambah-gedung-baru",
+  "title": "SLF Hotel yang Menambah Gedung Baru",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-hotel-di-dekat-jalur-wisata",
+  "title": "SLF Hotel di Dekat Jalur Wisata",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-kamar-hotel-dalam-slf",
+  "title": "Pemeriksaan Kamar Hotel dalam SLF",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-koridor-dan-pintu-kamar-hotel",
+  "title": "Pemeriksaan Koridor dan Pintu Kamar Hotel",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-tangki-air-dan-air-panas-hotel",
+  "title": "Pemeriksaan Tangki Air dan Air Panas Hotel",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-genset-hotel",
+  "title": "Pemeriksaan Genset Hotel",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-parkir-dan-drop-off-hotel",
+  "title": "Pemeriksaan Parkir dan Drop-off Hotel",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-sistem-komunikasi-darurat-hotel",
+  "title": "Pemeriksaan Sistem Komunikasi Darurat Hotel",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pelatihan-evakuasi-staf-hotel-dan-kaitannya-dengan-slf",
+  "title": "Pelatihan Evakuasi Staf Hotel dan Kaitannya dengan SLF",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "laporan-pemeliharaan-hotel-untuk-perpanjangan-slf",
+  "title": "Laporan Pemeliharaan Hotel untuk Perpanjangan SLF",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-hotel-dan-audit-keselamatan-kebakaran",
+  "title": "SLF Hotel dan Audit Keselamatan Kebakaran",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-hotel-kecil-tanpa-lift",
+  "title": "SLF Hotel Kecil Tanpa Lift",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-hotel-dan-akses-tamu-lansia",
+  "title": "SLF Hotel dan Akses Tamu Lansia",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "persiapan-dokumen-slf-untuk-manajer-engineering-hotel",
+  "title": "Persiapan Dokumen SLF untuk Manajer Engineering Hotel",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "kesalahan-yang-sering-terjadi-saat-slf-hotel",
+  "title": "Kesalahan yang Sering Terjadi Saat SLF Hotel",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-rumah-sakit-tipe-c-dan-d",
+  "title": "SLF Rumah Sakit Tipe C dan D",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-rumah-sakit-ibu-dan-anak",
+  "title": "SLF Rumah Sakit Ibu dan Anak",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-rumah-sakit-khusus",
+  "title": "SLF Rumah Sakit Khusus",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-ruang-operasi-dan-persyaratan-teknisnya",
+  "title": "SLF Ruang Operasi dan Persyaratan Teknisnya",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-ruang-icu-dan-ruang-isolasi",
+  "title": "SLF Ruang ICU dan Ruang Isolasi",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-instalasi-gawat-darurat",
+  "title": "SLF Instalasi Gawat Darurat",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-ruang-radiologi-dan-proteksi-radiasi",
+  "title": "SLF Ruang Radiologi dan Proteksi Radiasi",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-laboratorium-rumah-sakit",
+  "title": "SLF Laboratorium Rumah Sakit",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-instalasi-farmasi-rumah-sakit",
+  "title": "SLF Instalasi Farmasi Rumah Sakit",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-dapur-dan-gizi-rumah-sakit",
+  "title": "SLF Dapur dan Gizi Rumah Sakit",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-laundry-rumah-sakit",
+  "title": "SLF Laundry Rumah Sakit",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-pengolahan-limbah-medis",
+  "title": "SLF Pengolahan Limbah Medis",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-instalasi-pengolahan-air-limbah-rumah-sakit",
+  "title": "SLF Instalasi Pengolahan Air Limbah Rumah Sakit",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "sistem-tata-udara-ruang-steril-dalam-slf",
+  "title": "Sistem Tata Udara Ruang Steril dalam SLF",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "lift-pasien-dan-lift-barang-rumah-sakit",
+  "title": "Lift Pasien dan Lift Barang Rumah Sakit",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "ramp-dan-koridor-brankar-dalam-pemeriksaan-slf",
+  "title": "Ramp dan Koridor Brankar dalam Pemeriksaan SLF",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "sistem-panggil-perawat-dan-kelistrikan-rumah-sakit",
+  "title": "Sistem Panggil Perawat dan Kelistrikan Rumah Sakit",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "ketersediaan-air-bersih-rumah-sakit-dalam-slf",
+  "title": "Ketersediaan Air Bersih Rumah Sakit dalam SLF",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "evakuasi-pasien-tidak-bisa-berjalan-persyaratan-bangunan",
+  "title": "Evakuasi Pasien Tidak Bisa Berjalan: Persyaratan Bangunan",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-rumah-sakit-dan-akreditasi",
+  "title": "SLF Rumah Sakit dan Akreditasi",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-rumah-sakit-dan-perizinan-dari-dinas-kesehatan",
+  "title": "SLF Rumah Sakit dan Perizinan dari Dinas Kesehatan",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-rumah-sakit-setelah-renovasi-ruang-rawat",
+  "title": "SLF Rumah Sakit Setelah Renovasi Ruang Rawat",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gedung-parkir-rumah-sakit",
+  "title": "SLF Gedung Parkir Rumah Sakit",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-klinik-gigi",
+  "title": "SLF Klinik Gigi",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-klinik-kecantikan",
+  "title": "SLF Klinik Kecantikan",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-klinik-hemodialisis",
+  "title": "SLF Klinik Hemodialisis",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-klinik-rawat-inap",
+  "title": "SLF Klinik Rawat Inap",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-puskesmas-rawat-inap",
+  "title": "SLF Puskesmas Rawat Inap",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-rumah-sakit-hewan-dan-klinik-hewan",
+  "title": "SLF Rumah Sakit Hewan dan Klinik Hewan",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "checklist-dokumen-teknis-slf-untuk-tim-sarana-prasarana-rumah-sakit",
+  "title": "Checklist Dokumen Teknis SLF untuk Tim Sarana Prasarana Rumah Sakit",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "rumus-retribusi-pbg-penjelasan-sederhana-untuk-pemilik-rumah",
+  "title": "Rumus Retribusi PBG: Penjelasan Sederhana untuk Pemilik Rumah",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "indeks-lokalitas-dan-pengaruhnya-pada-retribusi-pbg",
+  "title": "Indeks Lokalitas dan Pengaruhnya pada Retribusi PBG",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "indeks-terintegrasi-dalam-perhitungan-retribusi-pbg",
+  "title": "Indeks Terintegrasi dalam Perhitungan Retribusi PBG",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "luas-lantai-dan-pengaruhnya-pada-biaya-pbg",
+  "title": "Luas Lantai dan Pengaruhnya pada Biaya PBG",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "fungsi-bangunan-dan-pengaruhnya-pada-retribusi-pbg",
+  "title": "Fungsi Bangunan dan Pengaruhnya pada Retribusi PBG",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "jumlah-lantai-dan-pengaruhnya-pada-biaya-pbg",
+  "title": "Jumlah Lantai dan Pengaruhnya pada Biaya PBG",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "basement-dan-pengaruhnya-pada-retribusi-pbg",
+  "title": "Basement dan Pengaruhnya pada Retribusi PBG",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-pbg-rumah-satu-lantai-komponennya",
+  "title": "Biaya PBG Rumah Satu Lantai: Komponennya",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-pbg-rumah-dua-lantai-komponennya",
+  "title": "Biaya PBG Rumah Dua Lantai: Komponennya",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-pbg-rumah-kos-apa-saja-yang-dihitung",
+  "title": "Biaya PBG Rumah Kos: Apa Saja yang Dihitung",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-pbg-kafe-dan-restoran-komponennya",
+  "title": "Biaya PBG Kafe dan Restoran: Komponennya",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-pbg-klinik-dan-apotek-komponennya",
+  "title": "Biaya PBG Klinik dan Apotek: Komponennya",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-pbg-sekolah-dan-yayasan-komponennya",
+  "title": "Biaya PBG Sekolah dan Yayasan: Komponennya",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-pbg-tempat-ibadah-ada-keringanan",
+  "title": "Biaya PBG Tempat Ibadah: Ada Keringanan",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-pbg-hotel-dan-penginapan-komponennya",
+  "title": "Biaya PBG Hotel dan Penginapan: Komponennya",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-pbg-minimarket-komponennya",
+  "title": "Biaya PBG Minimarket: Komponennya",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-pbg-menara-telekomunikasi-komponennya",
+  "title": "Biaya PBG Menara Telekomunikasi: Komponennya",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-pbg-pagar-dan-prasarana-komponennya",
+  "title": "Biaya PBG Pagar dan Prasarana: Komponennya",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-pbg-renovasi-dihitung-dari-mana",
+  "title": "Biaya PBG Renovasi: Dihitung dari Mana",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-pbg-tambah-lantai-dihitung-dari-mana",
+  "title": "Biaya PBG Tambah Lantai: Dihitung dari Mana",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-perhitungan-struktur-untuk-pbg-faktor-penentunya",
+  "title": "Biaya Perhitungan Struktur untuk PBG: Faktor Penentunya",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-gambar-arsitektur-untuk-pbg-faktor-penentunya",
+  "title": "Biaya Gambar Arsitektur untuk PBG: Faktor Penentunya",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-gambar-mep-untuk-pbg-faktor-penentunya",
+  "title": "Biaya Gambar MEP untuk PBG: Faktor Penentunya",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-survei-dan-ukur-ulang-bangunan-lama",
+  "title": "Biaya Survei dan Ukur Ulang Bangunan Lama",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-tambahan-yang-sering-tidak-diperhitungkan-saat-mengurus-pbg",
+  "title": "Biaya Tambahan yang Sering Tidak Diperhitungkan Saat Mengurus PBG",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-revisi-gambar-pbg-kenapa-bisa-muncul",
+  "title": "Biaya Revisi Gambar PBG: Kenapa Bisa Muncul",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-dokumen-lingkungan-pendamping-pbg",
+  "title": "Biaya Dokumen Lingkungan Pendamping PBG",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-andalalin-untuk-bangunan-usaha-komponennya",
+  "title": "Biaya Andalalin untuk Bangunan Usaha: Komponennya",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-pbg-bangunan-sudah-berdiri-vs-bangunan-baru",
+  "title": "Biaya PBG Bangunan Sudah Berdiri vs Bangunan Baru",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-pbg-untuk-pengembang-perumahan",
+  "title": "Biaya PBG untuk Pengembang Perumahan",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "keringanan-dan-pembebasan-retribusi-pbg-siapa-yang-berhak",
+  "title": "Keringanan dan Pembebasan Retribusi PBG: Siapa yang Berhak",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "retribusi-pbg-untuk-rumah-mbr-di-kota-bogor",
+  "title": "Retribusi PBG untuk Rumah MBR di Kota Bogor",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "cara-memastikan-pembayaran-retribusi-pbg-masuk-kas-daerah",
+  "title": "Cara Memastikan Pembayaran Retribusi PBG Masuk Kas Daerah",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "bukti-bayar-retribusi-pbg-dan-cara-menyimpannya",
+  "title": "Bukti Bayar Retribusi PBG dan Cara Menyimpannya",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "retribusi-pbg-tidak-dibayar-apa-akibatnya",
+  "title": "Retribusi PBG Tidak Dibayar: Apa Akibatnya",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pungutan-di-luar-retribusi-pbg-cara-mengenalinya",
+  "title": "Pungutan di Luar Retribusi PBG: Cara Mengenalinya",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "membandingkan-penawaran-jasa-pbg-yang-harus-diperhatikan",
+  "title": "Membandingkan Penawaran Jasa PBG: Yang Harus Diperhatikan",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "penawaran-jasa-pbg-yang-terlalu-murah-risikonya",
+  "title": "Penawaran Jasa PBG yang Terlalu Murah: Risikonya",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "termin-pembayaran-jasa-konsultan-pbg-yang-wajar",
+  "title": "Termin Pembayaran Jasa Konsultan PBG yang Wajar",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "isi-kontrak-jasa-pbg-yang-melindungi-pemilik-bangunan",
+  "title": "Isi Kontrak Jasa PBG yang Melindungi Pemilik Bangunan",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "menghitung-anggaran-izin-bangunan-sebelum-membangun",
+  "title": "Menghitung Anggaran Izin Bangunan Sebelum Membangun",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "anggaran-pbg-untuk-proyek-ruko-komponennya",
+  "title": "Anggaran PBG untuk Proyek Ruko: Komponennya",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "anggaran-pbg-untuk-gudang-dan-pabrik-komponennya",
+  "title": "Anggaran PBG untuk Gudang dan Pabrik: Komponennya",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-pbg-kabupaten-bogor-untuk-rumah-tinggal-komponennya",
+  "title": "Biaya PBG Kabupaten Bogor untuk Rumah Tinggal: Komponennya",
+  "cluster": "harga-pbg",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-pbg-kabupaten-bogor-untuk-bangunan-usaha-komponennya",
+  "title": "Biaya PBG Kabupaten Bogor untuk Bangunan Usaha: Komponennya",
+  "cluster": "harga-pbg",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-pbg-vila-di-puncak-komponennya",
+  "title": "Biaya PBG Vila di Puncak: Komponennya",
+  "cluster": "harga-pbg",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-mengurus-sendiri-vs-memakai-konsultan-pbg",
+  "title": "Biaya Mengurus Sendiri vs Memakai Konsultan PBG",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-waktu-kerugian-proyek-jika-pbg-terlambat",
+  "title": "Biaya Waktu: Kerugian Proyek Jika PBG Terlambat",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-denda-bangunan-tanpa-pbg-yang-perlu-diketahui",
+  "title": "Biaya Denda Bangunan Tanpa PBG: Yang Perlu Diketahui",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-pbg-perumahan-klaster-kecil-komponennya",
+  "title": "Biaya PBG Perumahan Klaster Kecil: Komponennya",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "retribusi-slf-kapan-dikenakan-dan-kapan-tidak",
+  "title": "Retribusi SLF: Kapan Dikenakan dan Kapan Tidak",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-slf-rumah-tinggal-komponennya",
+  "title": "Biaya SLF Rumah Tinggal: Komponennya",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-slf-ruko-dua-lantai-komponennya",
+  "title": "Biaya SLF Ruko Dua Lantai: Komponennya",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-slf-kafe-dan-restoran-komponennya",
+  "title": "Biaya SLF Kafe dan Restoran: Komponennya",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-slf-klinik-komponennya",
+  "title": "Biaya SLF Klinik: Komponennya",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-slf-sekolah-komponennya",
+  "title": "Biaya SLF Sekolah: Komponennya",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-slf-gudang-komponennya",
+  "title": "Biaya SLF Gudang: Komponennya",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-slf-pabrik-kecil-komponennya",
+  "title": "Biaya SLF Pabrik Kecil: Komponennya",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-slf-gedung-kantor-komponennya",
+  "title": "Biaya SLF Gedung Kantor: Komponennya",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-slf-mal-dan-pusat-belanja-komponennya",
+  "title": "Biaya SLF Mal dan Pusat Belanja: Komponennya",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-slf-apartemen-dan-rumah-susun-komponennya",
+  "title": "Biaya SLF Apartemen dan Rumah Susun: Komponennya",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-slf-tempat-ibadah-komponennya",
+  "title": "Biaya SLF Tempat Ibadah: Komponennya",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-slf-minimarket-komponennya",
+  "title": "Biaya SLF Minimarket: Komponennya",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-slf-guest-house-dan-homestay-komponennya",
+  "title": "Biaya SLF Guest House dan Homestay: Komponennya",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-pengujian-material-dan-struktur-untuk-slf",
+  "title": "Biaya Pengujian Material dan Struktur untuk SLF",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-pengujian-instalasi-listrik-untuk-slf",
+  "title": "Biaya Pengujian Instalasi Listrik untuk SLF",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-pengujian-proteksi-kebakaran-untuk-slf",
+  "title": "Biaya Pengujian Proteksi Kebakaran untuk SLF",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-pengujian-lift-untuk-slf",
+  "title": "Biaya Pengujian Lift untuk SLF",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-pembuatan-gambar-as-built-untuk-slf",
+  "title": "Biaya Pembuatan Gambar As-Built untuk SLF",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-perbaikan-bangunan-agar-lolos-slf",
+  "title": "Biaya Perbaikan Bangunan Agar Lolos SLF",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-slf-bangunan-tanpa-dokumen-lama",
+  "title": "Biaya SLF Bangunan Tanpa Dokumen Lama",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-slf-setelah-renovasi-komponennya",
+  "title": "Biaya SLF Setelah Renovasi: Komponennya",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-perpanjangan-slf-rumah-sakit-komponennya",
+  "title": "Biaya Perpanjangan SLF Rumah Sakit: Komponennya",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "faktor-luas-dan-ketinggian-gedung-pada-biaya-slf",
+  "title": "Faktor Luas dan Ketinggian Gedung pada Biaya SLF",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "faktor-kelengkapan-dokumen-pada-biaya-slf",
+  "title": "Faktor Kelengkapan Dokumen pada Biaya SLF",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "faktor-fungsi-bangunan-pada-biaya-slf",
+  "title": "Faktor Fungsi Bangunan pada Biaya SLF",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "faktor-usia-bangunan-pada-biaya-slf",
+  "title": "Faktor Usia Bangunan pada Biaya SLF",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "membandingkan-penawaran-jasa-slf-yang-harus-diperhatikan",
+  "title": "Membandingkan Penawaran Jasa SLF: Yang Harus Diperhatikan",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "penawaran-jasa-slf-yang-terlalu-murah-risikonya",
+  "title": "Penawaran Jasa SLF yang Terlalu Murah: Risikonya",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "isi-kontrak-jasa-pengkajian-teknis-slf",
+  "title": "Isi Kontrak Jasa Pengkajian Teknis SLF",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "menyusun-anggaran-pemeliharaan-gedung-agar-slf-tetap-berlaku",
+  "title": "Menyusun Anggaran Pemeliharaan Gedung agar SLF Tetap Berlaku",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "anggaran-slf-dalam-rencana-bisnis-usaha",
+  "title": "Anggaran SLF dalam Rencana Bisnis Usaha",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-slf-kabupaten-bogor-untuk-gudang-komponennya",
+  "title": "Biaya SLF Kabupaten Bogor untuk Gudang: Komponennya",
+  "cluster": "harga-slf",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-slf-kabupaten-bogor-untuk-pabrik-komponennya",
+  "title": "Biaya SLF Kabupaten Bogor untuk Pabrik: Komponennya",
+  "cluster": "harga-slf",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-slf-kabupaten-bogor-untuk-hotel-komponennya",
+  "title": "Biaya SLF Kabupaten Bogor untuk Hotel: Komponennya",
+  "cluster": "harga-slf",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-slf-kabupaten-bogor-untuk-sekolah-komponennya",
+  "title": "Biaya SLF Kabupaten Bogor untuk Sekolah: Komponennya",
+  "cluster": "harga-slf",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-tidak-punya-slf-risiko-usaha-yang-perlu-dihitung",
+  "title": "Biaya Tidak Punya SLF: Risiko Usaha yang Perlu Dihitung",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-mengurus-slf-sendiri-vs-memakai-konsultan",
+  "title": "Biaya Mengurus SLF Sendiri vs Memakai Konsultan",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-paket-pbg-dan-slf-sekaligus-komponennya",
+  "title": "Biaya Paket PBG dan SLF Sekaligus: Komponennya",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pembayaran-bertahap-jasa-slf-yang-wajar",
+  "title": "Pembayaran Bertahap Jasa SLF yang Wajar",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-slf-untuk-tender-dan-vendor-perusahaan-komponennya",
+  "title": "Biaya SLF untuk Tender dan Vendor Perusahaan: Komponennya",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-slf-bangunan-cagar-budaya-faktor-penentunya",
+  "title": "Biaya SLF Bangunan Cagar Budaya: Faktor Penentunya",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-audit-keselamatan-kebakaran-pendamping-slf",
+  "title": "Biaya Audit Keselamatan Kebakaran Pendamping SLF",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "beli-rumah-baru-dari-developer-di-bogor-cek-pbg-induk",
+  "title": "Beli Rumah Baru dari Developer di Bogor: Cek PBG Induk",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "beli-rumah-second-di-kabupaten-bogor-dokumen-bangunan-yang-dicek",
+  "title": "Beli Rumah Second di Kabupaten Bogor: Dokumen Bangunan yang Dicek",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "notaris-dan-ppat-apakah-mengecek-pbg-saat-jual-beli",
+  "title": "Notaris dan PPAT: Apakah Mengecek PBG Saat Jual Beli",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "jual-rumah-tanpa-imb-atau-pbg-risikonya",
+  "title": "Jual Rumah Tanpa IMB atau PBG: Risikonya",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "sertifikat-tanah-belum-balik-nama-bisakah-mengurus-pbg",
+  "title": "Sertifikat Tanah Belum Balik Nama: Bisakah Mengurus PBG",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "sertifikat-tanah-masih-agunan-bank-dan-pengurusan-pbg",
+  "title": "Sertifikat Tanah Masih Agunan Bank dan Pengurusan PBG",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "tanah-ajb-dan-pengurusan-pbg",
+  "title": "Tanah AJB dan Pengurusan PBG",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbb-dan-hubungannya-dengan-data-bangunan",
+  "title": "PBB dan Hubungannya dengan Data Bangunan",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "ktp-beda-domisili-bisakah-mengurus-pbg-di-bogor",
+  "title": "KTP Beda Domisili: Bisakah Mengurus PBG di Bogor",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "mengurus-pbg-dari-luar-kota",
+  "title": "Mengurus PBG dari Luar Kota",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "kuasa-pengurusan-pbg-surat-yang-perlu-disiapkan",
+  "title": "Kuasa Pengurusan PBG: Surat yang Perlu Disiapkan",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "mengurus-pbg-untuk-orang-tua-yang-sudah-lansia",
+  "title": "Mengurus PBG untuk Orang Tua yang Sudah Lansia",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "bangunan-atas-nama-almarhum-cara-mengurus-pbg",
+  "title": "Bangunan Atas Nama Almarhum: Cara Mengurus PBG",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-untuk-bangunan-hasil-lelang",
+  "title": "PBG untuk Bangunan Hasil Lelang",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-dan-slf-untuk-kantor-cabang-perusahaan-di-bogor",
+  "title": "PBG dan SLF untuk Kantor Cabang Perusahaan di Bogor",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-dan-slf-untuk-franchise-kuliner-di-bogor",
+  "title": "PBG dan SLF untuk Franchise Kuliner di Bogor",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-dan-slf-untuk-usaha-kos-mahasiswa-di-bogor",
+  "title": "PBG dan SLF untuk Usaha Kos Mahasiswa di Bogor",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-dan-slf-untuk-usaha-penginapan-di-bogor",
+  "title": "PBG dan SLF untuk Usaha Penginapan di Bogor",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-dan-slf-untuk-sekolah-baru-di-bogor",
+  "title": "PBG dan SLF untuk Sekolah Baru di Bogor",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-dan-slf-untuk-klinik-baru-di-bogor",
+  "title": "PBG dan SLF untuk Klinik Baru di Bogor",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-dan-slf-untuk-gudang-ekspedisi-di-bogor",
+  "title": "PBG dan SLF untuk Gudang Ekspedisi di Bogor",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-dan-slf-untuk-pabrik-rumahan-di-bogor",
+  "title": "PBG dan SLF untuk Pabrik Rumahan di Bogor",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "timeline-proyek-bangunan-kapan-pbg-dan-slf-masuk-jadwal",
+  "title": "Timeline Proyek Bangunan: Kapan PBG dan SLF Masuk Jadwal",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "kontraktor-dan-pemilik-siapa-mengurus-izin-bangunan",
+  "title": "Kontraktor dan Pemilik: Siapa Mengurus Izin Bangunan",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "arsitek-dan-pengurusan-pbg-pembagian-tugas",
+  "title": "Arsitek dan Pengurusan PBG: Pembagian Tugas",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "memilih-konsultan-perizinan-bangunan-di-bogor",
+  "title": "Memilih Konsultan Perizinan Bangunan di Bogor",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "ciri-jasa-pengurusan-izin-bangunan-yang-perlu-diwaspadai",
+  "title": "Ciri Jasa Pengurusan Izin Bangunan yang Perlu Diwaspadai",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pertanyaan-yang-perlu-diajukan-ke-konsultan-pbg",
+  "title": "Pertanyaan yang Perlu Diajukan ke Konsultan PBG",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "dokumen-yang-sebaiknya-disimpan-pemilik-setelah-pbg-dan-slf-terbit",
+  "title": "Dokumen yang Sebaiknya Disimpan Pemilik Setelah PBG dan SLF Terbit",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "arsip-digital-izin-bangunan-cara-menyimpannya",
+  "title": "Arsip Digital Izin Bangunan: Cara Menyimpannya",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "kehilangan-dokumen-imb-lama-cara-mengatasinya",
+  "title": "Kehilangan Dokumen IMB Lama: Cara Mengatasinya",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "cara-cek-keaslian-dokumen-pbg",
+  "title": "Cara Cek Keaslian Dokumen PBG",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "cara-cek-apakah-bangunan-sudah-punya-pbg",
+  "title": "Cara Cek Apakah Bangunan Sudah Punya PBG",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "cara-cek-status-slf-sebuah-gedung",
+  "title": "Cara Cek Status SLF Sebuah Gedung",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "hak-pemilik-bangunan-dalam-proses-pbg",
+  "title": "Hak Pemilik Bangunan dalam Proses PBG",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "kewajiban-pemilik-bangunan-setelah-slf-terbit",
+  "title": "Kewajiban Pemilik Bangunan Setelah SLF Terbit",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pengaduan-layanan-perizinan-bangunan-jalurnya",
+  "title": "Pengaduan Layanan Perizinan Bangunan: Jalurnya",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "istilah-penting-dalam-pbg-dan-slf-yang-perlu-dipahami",
+  "title": "Istilah Penting dalam PBG dan SLF yang Perlu Dipahami",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "bedanya-kkpr-pbg-slf-dan-nib",
+  "title": "Bedanya KKPR, PBG, SLF, dan NIB",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "oss-rba-dan-hubungannya-dengan-izin-bangunan",
+  "title": "OSS RBA dan Hubungannya dengan Izin Bangunan",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "risiko-usaha-rendah-menengah-tinggi-dan-kebutuhan-pbg",
+  "title": "Risiko Usaha Rendah, Menengah, Tinggi dan Kebutuhan PBG",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "nib-sudah-terbit-tapi-belum-pbg-apa-yang-harus-dilakukan",
+  "title": "NIB Sudah Terbit Tapi Belum PBG: Apa yang Harus Dilakukan",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "sertifikat-standar-usaha-dan-slf",
+  "title": "Sertifikat Standar Usaha dan SLF",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "izin-usaha-ditolak-karena-bangunan-penyebab-umum",
+  "title": "Izin Usaha Ditolak Karena Bangunan: Penyebab Umum",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "bangunan-di-perbatasan-kota-dan-kabupaten-bogor-ikut-wilayah-mana",
+  "title": "Bangunan di Perbatasan Kota dan Kabupaten Bogor: Ikut Wilayah Mana",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "bangunan-di-perbatasan-bogor-dan-depok-cara-memastikan-wilayah",
+  "title": "Bangunan di Perbatasan Bogor dan Depok: Cara Memastikan Wilayah",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "musim-hujan-dan-kesiapan-bangunan-gedung",
+  "title": "Musim Hujan dan Kesiapan Bangunan Gedung",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-mandiri-rumah-setelah-gempa",
+  "title": "Pemeriksaan Mandiri Rumah Setelah Gempa",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "tanda-bangunan-perlu-diperiksa-ahli-struktur",
+  "title": "Tanda Bangunan Perlu Diperiksa Ahli Struktur",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "renovasi-rumah-di-bogor-kapan-perlu-pbg-dan-kapan-tidak",
+  "title": "Renovasi Rumah di Bogor: Kapan Perlu PBG dan Kapan Tidak",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "membangun-rumah-di-bogor-dengan-iklim-hujan-tinggi",
+  "title": "Membangun Rumah di Bogor dengan Iklim Hujan Tinggi",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "atap-dan-talang-untuk-rumah-di-bogor",
+  "title": "Atap dan Talang untuk Rumah di Bogor",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "drainase-rumah-agar-lolos-pemeriksaan-pbg",
+  "title": "Drainase Rumah agar Lolos Pemeriksaan PBG",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "sumur-resapan-wajib-di-bogor-ketentuannya",
+  "title": "Sumur Resapan Wajib di Bogor: Ketentuannya",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "bangunan-ramah-lingkungan-untuk-rumah-di-bogor",
+  "title": "Bangunan Ramah Lingkungan untuk Rumah di Bogor",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "rumah-tumbuh-di-bogor-perencanaan-izin-sejak-awal",
+  "title": "Rumah Tumbuh di Bogor: Perencanaan Izin Sejak Awal",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "perumahan-tanpa-pbg-induk-risiko-bagi-pembeli",
+  "title": "Perumahan Tanpa PBG Induk: Risiko bagi Pembeli",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "fasos-fasum-perumahan-dan-izin-bangunan",
+  "title": "Fasos Fasum Perumahan dan Izin Bangunan",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "serah-terima-psu-perumahan-dan-dokumen-bangunan",
+  "title": "Serah Terima PSU Perumahan dan Dokumen Bangunan",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "izin-bangunan-untuk-usaha-rumahan-di-bogor",
+  "title": "Izin Bangunan untuk Usaha Rumahan di Bogor",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "usaha-kuliner-rumahan-dan-kebutuhan-slf",
+  "title": "Usaha Kuliner Rumahan dan Kebutuhan SLF",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "garasi-jadi-toko-perlu-pbg-perubahan",
+  "title": "Garasi Jadi Toko: Perlu PBG Perubahan",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "rumah-jadi-klinik-perizinan-bangunan-yang-dibutuhkan",
+  "title": "Rumah Jadi Klinik: Perizinan Bangunan yang Dibutuhkan",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "rumah-jadi-kantor-perizinan-bangunan-yang-dibutuhkan",
+  "title": "Rumah Jadi Kantor: Perizinan Bangunan yang Dibutuhkan",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "rumah-jadi-sekolah-atau-paud-perizinan-bangunan-yang-dibutuhkan",
+  "title": "Rumah Jadi Sekolah atau PAUD: Perizinan Bangunan yang Dibutuhkan",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "rumah-jadi-penginapan-perizinan-bangunan-yang-dibutuhkan",
+  "title": "Rumah Jadi Penginapan: Perizinan Bangunan yang Dibutuhkan",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "ruko-jadi-kafe-perizinan-bangunan-yang-dibutuhkan",
+  "title": "Ruko Jadi Kafe: Perizinan Bangunan yang Dibutuhkan",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "gudang-jadi-pabrik-perizinan-bangunan-yang-dibutuhkan",
+  "title": "Gudang Jadi Pabrik: Perizinan Bangunan yang Dibutuhkan",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "kantor-jadi-hunian-perizinan-bangunan-yang-dibutuhkan",
+  "title": "Kantor Jadi Hunian: Perizinan Bangunan yang Dibutuhkan",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "hunian-jadi-kos-kosan-perizinan-bangunan-yang-dibutuhkan",
+  "title": "Hunian Jadi Kos-kosan: Perizinan Bangunan yang Dibutuhkan",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "mitos-seputar-pbg-yang-masih-dipercaya",
+  "title": "Mitos Seputar PBG yang Masih Dipercaya",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "mitos-seputar-slf-yang-masih-dipercaya",
+  "title": "Mitos Seputar SLF yang Masih Dipercaya",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "kisah-umum-proyek-tertunda-karena-izin-bangunan",
+  "title": "Kisah Umum: Proyek Tertunda Karena Izin Bangunan",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "belajar-dari-kesalahan-pengajuan-pbg-pemilik-rumah",
+  "title": "Belajar dari Kesalahan Pengajuan PBG Pemilik Rumah",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "belajar-dari-kesalahan-pengajuan-slf-pemilik-usaha",
+  "title": "Belajar dari Kesalahan Pengajuan SLF Pemilik Usaha",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "langkah-pertama-jika-bangunan-anda-belum-berizin",
+  "title": "Langkah Pertama Jika Bangunan Anda Belum Berizin",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "kalender-perizinan-bangunan-untuk-pemilik-usaha",
+  "title": "Kalender Perizinan Bangunan untuk Pemilik Usaha",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "panduan-singkat-pbg-untuk-mahasiswa-teknik-sipil-dan-arsitektur",
+  "title": "Panduan Singkat PBG untuk Mahasiswa Teknik Sipil dan Arsitektur",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "peran-insinyur-sipil-dalam-pengurusan-pbg",
+  "title": "Peran Insinyur Sipil dalam Pengurusan PBG",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "peran-arsitek-berlisensi-dalam-pengurusan-pbg",
+  "title": "Peran Arsitek Berlisensi dalam Pengurusan PBG",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "sertifikat-kompetensi-kerja-tenaga-ahli-bangunan",
+  "title": "Sertifikat Kompetensi Kerja Tenaga Ahli Bangunan",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-lapangan-oleh-penilik-bangunan",
+  "title": "Pemeriksaan Lapangan oleh Penilik Bangunan",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "cara-menyiapkan-lokasi-untuk-kunjungan-petugas",
+  "title": "Cara Menyiapkan Lokasi untuk Kunjungan Petugas",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pemetaan-koordinat-lokasi-bangunan-untuk-simbg",
+  "title": "Pemetaan Koordinat Lokasi Bangunan untuk SIMBG",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "foto-lokasi-yang-baik-untuk-pengajuan-pbg",
+  "title": "Foto Lokasi yang Baik untuk Pengajuan PBG",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "surat-pernyataan-dalam-pengajuan-pbg-dan-slf",
+  "title": "Surat Pernyataan dalam Pengajuan PBG dan SLF",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "batas-waktu-layanan-pbg-dan-slf-menurut-aturan",
+  "title": "Batas Waktu Layanan PBG dan SLF Menurut Aturan",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "perbaikan-data-setelah-pbg-terbit",
+  "title": "Perbaikan Data Setelah PBG Terbit",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-dan-slf-di-era-digital-yang-berubah-dari-imb",
+  "title": "PBG dan SLF di Era Digital: Yang Berubah dari IMB",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-kos-di-sekitar-kampus-ipb-baranangsiang",
+  "title": "PBG Rumah Kos di Sekitar Kampus IPB Baranangsiang",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-ruko-di-kawasan-jalan-pajajaran",
+  "title": "PBG Ruko di Kawasan Jalan Pajajaran",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-di-kawasan-bogor-nirwana-residence",
+  "title": "PBG Bangunan di Kawasan Bogor Nirwana Residence",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-di-kawasan-bantarjati-dan-tegal-gundil",
+  "title": "PBG Rumah di Kawasan Bantarjati dan Tegal Gundil",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-usaha-di-kawasan-jalan-ahmad-yani",
+  "title": "PBG Bangunan Usaha di Kawasan Jalan Ahmad Yani",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-di-kawasan-cimanggu-dan-kedung-badak",
+  "title": "PBG Rumah di Kawasan Cimanggu dan Kedung Badak",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-di-kawasan-sindang-barang-dan-loji",
+  "title": "PBG Bangunan di Kawasan Sindang Barang dan Loji",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-di-kawasan-mulyaharja-dan-rancamaya",
+  "title": "PBG Rumah di Kawasan Mulyaharja dan Rancamaya",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-di-kawasan-jalan-dadali-dan-pandu-raya",
+  "title": "PBG Bangunan di Kawasan Jalan Dadali dan Pandu Raya",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-di-kawasan-stasiun-bogor",
+  "title": "PBG Bangunan di Kawasan Stasiun Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-pondok-pesantren-di-kota-bogor",
+  "title": "PBG Bangunan Pondok Pesantren di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-gedung-olahraga-dan-lapangan-futsal-di-kota-bogor",
+  "title": "PBG Gedung Olahraga dan Lapangan Futsal di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-kolam-renang-di-kota-bogor",
+  "title": "PBG Kolam Renang di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-showroom-kendaraan-di-kota-bogor",
+  "title": "PBG Showroom Kendaraan di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-coworking-space-dan-kantor-bersama-di-kota-bogor",
+  "title": "PBG Coworking Space dan Kantor Bersama di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-daycare-dan-paud-di-kota-bogor",
+  "title": "PBG Daycare dan PAUD di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-gedung-pertemuan-dan-gedung-serbaguna-di-kota-bogor",
+  "title": "PBG Gedung Pertemuan dan Gedung Serbaguna di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-susun-dan-apartemen-di-kota-bogor",
+  "title": "PBG Rumah Susun dan Apartemen di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-klinik-gigi-dan-praktik-bersama-di-kota-bogor",
+  "title": "PBG Klinik Gigi dan Praktik Bersama di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-tempat-kursus-dan-lembaga-pelatihan-di-kota-bogor",
+  "title": "PBG Tempat Kursus dan Lembaga Pelatihan di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-kafe-di-kawasan-jalan-pajajaran",
+  "title": "SLF Kafe di Kawasan Jalan Pajajaran",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-ruko-di-kawasan-jalan-ahmad-yani",
+  "title": "SLF Ruko di Kawasan Jalan Ahmad Yani",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-factory-outlet-di-kawasan-jalan-raya-tajur",
+  "title": "SLF Factory Outlet di Kawasan Jalan Raya Tajur",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gedung-kantor-di-kawasan-jalan-pajajaran",
+  "title": "SLF Gedung Kantor di Kawasan Jalan Pajajaran",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-hotel-di-kawasan-stasiun-bogor",
+  "title": "SLF Hotel di Kawasan Stasiun Bogor",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-sekolah-di-kawasan-bantarjati",
+  "title": "SLF Sekolah di Kawasan Bantarjati",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-rumah-makan-di-kawasan-suryakencana",
+  "title": "SLF Rumah Makan di Kawasan Suryakencana",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-ruko-di-kawasan-jalan-dadali-dan-pandu-raya",
+  "title": "SLF Ruko di Kawasan Jalan Dadali dan Pandu Raya",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-bangunan-usaha-di-kawasan-bogor-nirwana-residence",
+  "title": "SLF Bangunan Usaha di Kawasan Bogor Nirwana Residence",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-klinik-di-kawasan-cimanggu",
+  "title": "SLF Klinik di Kawasan Cimanggu",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gedung-olahraga-dan-lapangan-futsal-di-kota-bogor",
+  "title": "SLF Gedung Olahraga dan Lapangan Futsal di Kota Bogor",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-rumah-kos-lebih-dari-dua-lantai-di-kota-bogor",
+  "title": "SLF Rumah Kos Lebih dari Dua Lantai di Kota Bogor",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-tempat-kursus-dan-lembaga-pelatihan-di-kota-bogor",
+  "title": "SLF Tempat Kursus dan Lembaga Pelatihan di Kota Bogor",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-bangunan-usaha-di-lantai-atas-ruko",
+  "title": "SLF Bangunan Usaha di Lantai Atas Ruko",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-ruko-gandeng-satu-atau-beberapa-sertifikat",
+  "title": "SLF Ruko Gandeng: Satu atau Beberapa Sertifikat",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-di-kawasan-kota-wisata-dan-legenda-wisata",
+  "title": "PBG Bangunan di Kawasan Kota Wisata dan Legenda Wisata",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-di-kawasan-citra-indah",
+  "title": "PBG Bangunan di Kawasan Citra Indah",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-di-kawasan-sentul-city",
+  "title": "PBG Bangunan di Kawasan Sentul City",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-di-kawasan-bukit-sentul-dan-rainbow-hills",
+  "title": "PBG Bangunan di Kawasan Bukit Sentul dan Rainbow Hills",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-di-kawasan-industri-sentul",
+  "title": "PBG Bangunan di Kawasan Industri Sentul",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-di-kawasan-pakansari-dan-stadion-pakansari",
+  "title": "PBG Bangunan di Kawasan Pakansari dan Stadion Pakansari",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-di-jalur-bogorjasinga",
+  "title": "PBG Bangunan di Jalur Bogor–Jasinga",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-di-jalur-parungbogor",
+  "title": "PBG Bangunan di Jalur Parung–Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-di-jalur-transyogi",
+  "title": "PBG Bangunan di Jalur Transyogi",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-di-jalur-puncak-dua",
+  "title": "PBG Bangunan di Jalur Puncak Dua",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-di-sekitar-tol-jagorawi",
+  "title": "PBG Bangunan di Sekitar Tol Jagorawi",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-di-sekitar-tol-bocimi",
+  "title": "PBG Bangunan di Sekitar Tol Bocimi",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-di-sekitar-tol-borr-dan-kemang",
+  "title": "PBG Bangunan di Sekitar Tol BORR dan Kemang",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-susun-sederhana-di-kabupaten-bogor",
+  "title": "PBG Rumah Susun Sederhana di Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-koperasi-dan-bumdes-di-kabupaten-bogor",
+  "title": "PBG Bangunan Koperasi dan BUMDes di Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-pasar-desa-dan-kios-di-kabupaten-bogor",
+  "title": "PBG Pasar Desa dan Kios di Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-penggilingan-padi-dan-gudang-gabah",
+  "title": "PBG Bangunan Penggilingan Padi dan Gudang Gabah",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-pengolahan-ikan-dan-kolam-budidaya",
+  "title": "PBG Bangunan Pengolahan Ikan dan Kolam Budidaya",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-pembibitan-dan-greenhouse",
+  "title": "PBG Bangunan Pembibitan dan Greenhouse",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-pengolahan-kopi-dan-hasil-kebun",
+  "title": "PBG Bangunan Pengolahan Kopi dan Hasil Kebun",
+  "cluster": "pbg-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-bangunan-di-kawasan-kota-wisata-dan-legenda-wisata",
+  "title": "SLF Bangunan di Kawasan Kota Wisata dan Legenda Wisata",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-bangunan-usaha-di-kawasan-sentul-city",
+  "title": "SLF Bangunan Usaha di Kawasan Sentul City",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gudang-di-jalur-transyogi",
+  "title": "SLF Gudang di Jalur Transyogi",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-pabrik-di-kawasan-industri-sentul",
+  "title": "SLF Pabrik di Kawasan Industri Sentul",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-restoran-di-jalur-bogorsukabumi",
+  "title": "SLF Restoran di Jalur Bogor–Sukabumi",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-hotel-dan-penginapan-di-jalur-puncak-dua",
+  "title": "SLF Hotel dan Penginapan di Jalur Puncak Dua",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gudang-di-sekitar-tol-jagorawi",
+  "title": "SLF Gudang di Sekitar Tol Jagorawi",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-pasar-dan-kios-di-kabupaten-bogor",
+  "title": "SLF Pasar dan Kios di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-bangunan-koperasi-dan-bumdes-di-kabupaten-bogor",
+  "title": "SLF Bangunan Koperasi dan BUMDes di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-pabrik-pengolahan-hasil-pertanian-di-kabupaten-bogor",
+  "title": "SLF Pabrik Pengolahan Hasil Pertanian di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "tanya-jawab-pbg-untuk-rumah-yang-mau-direnovasi",
+  "title": "Tanya Jawab: PBG untuk Rumah yang Mau Direnovasi",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "tanya-jawab-slf-untuk-pemilik-ruko",
+  "title": "Tanya Jawab: SLF untuk Pemilik Ruko",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "tanya-jawab-izin-bangunan-untuk-usaha-kos",
+  "title": "Tanya Jawab: Izin Bangunan untuk Usaha Kos",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "tanya-jawab-pbg-dan-slf-untuk-gudang",
+  "title": "Tanya Jawab: PBG dan SLF untuk Gudang",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "tanya-jawab-pbg-di-kabupaten-bogor",
+  "title": "Tanya Jawab: PBG di Kabupaten Bogor",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "tanya-jawab-retribusi-pbg",
+  "title": "Tanya Jawab: Retribusi PBG",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "tanya-jawab-perpanjangan-slf",
+  "title": "Tanya Jawab: Perpanjangan SLF",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "tanya-jawab-bangunan-lama-tanpa-imb",
+  "title": "Tanya Jawab: Bangunan Lama Tanpa IMB",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "tanya-jawab-simbg-untuk-pemula",
+  "title": "Tanya Jawab: SIMBG untuk Pemula",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "tanya-jawab-izin-bangunan-untuk-vila-di-puncak",
+  "title": "Tanya Jawab: Izin Bangunan untuk Vila di Puncak",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "glosarium-istilah-simbg",
+  "title": "Glosarium Istilah SIMBG",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "perbandingan-alur-imb-dulu-dan-pbg-sekarang",
+  "title": "Perbandingan Alur IMB Dulu dan PBG Sekarang",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "sejarah-singkat-aturan-bangunan-gedung-di-indonesia",
+  "title": "Sejarah Singkat Aturan Bangunan Gedung di Indonesia",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "undang-undang-bangunan-gedung-dan-perubahannya",
+  "title": "Undang-Undang Bangunan Gedung dan Perubahannya",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "peraturan-daerah-tentang-bangunan-gedung-di-bogor",
+  "title": "Peraturan Daerah tentang Bangunan Gedung di Bogor",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "peran-dinas-teknis-daerah-dalam-pbg-dan-slf",
+  "title": "Peran Dinas Teknis Daerah dalam PBG dan SLF",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "layanan-mal-pelayanan-publik-dan-perizinan-bangunan-di-bogor",
+  "title": "Layanan Mal Pelayanan Publik dan Perizinan Bangunan di Bogor",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "persiapan-dokumen-sebelum-konsultasi-gratis-dengan-konsultan",
+  "title": "Persiapan Dokumen Sebelum Konsultasi Gratis dengan Konsultan",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "cara-membaca-gambar-kerja-untuk-pemilik-rumah",
+  "title": "Cara Membaca Gambar Kerja untuk Pemilik Rumah",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "cara-membaca-laporan-perhitungan-struktur",
+  "title": "Cara Membaca Laporan Perhitungan Struktur",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "skala-gambar-dan-kop-gambar-untuk-dokumen-pbg",
+  "title": "Skala Gambar dan Kop Gambar untuk Dokumen PBG",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "tanda-tangan-tenaga-ahli-pada-dokumen-pbg",
+  "title": "Tanda Tangan Tenaga Ahli pada Dokumen PBG",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "rencana-teknis-bangunan-isi-dan-fungsinya",
+  "title": "Rencana Teknis Bangunan: Isi dan Fungsinya",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "spesifikasi-teknis-material-dalam-dokumen-pbg",
+  "title": "Spesifikasi Teknis Material dalam Dokumen PBG",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "rencana-anggaran-biaya-bangunan-dan-hubungannya-dengan-retribusi",
+  "title": "Rencana Anggaran Biaya Bangunan dan Hubungannya dengan Retribusi",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "kurva-s-dan-jadwal-proyek-setelah-pbg-terbit",
+  "title": "Kurva S dan Jadwal Proyek Setelah PBG Terbit",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pengawasan-konstruksi-dan-kesesuaian-dengan-pbg",
+  "title": "Pengawasan Konstruksi dan Kesesuaian dengan PBG",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "laporan-akhir-pembangunan-untuk-pengajuan-slf",
+  "title": "Laporan Akhir Pembangunan untuk Pengajuan SLF",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "dari-pbg-ke-slf-rangkaian-lengkap-untuk-bangunan-baru",
+  "title": "Dari PBG ke SLF: Rangkaian Lengkap untuk Bangunan Baru",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "bangunan-selesai-dibangun-kapan-mengajukan-slf",
+  "title": "Bangunan Selesai Dibangun: Kapan Mengajukan SLF",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "membangun-di-bogor-daftar-periksa-dari-beli-tanah-sampai-slf",
+  "title": "Membangun di Bogor: Daftar Periksa dari Beli Tanah sampai SLF",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pemilik-bangunan-tinggal-di-luar-negeri-cara-mengurus-pbg-di-bogor",
+  "title": "Pemilik Bangunan Tinggal di Luar Negeri: Cara Mengurus PBG di Bogor",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "izin-bangunan-untuk-wna-dan-badan-usaha-asing-di-bogor",
+  "title": "Izin Bangunan untuk WNA dan Badan Usaha Asing di Bogor",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-dan-slf-untuk-bangunan-milik-bumn-dan-bumd",
+  "title": "PBG dan SLF untuk Bangunan Milik BUMN dan BUMD",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-dan-slf-untuk-bangunan-milik-instansi-pemerintah",
+  "title": "PBG dan SLF untuk Bangunan Milik Instansi Pemerintah",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "penyedia-jasa-konstruksi-dan-kewajiban-terkait-izin-bangunan",
+  "title": "Penyedia Jasa Konstruksi dan Kewajiban terkait Izin Bangunan",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "asosiasi-profesi-dan-sertifikasi-tenaga-ahli-bangunan",
+  "title": "Asosiasi Profesi dan Sertifikasi Tenaga Ahli Bangunan",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
  }
 ]
