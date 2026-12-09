@@ -1,0 +1,702 @@
+[
+ {
+  "slug": "slf-kota-bogor-untuk-ruko-yang-sudah-lama-beroperasi",
+  "title": "SLF Kota Bogor untuk Ruko yang Sudah Lama Beroperasi",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-kantor-di-kota-bogor-kapan-wajib-dan-apa-yang-diperiksa",
+  "title": "SLF Kantor di Kota Bogor: Kapan Wajib dan Apa yang Diperiksa",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gudang-di-kota-bogor-persiapan-sebelum-pemeriksaan",
+  "title": "SLF Gudang di Kota Bogor: Persiapan Sebelum Pemeriksaan",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-kafe-dan-restoran-di-kota-bogor",
+  "title": "SLF Kafe dan Restoran di Kota Bogor",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-klinik-di-kota-bogor-hal-yang-sering-terlewat",
+  "title": "SLF Klinik di Kota Bogor: Hal yang Sering Terlewat",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-sekolah-di-kota-bogor-panduan-untuk-yayasan",
+  "title": "SLF Sekolah di Kota Bogor: Panduan untuk Yayasan",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-kos-kosan-dan-rumah-kos-di-kota-bogor",
+  "title": "SLF Kos-kosan dan Rumah Kos di Kota Bogor",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-bangunan-tanpa-imb-di-kota-bogor-bisakah-diurus",
+  "title": "SLF Bangunan Tanpa IMB di Kota Bogor: Bisakah Diurus?",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-bangunan-sudah-direnovasi-apa-yang-harus-diperbarui",
+  "title": "SLF Bangunan Sudah Direnovasi: Apa yang Harus Diperbarui",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "dokumen-as-built-untuk-slf-fungsi-dan-cara-menyiapkannya",
+  "title": "Dokumen As-Built untuk SLF: Fungsi dan Cara Menyiapkannya",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pengkaji-teknis-slf-peran-dan-kapan-dibutuhkan",
+  "title": "Pengkaji Teknis SLF: Peran dan Kapan Dibutuhkan",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-struktur-dalam-slf-apa-saja-yang-dicek",
+  "title": "Pemeriksaan Struktur dalam SLF: Apa Saja yang Dicek",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-proteksi-kebakaran-untuk-slf",
+  "title": "Pemeriksaan Proteksi Kebakaran untuk SLF",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-instalasi-listrik-dalam-proses-slf",
+  "title": "Pemeriksaan Instalasi Listrik dalam Proses SLF",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-air-bersih-dan-sanitasi-untuk-slf",
+  "title": "Pemeriksaan Air Bersih dan Sanitasi untuk SLF",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "kesalahan-umum-saat-mengajukan-slf-di-simbg",
+  "title": "Kesalahan Umum Saat Mengajukan SLF di SIMBG",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "status-permohonan-slf-di-simbg-dan-artinya",
+  "title": "Status Permohonan SLF di SIMBG dan Artinya",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-dan-izin-usaha-oss-hubungan-keduanya",
+  "title": "SLF dan Izin Usaha OSS: Hubungan Keduanya",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "apa-yang-terjadi-jika-bangunan-usaha-belum-punya-slf",
+  "title": "Apa yang Terjadi Jika Bangunan Usaha Belum Punya SLF",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "checklist-persiapan-slf-untuk-pemilik-gedung-di-kota-bogor",
+  "title": "Checklist Persiapan SLF untuk Pemilik Gedung di Kota Bogor",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-tinggal-di-kota-bogor-langkah-awal",
+  "title": "PBG Rumah Tinggal di Kota Bogor: Langkah Awal",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-ruko-di-kota-bogor-dokumen-yang-perlu-disiapkan",
+  "title": "PBG Ruko di Kota Bogor: Dokumen yang Perlu Disiapkan",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-rumah-kos-di-kota-bogor",
+  "title": "PBG Rumah Kos di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-renovasi-dan-tambah-lantai-di-kota-bogor",
+  "title": "PBG Renovasi dan Tambah Lantai di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-perubahan-fungsi-rumah-jadi-tempat-usaha",
+  "title": "PBG Perubahan Fungsi: Rumah Jadi Tempat Usaha",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bangunan-yang-sudah-berdiri-di-kota-bogor",
+  "title": "PBG Bangunan yang Sudah Berdiri di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "kkpr-dan-pbg-urutan-yang-benar",
+  "title": "KKPR dan PBG: Urutan yang Benar",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "garis-sempadan-bangunan-dan-pengaruhnya-pada-pbg",
+  "title": "Garis Sempadan Bangunan dan Pengaruhnya pada PBG",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "kdb-klb-dan-kdh-arti-dan-dampaknya-pada-pbg",
+  "title": "KDB, KLB, dan KDH: Arti dan Dampaknya pada PBG",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "gambar-arsitektur-untuk-pbg-apa-saja-isinya",
+  "title": "Gambar Arsitektur untuk PBG: Apa Saja Isinya",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "gambar-struktur-dan-perhitungan-untuk-pbg",
+  "title": "Gambar Struktur dan Perhitungan untuk PBG",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "gambar-mep-untuk-pbg-listrik-air-dan-drainase",
+  "title": "Gambar MEP untuk PBG: Listrik, Air, dan Drainase",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "konsultasi-tpa-dan-tpt-dalam-proses-pbg",
+  "title": "Konsultasi TPA dan TPT dalam Proses PBG",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "revisi-dokumen-pbg-penyebab-dan-cara-menanganinya",
+  "title": "Revisi Dokumen PBG: Penyebab dan Cara Menanganinya",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-untuk-bangunan-usaha-lewat-oss",
+  "title": "PBG untuk Bangunan Usaha Lewat OSS",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "masa-berlaku-pbg-dan-kapan-perlu-pbg-perubahan",
+  "title": "Masa Berlaku PBG dan Kapan Perlu PBG Perubahan",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "akibat-membangun-tanpa-pbg-di-kota-bogor",
+  "title": "Akibat Membangun Tanpa PBG di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-untuk-bangunan-di-atas-tanah-waris",
+  "title": "PBG untuk Bangunan di Atas Tanah Waris",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-untuk-bangunan-di-atas-tanah-sewa",
+  "title": "PBG untuk Bangunan di Atas Tanah Sewa",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "checklist-persiapan-pbg-sebelum-membangun-di-kota-bogor",
+  "title": "Checklist Persiapan PBG Sebelum Membangun di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-hotel-panduan-lengkap-untuk-pengelola",
+  "title": "SLF Hotel: Panduan Lengkap untuk Pengelola",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-hotel-di-kota-bogor-persiapan-dokumen",
+  "title": "SLF Hotel di Kota Bogor: Persiapan Dokumen",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-kebakaran-pada-slf-hotel",
+  "title": "Pemeriksaan Kebakaran pada SLF Hotel",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-hotel-setelah-renovasi-kamar-atau-lobi",
+  "title": "SLF Hotel Setelah Renovasi Kamar atau Lobi",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-guest-house-dan-penginapan-kecil",
+  "title": "SLF Guest House dan Penginapan Kecil",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "perpanjangan-slf-hotel-kapan-dan-bagaimana",
+  "title": "Perpanjangan SLF Hotel: Kapan dan Bagaimana",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "lift-dan-eskalator-dalam-pemeriksaan-slf-hotel",
+  "title": "Lift dan Eskalator dalam Pemeriksaan SLF Hotel",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "aksesibilitas-difabel-pada-slf-hotel",
+  "title": "Aksesibilitas Difabel pada SLF Hotel",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "jalur-evakuasi-hotel-dan-pemeriksaan-slf",
+  "title": "Jalur Evakuasi Hotel dan Pemeriksaan SLF",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "dokumen-pemeliharaan-gedung-hotel-untuk-slf",
+  "title": "Dokumen Pemeliharaan Gedung Hotel untuk SLF",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-hotel-dan-izin-usaha-pariwisata",
+  "title": "SLF Hotel dan Izin Usaha Pariwisata",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "checklist-pengelola-hotel-menjelang-pemeriksaan-slf",
+  "title": "Checklist Pengelola Hotel Menjelang Pemeriksaan SLF",
+  "cluster": "slf-hotel",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-rumah-sakit-panduan-untuk-manajemen",
+  "title": "SLF Rumah Sakit: Panduan untuk Manajemen",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-rumah-sakit-dan-persyaratan-teknis-bangunan-kemenkes",
+  "title": "SLF Rumah Sakit dan Persyaratan Teknis Bangunan dari Kemenkes",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-proteksi-kebakaran-pada-slf-rumah-sakit",
+  "title": "Pemeriksaan Proteksi Kebakaran pada SLF Rumah Sakit",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "instalasi-gas-medis-dalam-pemeriksaan-kelaikan-fungsi",
+  "title": "Instalasi Gas Medis dalam Pemeriksaan Kelaikan Fungsi",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "aspek-lingkungan-pada-slf-rumah-sakit",
+  "title": "Aspek Lingkungan pada SLF Rumah Sakit",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gedung-rumah-sakit-setelah-penambahan-gedung",
+  "title": "SLF Gedung Rumah Sakit Setelah Penambahan Gedung",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "perpanjangan-slf-rumah-sakit",
+  "title": "Perpanjangan SLF Rumah Sakit",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-klinik-pratama-dan-klinik-utama",
+  "title": "SLF Klinik Pratama dan Klinik Utama",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-puskesmas-dan-fasilitas-kesehatan-milik-pemerintah",
+  "title": "SLF Puskesmas dan Fasilitas Kesehatan Milik Pemerintah",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "kelistrikan-cadangan-rumah-sakit-dalam-pemeriksaan-slf",
+  "title": "Kelistrikan Cadangan Rumah Sakit dalam Pemeriksaan SLF",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "aksesibilitas-pasien-pada-pemeriksaan-slf-rumah-sakit",
+  "title": "Aksesibilitas Pasien pada Pemeriksaan SLF Rumah Sakit",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "checklist-manajemen-rumah-sakit-sebelum-pemeriksaan-slf",
+  "title": "Checklist Manajemen Rumah Sakit Sebelum Pemeriksaan SLF",
+  "cluster": "slf-rumah-sakit",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gedung-sekolah-bertingkat-dan-kampus",
+  "title": "SLF Gedung Sekolah Bertingkat dan Kampus",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "klasifikasi-bangunan-gedung-dalam-slf",
+  "title": "Klasifikasi Bangunan Gedung dalam SLF",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-bangunan-gedung-baru-vs-bangunan-eksisting",
+  "title": "SLF Bangunan Gedung Baru vs Bangunan Eksisting",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-kelaikan-fungsi-tahap-demi-tahap",
+  "title": "Pemeriksaan Kelaikan Fungsi: Tahap demi Tahap",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "persyaratan-administratif-slf-bangunan-gedung",
+  "title": "Persyaratan Administratif SLF Bangunan Gedung",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "persyaratan-teknis-slf-bangunan-gedung",
+  "title": "Persyaratan Teknis SLF Bangunan Gedung",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pemeriksaan-berkala-bangunan-gedung",
+  "title": "Pemeriksaan Berkala Bangunan Gedung",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-bangunan-gedung-fungsi-khusus",
+  "title": "SLF Bangunan Gedung Fungsi Khusus",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-gedung-kantor-bertingkat",
+  "title": "SLF Gedung Kantor Bertingkat",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-pabrik-dan-bangunan-industri",
+  "title": "SLF Pabrik dan Bangunan Industri",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-mal-dan-pusat-perbelanjaan",
+  "title": "SLF Mal dan Pusat Perbelanjaan",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-bangunan-ibadah-perlukah",
+  "title": "SLF Bangunan Ibadah: Perlukah?",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-apartemen-dan-rumah-susun",
+  "title": "SLF Apartemen dan Rumah Susun",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "plakat-slf-apa-itu-dan-di-mana-dipasang",
+  "title": "Plakat SLF: Apa Itu dan Di Mana Dipasang",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "peran-simbg-dalam-penerbitan-slf",
+  "title": "Peran SIMBG dalam Penerbitan SLF",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "perbedaan-slf-pbg-dan-sbkbg",
+  "title": "Perbedaan SLF, PBG, dan SBKBG",
+  "cluster": "slf-bangunan-gedung",
+  "service_link": "/slf-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "komponen-biaya-pbg-yang-perlu-diketahui-pemilik-bangunan",
+  "title": "Komponen Biaya PBG yang Perlu Diketahui Pemilik Bangunan",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "retribusi-pbg-vs-biaya-jasa-konsultan-bedanya",
+  "title": "Retribusi PBG vs Biaya Jasa Konsultan: Bedanya",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "faktor-yang-membuat-biaya-pbg-berbeda-tiap-bangunan",
+  "title": "Faktor yang Membuat Biaya PBG Berbeda Tiap Bangunan",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "cara-membaca-rincian-retribusi-pbg-di-simbg",
+  "title": "Cara Membaca Rincian Retribusi PBG di SIMBG",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-pbg-rumah-tinggal-apa-saja-yang-dihitung",
+  "title": "Biaya PBG Rumah Tinggal: Apa Saja yang Dihitung",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-pbg-ruko-dan-bangunan-usaha",
+  "title": "Biaya PBG Ruko dan Bangunan Usaha",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-gambar-teknis-untuk-pbg-yang-memengaruhi",
+  "title": "Biaya Gambar Teknis untuk PBG: Yang Memengaruhi",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "cara-menghemat-biaya-pbg-tanpa-melanggar-aturan",
+  "title": "Cara Menghemat Biaya PBG Tanpa Melanggar Aturan",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-pbg-untuk-bangunan-yang-sudah-berdiri",
+  "title": "Biaya PBG untuk Bangunan yang Sudah Berdiri",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-pbg-perubahan-fungsi-apa-saja-yang-dihitung",
+  "title": "Biaya PBG Perubahan Fungsi: Apa Saja yang Dihitung",
+  "cluster": "harga-pbg",
+  "service_link": "/harga-pbg-kota-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "komponen-biaya-slf-bangunan-gedung",
+  "title": "Komponen Biaya SLF Bangunan Gedung",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "retribusi-slf-dan-biaya-pengkaji-teknis",
+  "title": "Retribusi SLF dan Biaya Pengkaji Teknis",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "faktor-yang-memengaruhi-biaya-slf",
+  "title": "Faktor yang Memengaruhi Biaya SLF",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-slf-ruko-dan-bangunan-usaha-kecil",
+  "title": "Biaya SLF Ruko dan Bangunan Usaha Kecil",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-slf-gedung-bertingkat",
+  "title": "Biaya SLF Gedung Bertingkat",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-perpanjangan-slf-apa-saja-komponennya",
+  "title": "Biaya Perpanjangan SLF: Apa Saja Komponennya",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-slf-hotel-komponen-yang-perlu-dianggarkan",
+  "title": "Biaya SLF Hotel: Komponen yang Perlu Dianggarkan",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-slf-rumah-sakit-komponen-yang-perlu-dianggarkan",
+  "title": "Biaya SLF Rumah Sakit: Komponen yang Perlu Dianggarkan",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "cara-menyusun-anggaran-slf-untuk-gedung-usaha",
+  "title": "Cara Menyusun Anggaran SLF untuk Gedung Usaha",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ },
+ {
+  "slug": "biaya-pemeriksaan-berkala-bangunan-gedung-komponennya",
+  "title": "Biaya Pemeriksaan Berkala Bangunan Gedung: Komponennya",
+  "cluster": "harga-slf",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "planned"
+ }
+]
