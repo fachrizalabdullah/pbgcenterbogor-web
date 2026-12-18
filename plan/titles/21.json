@@ -1,0 +1,35 @@
+[
+ {
+  "slug": "slf-pesantren-tanjungsari-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
+  "title": "SLF Pesantren Tanjungsari: Pemeriksaan Kelaikan Fungsi di Kabupaten Bogor",
+  "keyword": "SLF pesantren Tanjungsari",
+  "kecamatan": "Tanjungsari",
+  "layanan": "SLF",
+  "jenis_bangunan": "pesantren",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "slf-masjid-cariu-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
+  "title": "SLF Masjid Cariu: Pemeriksaan Kelaikan Fungsi di Kabupaten Bogor",
+  "keyword": "SLF masjid Cariu",
+  "kecamatan": "Cariu",
+  "layanan": "SLF",
+  "jenis_bangunan": "masjid",
+  "cluster": "slf-kab-bogor",
+  "service_link": "/pbg-slf-kabupaten-bogor",
+  "status": "planned"
+ },
+ {
+  "slug": "pbg-bengkel-di-bogor-persyaratan-dan-tahapan-untuk-pemilik-bangunan",
+  "title": "PBG Bengkel di Bogor: Persyaratan dan Tahapan untuk Pemilik Bangunan",
+  "keyword": "PBG bengkel Bogor",
+  "kecamatan": "",
+  "layanan": "PBG",
+  "jenis_bangunan": "bengkel",
+  "cluster": "umum-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "status": "planned"
+ }
+]
