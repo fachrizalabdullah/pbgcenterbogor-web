@@ -58,5 +58,65 @@
   "title": "SLF Rumah Sakit dan Persyaratan Teknis Bangunan dari Kemenkes",
   "cluster": "slf-rumah-sakit",
   "date": "2026-12-09"
+ },
+ {
+  "slug": "jasa-pbg-bogor-barat-kota-bogor-alur-dan-dokumen-yang-disiapkan",
+  "title": "Jasa PBG Bogor Barat, Kota Bogor: Alur dan Dokumen yang Disiapkan",
+  "cluster": "pbg-bogor",
+  "date": "2026-12-18"
+ },
+ {
+  "slug": "konsultan-slf-cibinong-kabupaten-bogor-cara-memilih-dan-lingkup-kerja",
+  "title": "Konsultan SLF Cibinong, Kabupaten Bogor: Cara Memilih dan Lingkup Kerja",
+  "cluster": "slf-kab-bogor",
+  "date": "2026-12-18"
+ },
+ {
+  "slug": "pbg-gedung-parkir-di-bogor-persyaratan-dan-tahapan",
+  "title": "PBG Gedung Parkir di Bogor: Persyaratan dan Tahapan untuk Pemilik Bangunan",
+  "cluster": "umum-bogor",
+  "date": "2026-12-18"
+ },
+ {
+  "slug": "pbg-klinik-bogor-utara-panduan-pengurusan-di-kota-bogor",
+  "title": "PBG Klinik Bogor Utara: Panduan Pengurusan di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "date": "2026-12-18"
+ },
+ {
+  "slug": "pbg-restoran-bogor-timur-panduan-pengurusan-di-kota-bogor",
+  "title": "PBG Restoran Bogor Timur: Panduan Pengurusan di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "date": "2026-12-18"
+ },
+ {
+  "slug": "pbg-ruko-bogor-tengah-panduan-pengurusan-di-kota-bogor",
+  "title": "PBG Ruko Bogor Tengah: Panduan Pengurusan di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "date": "2026-12-18"
+ },
+ {
+  "slug": "pbg-sekolah-tanah-sareal-panduan-pengurusan-di-kota-bogor",
+  "title": "PBG Sekolah Tanah Sareal: Panduan Pengurusan di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "date": "2026-12-18"
+ },
+ {
+  "slug": "slf-pabrik-cileungsi-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
+  "title": "SLF Pabrik Cileungsi: Pemeriksaan Kelaikan Fungsi di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "date": "2026-12-18"
+ },
+ {
+  "slug": "slf-rumah-kos-bogor-selatan-pemeriksaan-kelaikan-fungsi-di-kota-bogor",
+  "title": "SLF Rumah Kos Bogor Selatan: Pemeriksaan Kelaikan Fungsi di Kota Bogor",
+  "cluster": "slf-bogor",
+  "date": "2026-12-18"
+ },
+ {
+  "slug": "syarat-pbg-gudang-di-gunung-putri-kabupaten-bogor",
+  "title": "Syarat PBG Gudang di Gunung Putri, Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "date": "2026-12-18"
  }
 ]

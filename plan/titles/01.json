@@ -24,7 +24,7 @@
   "published": "2026-12-09"
  },
  {
-  "slug": "pbg-gedung-parkir-di-bogor-persyaratan-dan-tahapan-untuk-pemilik-bangunan",
+  "slug": "pbg-gedung-parkir-di-bogor-persyaratan-dan-tahapan",
   "title": "PBG Gedung Parkir di Bogor: Persyaratan dan Tahapan untuk Pemilik Bangunan",
   "keyword": "PBG gedung parkir Bogor",
   "kecamatan": "",
@@ -32,7 +32,8 @@
   "jenis_bangunan": "gedung parkir",
   "cluster": "umum-bogor",
   "service_link": "/pbg-kota-bogor",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-18"
  },
  {
   "slug": "jasa-pbg-bogor-barat-kota-bogor-alur-dan-dokumen-yang-disiapkan",
@@ -43,7 +44,8 @@
   "jenis_bangunan": "Umum",
   "cluster": "pbg-bogor",
   "service_link": "/pbg-kota-bogor",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-18"
  },
  {
   "slug": "slf-rumah-kos-bogor-selatan-pemeriksaan-kelaikan-fungsi-di-kota-bogor",
@@ -54,7 +56,8 @@
   "jenis_bangunan": "rumah kos",
   "cluster": "slf-bogor",
   "service_link": "/slf-kota-bogor",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-18"
  },
  {
   "slug": "pbg-ruko-bogor-tengah-panduan-pengurusan-di-kota-bogor",
@@ -65,7 +68,8 @@
   "jenis_bangunan": "ruko",
   "cluster": "pbg-bogor",
   "service_link": "/pbg-kota-bogor",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-18"
  },
  {
   "slug": "pbg-restoran-bogor-timur-panduan-pengurusan-di-kota-bogor",
@@ -76,7 +80,8 @@
   "jenis_bangunan": "restoran",
   "cluster": "pbg-bogor",
   "service_link": "/pbg-kota-bogor",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-18"
  },
  {
   "slug": "pbg-klinik-bogor-utara-panduan-pengurusan-di-kota-bogor",
@@ -87,7 +92,8 @@
   "jenis_bangunan": "klinik",
   "cluster": "pbg-bogor",
   "service_link": "/pbg-kota-bogor",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-18"
  },
  {
   "slug": "pbg-sekolah-tanah-sareal-panduan-pengurusan-di-kota-bogor",
@@ -98,7 +104,8 @@
   "jenis_bangunan": "sekolah",
   "cluster": "pbg-bogor",
   "service_link": "/pbg-kota-bogor",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-18"
  },
  {
   "slug": "konsultan-slf-cibinong-kabupaten-bogor-cara-memilih-dan-lingkup-kerja",
@@ -109,7 +116,8 @@
   "jenis_bangunan": "Umum",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-18"
  },
  {
   "slug": "syarat-pbg-gudang-di-gunung-putri-kabupaten-bogor",
@@ -120,7 +128,8 @@
   "jenis_bangunan": "gudang",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-18"
  },
  {
   "slug": "slf-pabrik-cileungsi-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -131,7 +140,8 @@
   "jenis_bangunan": "pabrik",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-18"
  },
  {
   "slug": "slf-cold-storage-citeureup-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
