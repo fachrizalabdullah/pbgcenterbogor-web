@@ -10,7 +10,7 @@ Setiap draf JSON berisi:
   sources: [{label, url}]
 Skrip ini: menulis artikel/<slug>.html dari templat, menambah kartu di
 artikel/index.html, menambah URL di sitemap.xml, mencatat di
-content/articles.json, dan menandai judul di plan/titles.json sebagai terbit.
+content/articles.json, dan menandai judul di plan/titles/*.json sebagai terbit.
 Validasi ketat: gagal bila ada angka harga jasa (Rp ...), klaim terlarang,
 judul/slug ganda, atau field kosong.
 """
@@ -21,7 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://www.pbgcenterbogor.com"
 TEMPLATE = ROOT / "artikel" / "syarat-slf-ruko-kota-bogor.html"
 REG = ROOT / "content" / "articles.json"
-PLAN = ROOT / "plan" / "titles.json"
+PLAN_DIR = ROOT / "plan" / "titles"  # daftar judul dipecah per 50 judul: plan/titles/01.json, 02.json, ...
 WA = "https://wa.me/6285956584400?text="
 
 BANNED = [
@@ -156,7 +156,9 @@ def add_sitemap(d):
 
 def main():
     reg = json.loads(REG.read_text(encoding="utf-8"))
-    plan = json.loads(PLAN.read_text(encoding="utf-8")) if PLAN.exists() else []
+    plan_files = sorted(PLAN_DIR.glob("*.json")) if PLAN_DIR.exists() else []
+    plans = {pf: json.loads(pf.read_text(encoding="utf-8")) for pf in plan_files}
+    changed = set()
     for f in sys.argv[1:]:
         d = json.loads(Path(f).read_text(encoding="utf-8"))
         words = check(d)
@@ -169,14 +171,17 @@ def main():
         out.write_text(build(d, reg), encoding="utf-8")
         add_index(d)
         add_sitemap(d)
-        for p in plan:
-            if p["slug"] == d["slug"] or p["title"].lower() == d["title"].lower():
-                p["status"] = "published"
-                p["published"] = d["date"]
+        for pf, plan in plans.items():
+            for p in plan:
+                if p["slug"] == d["slug"] or p["title"].lower() == d["title"].lower():
+                    p["status"] = "published"
+                    p["published"] = d["date"]
+                    changed.add(pf)
         print(f"OK {d['slug']} ({words} kata)")
     REG.write_text(json.dumps(reg, ensure_ascii=False, indent=1), encoding="utf-8")
-    if plan:
-        PLAN.write_text(json.dumps(plan, ensure_ascii=False, indent=1), encoding="utf-8")
+    for pf in sorted(changed):
+        pf.write_text(json.dumps(plans[pf], ensure_ascii=False, indent=1), encoding="utf-8")
+        print(f"plan diperbarui: {pf.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":
