@@ -152,7 +152,8 @@
   "jenis_bangunan": "cold storage",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-20"
  },
  {
   "slug": "slf-gedung-parkir-di-bogor-persyaratan-dan-tahapan-untuk-pemilik-bangunan",
@@ -163,7 +164,8 @@
   "jenis_bangunan": "gedung parkir",
   "cluster": "umum-bogor",
   "service_link": "/slf-kota-bogor",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-20"
  },
  {
   "slug": "slf-sekolah-babakan-madang-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -174,7 +176,8 @@
   "jenis_bangunan": "sekolah",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-20"
  },
  {
   "slug": "slf-klinik-sukaraja-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -185,7 +188,8 @@
   "jenis_bangunan": "klinik",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-20"
  },
  {
   "slug": "slf-masjid-bojonggede-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -196,7 +200,8 @@
   "jenis_bangunan": "masjid",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-20"
  },
  {
   "slug": "imb-lama-ke-pbg-di-tajurhalang-kabupaten-bogor-kapan-perlu-diurus",
@@ -207,7 +212,8 @@
   "jenis_bangunan": "Umum",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-20"
  },
  {
   "slug": "syarat-pbg-rumah-tinggal-di-parung-kabupaten-bogor",
@@ -218,7 +224,8 @@
   "jenis_bangunan": "rumah tinggal",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-20"
  },
  {
   "slug": "jasa-pbg-gunung-sindur-kabupaten-bogor-alur-dan-dokumen-yang-disiapkan",
@@ -229,7 +236,8 @@
   "jenis_bangunan": "Umum",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-20"
  },
  {
   "slug": "slf-rumah-kos-kemang-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -240,7 +248,8 @@
   "jenis_bangunan": "rumah kos",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-20"
  },
  {
   "slug": "slf-kampus-ciomas-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -251,7 +260,9 @@
   "jenis_bangunan": "kampus",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "skipped",
+  "skip_reason": "tidak ada informasi khas wilayah: riset tidak menemukan kampus/perguruan tinggi di Kecamatan Ciomas; RTRW Kab. Bogor (Perda 1/2024 Pasal 69 ayat (3)) menempatkan IPB University Town di Dramaga, Ciampea, dan Ranca Bungur",
+  "skipped": "2026-12-20"
  },
  {
   "slug": "slf-ruko-dramaga-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -262,7 +273,8 @@
   "jenis_bangunan": "ruko",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-20"
  },
  {
   "slug": "pbg-masjid-ciawi-panduan-pengurusan-di-kabupaten-bogor",

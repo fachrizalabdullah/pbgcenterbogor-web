@@ -118,5 +118,65 @@
   "title": "Syarat PBG Gudang di Gunung Putri, Kabupaten Bogor",
   "cluster": "pbg-kab-bogor",
   "date": "2026-12-18"
+ },
+ {
+  "slug": "slf-cold-storage-citeureup-kabupaten-bogor",
+  "title": "SLF Cold Storage Citeureup: Pemeriksaan Kelaikan Fungsi di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "date": "2026-12-20"
+ },
+ {
+  "slug": "slf-gedung-parkir-di-bogor-persyaratan-dan-tahapan",
+  "title": "SLF Gedung Parkir di Bogor: Persyaratan dan Tahapan untuk Pemilik Bangunan",
+  "cluster": "umum-bogor",
+  "date": "2026-12-20"
+ },
+ {
+  "slug": "slf-sekolah-babakan-madang-kabupaten-bogor",
+  "title": "SLF Sekolah Babakan Madang: Pemeriksaan Kelaikan Fungsi di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "date": "2026-12-20"
+ },
+ {
+  "slug": "slf-klinik-sukaraja-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
+  "title": "SLF Klinik Sukaraja: Pemeriksaan Kelaikan Fungsi di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "date": "2026-12-20"
+ },
+ {
+  "slug": "slf-masjid-bojonggede-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
+  "title": "SLF Masjid Bojonggede: Pemeriksaan Kelaikan Fungsi di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "date": "2026-12-20"
+ },
+ {
+  "slug": "imb-lama-ke-pbg-di-tajurhalang-kabupaten-bogor-kapan-perlu-diurus",
+  "title": "IMB Lama ke PBG di Tajurhalang, Kabupaten Bogor: Kapan Perlu Diurus",
+  "cluster": "pbg-kab-bogor",
+  "date": "2026-12-20"
+ },
+ {
+  "slug": "syarat-pbg-rumah-tinggal-di-parung-kabupaten-bogor",
+  "title": "Syarat PBG Rumah Tinggal di Parung, Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "date": "2026-12-20"
+ },
+ {
+  "slug": "jasa-pbg-gunung-sindur-kabupaten-bogor-alur-dan-dokumen-yang-disiapkan",
+  "title": "Jasa PBG Gunung Sindur, Kabupaten Bogor: Alur dan Dokumen yang Disiapkan",
+  "cluster": "pbg-kab-bogor",
+  "date": "2026-12-20"
+ },
+ {
+  "slug": "slf-rumah-kos-kemang-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
+  "title": "SLF Rumah Kos Kemang: Pemeriksaan Kelaikan Fungsi di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "date": "2026-12-20"
+ },
+ {
+  "slug": "slf-ruko-dramaga-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
+  "title": "SLF Ruko Dramaga: Pemeriksaan Kelaikan Fungsi di Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "date": "2026-12-20"
  }
 ]
