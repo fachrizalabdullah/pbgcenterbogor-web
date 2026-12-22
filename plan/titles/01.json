@@ -285,7 +285,8 @@
   "jenis_bangunan": "masjid",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-23"
  },
  {
   "slug": "pbg-showroom-di-bogor-persyaratan-dan-tahapan-untuk-pemilik-bangunan",
@@ -296,7 +297,8 @@
   "jenis_bangunan": "showroom",
   "cluster": "umum-bogor",
   "service_link": "/pbg-kota-bogor",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-23"
  },
  {
   "slug": "jasa-slf-bogor-barat-kota-bogor-tahapan-pemeriksaan-bangunan",
@@ -307,7 +309,8 @@
   "jenis_bangunan": "Umum",
   "cluster": "slf-bogor",
   "service_link": "/slf-kota-bogor",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-23"
  },
  {
   "slug": "pbg-rumah-kos-bogor-selatan-panduan-pengurusan-di-kota-bogor",
@@ -318,7 +321,8 @@
   "jenis_bangunan": "rumah kos",
   "cluster": "pbg-bogor",
   "service_link": "/pbg-kota-bogor",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-23"
  },
  {
   "slug": "slf-kafe-bogor-tengah-pemeriksaan-kelaikan-fungsi-di-kota-bogor",
@@ -329,7 +333,8 @@
   "jenis_bangunan": "kafe",
   "cluster": "slf-bogor",
   "service_link": "/slf-kota-bogor",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-23"
  },
  {
   "slug": "slf-hotel-bogor-timur-pemeriksaan-kelaikan-fungsi-di-kota-bogor",
@@ -340,7 +345,8 @@
   "jenis_bangunan": "hotel",
   "cluster": "slf-hotel",
   "service_link": "/slf-kota-bogor",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-23"
  },
  {
   "slug": "slf-rumah-sakit-bogor-utara-pemeriksaan-kelaikan-fungsi-di-kota-bogor",
@@ -351,7 +357,8 @@
   "jenis_bangunan": "rumah sakit",
   "cluster": "slf-rumah-sakit",
   "service_link": "/slf-kota-bogor",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-23"
  },
  {
   "slug": "slf-kantor-tanah-sareal-pemeriksaan-kelaikan-fungsi-di-kota-bogor",
@@ -362,7 +369,8 @@
   "jenis_bangunan": "kantor",
   "cluster": "slf-bogor",
   "service_link": "/slf-kota-bogor",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-23"
  },
  {
   "slug": "syarat-slf-kantor-di-cibinong-kabupaten-bogor",
@@ -373,7 +381,8 @@
   "jenis_bangunan": "kantor",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-23"
  },
  {
   "slug": "syarat-slf-cold-storage-di-gunung-putri-kabupaten-bogor",
@@ -384,7 +393,9 @@
   "jenis_bangunan": "cold storage",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "skipped",
+  "skip_reason": "topik sudah dibahas: SLF cold storage di Kabupaten Bogor sudah diulas di artikel slf-cold-storage-citeureup-kabupaten-bogor (aturan, aspek pemeriksaan, dan dokumen sama; Gunung Putri dan Citeureup sama-sama kawasan peruntukan industri Pasal 60 RTRW Kab. Bogor)",
+  "skipped": "2026-12-23"
  },
  {
   "slug": "pbg-pabrik-cileungsi-panduan-pengurusan-di-kabupaten-bogor",
@@ -395,7 +406,8 @@
   "jenis_bangunan": "pabrik",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "published",
+  "published": "2026-12-23"
  },
  {
   "slug": "pbg-cold-storage-citeureup-panduan-pengurusan-di-kabupaten-bogor",

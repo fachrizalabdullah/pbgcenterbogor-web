@@ -178,5 +178,65 @@
   "title": "SLF Ruko Dramaga: Pemeriksaan Kelaikan Fungsi di Kabupaten Bogor",
   "cluster": "slf-kab-bogor",
   "date": "2026-12-20"
+ },
+ {
+  "slug": "jasa-slf-bogor-barat-kota-bogor-tahapan-pemeriksaan-bangunan",
+  "title": "Jasa SLF Bogor Barat, Kota Bogor: Tahapan Pemeriksaan Bangunan",
+  "cluster": "slf-bogor",
+  "date": "2026-12-23"
+ },
+ {
+  "slug": "pbg-masjid-ciawi-panduan-pengurusan-di-kabupaten-bogor",
+  "title": "PBG Masjid Ciawi: Panduan Pengurusan di Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "date": "2026-12-23"
+ },
+ {
+  "slug": "pbg-pabrik-cileungsi-panduan-pengurusan-di-kabupaten-bogor",
+  "title": "PBG Pabrik Cileungsi: Panduan Pengurusan di Kabupaten Bogor",
+  "cluster": "pbg-kab-bogor",
+  "date": "2026-12-23"
+ },
+ {
+  "slug": "pbg-rumah-kos-bogor-selatan-panduan-pengurusan-di-kota-bogor",
+  "title": "PBG Rumah Kos Bogor Selatan: Panduan Pengurusan di Kota Bogor",
+  "cluster": "pbg-bogor",
+  "date": "2026-12-23"
+ },
+ {
+  "slug": "pbg-showroom-di-bogor-persyaratan-dan-tahapan-untuk-pemilik-bangunan",
+  "title": "PBG Showroom di Bogor: Persyaratan dan Tahapan untuk Pemilik Bangunan",
+  "cluster": "umum-bogor",
+  "date": "2026-12-23"
+ },
+ {
+  "slug": "slf-hotel-bogor-timur-pemeriksaan-kelaikan-fungsi-di-kota-bogor",
+  "title": "SLF Hotel Bogor Timur: Pemeriksaan Kelaikan Fungsi di Kota Bogor",
+  "cluster": "slf-hotel",
+  "date": "2026-12-23"
+ },
+ {
+  "slug": "slf-kafe-bogor-tengah-pemeriksaan-kelaikan-fungsi-di-kota-bogor",
+  "title": "SLF Kafe Bogor Tengah: Pemeriksaan Kelaikan Fungsi di Kota Bogor",
+  "cluster": "slf-bogor",
+  "date": "2026-12-23"
+ },
+ {
+  "slug": "slf-kantor-tanah-sareal-pemeriksaan-kelaikan-fungsi-di-kota-bogor",
+  "title": "SLF Kantor Tanah Sareal: Pemeriksaan Kelaikan Fungsi di Kota Bogor",
+  "cluster": "slf-bogor",
+  "date": "2026-12-23"
+ },
+ {
+  "slug": "slf-rumah-sakit-bogor-utara-pemeriksaan-kelaikan-fungsi-di-kota-bogor",
+  "title": "SLF Rumah Sakit Bogor Utara: Pemeriksaan Kelaikan Fungsi di Kota Bogor",
+  "cluster": "slf-rumah-sakit",
+  "date": "2026-12-23"
+ },
+ {
+  "slug": "syarat-slf-kantor-di-cibinong-kabupaten-bogor",
+  "title": "Syarat SLF Kantor di Cibinong, Kabupaten Bogor",
+  "cluster": "slf-kab-bogor",
+  "date": "2026-12-23"
  }
 ]
