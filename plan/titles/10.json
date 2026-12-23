@@ -172,7 +172,7 @@
   "layanan": "SLF",
   "jenis_bangunan": "pesantren",
   "cluster": "umum-bogor",
-  "service_link": "/slf-kota-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "status": "planned"
  },
  {
@@ -183,7 +183,7 @@
   "layanan": "SLF",
   "jenis_bangunan": "kantor",
   "cluster": "slf-bogor",
-  "service_link": "/slf-kota-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "status": "planned"
  },
  {
@@ -194,7 +194,7 @@
   "layanan": "SLF",
   "jenis_bangunan": "gereja",
   "cluster": "slf-bogor",
-  "service_link": "/slf-kota-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "status": "planned"
  },
  {
@@ -216,7 +216,7 @@
   "layanan": "SLF",
   "jenis_bangunan": "Umum",
   "cluster": "slf-bogor",
-  "service_link": "/slf-kota-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "status": "planned"
  },
  {
@@ -414,7 +414,7 @@
   "layanan": "SLF",
   "jenis_bangunan": "masjid",
   "cluster": "umum-bogor",
-  "service_link": "/slf-kota-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "status": "planned"
  },
  {
@@ -447,7 +447,7 @@
   "layanan": "SLF",
   "jenis_bangunan": "Umum",
   "cluster": "slf-bogor",
-  "service_link": "/slf-kota-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "status": "planned"
  },
  {
@@ -480,7 +480,7 @@
   "layanan": "SLF",
   "jenis_bangunan": "ruko",
   "cluster": "slf-bogor",
-  "service_link": "/slf-kota-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "status": "planned"
  },
  {

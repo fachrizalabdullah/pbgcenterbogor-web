@@ -7,7 +7,7 @@
  },
  {
   "slug": "biaya-pbg-kota-bogor",
-  "title": "Biaya PBG di Kota Bogor: Rumus Retribusi dan Cara Menghitungnya",
+  "title": "Harga dan Biaya PBG di Kota Bogor: Rumus Retribusi dan Cara Menghitungnya",
   "cluster": "harga-pbg",
   "date": "2026-12-04"
  },
@@ -61,7 +61,7 @@
  },
  {
   "slug": "jasa-pbg-bogor-barat-kota-bogor-alur-dan-dokumen-yang-disiapkan",
-  "title": "Jasa PBG Bogor Barat, Kota Bogor: Alur dan Dokumen yang Disiapkan",
+  "title": "Jasa PBG dan SLF Bogor Barat, Kota Bogor: Alur dan Dokumen",
   "cluster": "pbg-bogor",
   "date": "2026-12-18"
  },
@@ -103,13 +103,13 @@
  },
  {
   "slug": "slf-pabrik-cileungsi-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
-  "title": "SLF Pabrik Cileungsi: Pemeriksaan Kelaikan Fungsi di Kabupaten Bogor",
+  "title": "PBG dan SLF Pabrik Cileungsi: Panduan di Kabupaten Bogor",
   "cluster": "slf-kab-bogor",
   "date": "2026-12-18"
  },
  {
   "slug": "slf-rumah-kos-bogor-selatan-pemeriksaan-kelaikan-fungsi-di-kota-bogor",
-  "title": "SLF Rumah Kos Bogor Selatan: Pemeriksaan Kelaikan Fungsi di Kota Bogor",
+  "title": "PBG dan SLF Rumah Kos Bogor Selatan: Panduan Pengurusan di Kota Bogor",
   "cluster": "slf-bogor",
   "date": "2026-12-18"
  },
@@ -180,27 +180,9 @@
   "date": "2026-12-20"
  },
  {
-  "slug": "jasa-slf-bogor-barat-kota-bogor-tahapan-pemeriksaan-bangunan",
-  "title": "Jasa SLF Bogor Barat, Kota Bogor: Tahapan Pemeriksaan Bangunan",
-  "cluster": "slf-bogor",
-  "date": "2026-12-23"
- },
- {
   "slug": "pbg-masjid-ciawi-panduan-pengurusan-di-kabupaten-bogor",
   "title": "PBG Masjid Ciawi: Panduan Pengurusan di Kabupaten Bogor",
   "cluster": "pbg-kab-bogor",
-  "date": "2026-12-23"
- },
- {
-  "slug": "pbg-pabrik-cileungsi-panduan-pengurusan-di-kabupaten-bogor",
-  "title": "PBG Pabrik Cileungsi: Panduan Pengurusan di Kabupaten Bogor",
-  "cluster": "pbg-kab-bogor",
-  "date": "2026-12-23"
- },
- {
-  "slug": "pbg-rumah-kos-bogor-selatan-panduan-pengurusan-di-kota-bogor",
-  "title": "PBG Rumah Kos Bogor Selatan: Panduan Pengurusan di Kota Bogor",
-  "cluster": "pbg-bogor",
   "date": "2026-12-23"
  },
  {
@@ -225,12 +207,6 @@
   "slug": "slf-kantor-tanah-sareal-pemeriksaan-kelaikan-fungsi-di-kota-bogor",
   "title": "SLF Kantor Tanah Sareal: Pemeriksaan Kelaikan Fungsi di Kota Bogor",
   "cluster": "slf-bogor",
-  "date": "2026-12-23"
- },
- {
-  "slug": "slf-rumah-sakit-bogor-utara-pemeriksaan-kelaikan-fungsi-di-kota-bogor",
-  "title": "SLF Rumah Sakit Bogor Utara: Pemeriksaan Kelaikan Fungsi di Kota Bogor",
-  "cluster": "slf-rumah-sakit",
   "date": "2026-12-23"
  },
  {

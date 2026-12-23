@@ -10,6 +10,9 @@ Brand: PBG Center Bogor, konsultan swasta jasa PBG & SLF untuk seluruh Bogor: Ko
 - `plan/titles/01.json` sampai `plan/titles/21.json` (50 judul per file) berisi 1000 judul yang disusun dari rekap 1000 kata kunci (Sheet "Rekap 1000 Kata Kunci PBG & SLF Bogor"). Setiap entri punya `keyword`, `kecamatan`, `layanan` (PBG/SLF), `jenis_bangunan`, `cluster`, `service_link`.
 - Ambil judul berstatus `planned` SESUAI URUTAN: file 01, 02, dst., dan urutan di dalam file (sudah diurutkan dari prioritas tertinggi dan sudah dicampur antar kecamatan dan topik).
 - Lewati judul yang topiknya sudah dibahas artikel lain di `content/articles.json`; tandai `skipped` dengan alasan.
+- Satu artikel untuk PBG dan SLF bila jenis bangunan dan kecamatannya sama (permintaan pemilik 24 Des 2026: halaman mirip digabung). Bila pasangannya sudah terbit di `content/articles.json`, jangan terbitkan artikel kedua: tandai `skipped` dengan alasan "sudah digabung: <slug>".
+- Jangan membuat halaman yang bersaing dengan halaman utama: jasa PBG `/pbg-kota-bogor`, jasa SLF `/layanan/slf-sertifikat-laik-fungsi`, biaya `/artikel/biaya-pbg-kota-bogor`, syarat dan cara `/artikel/syarat-pbg-kota-bogor`.
+- Halaman yang digabung dialihkan lewat `_redirects`. Jangan menautkan ke alamat lama dan jangan menghapus barisnya.
 - Jangan menambah judul baru kecuali pemilik meminta.
 
 ## Kata kunci

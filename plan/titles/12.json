@@ -40,7 +40,7 @@
   "layanan": "SLF",
   "jenis_bangunan": "apartemen",
   "cluster": "umum-bogor",
-  "service_link": "/slf-kota-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "status": "planned"
  },
  {
@@ -51,7 +51,7 @@
   "layanan": "SLF",
   "jenis_bangunan": "gereja",
   "cluster": "slf-bogor",
-  "service_link": "/slf-kota-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "status": "planned"
  },
  {
@@ -73,7 +73,7 @@
   "layanan": "SLF",
   "jenis_bangunan": "Umum",
   "cluster": "slf-bogor",
-  "service_link": "/slf-kota-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "status": "planned"
  },
  {
@@ -282,7 +282,7 @@
   "layanan": "SLF",
   "jenis_bangunan": "gedung serbaguna",
   "cluster": "umum-bogor",
-  "service_link": "/slf-kota-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "status": "planned"
  },
  {
@@ -304,7 +304,7 @@
   "layanan": "SLF",
   "jenis_bangunan": "Umum",
   "cluster": "slf-bogor",
-  "service_link": "/slf-kota-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "status": "planned"
  },
  {
@@ -337,7 +337,7 @@
   "layanan": "SLF",
   "jenis_bangunan": "ruko",
   "cluster": "slf-bogor",
-  "service_link": "/slf-kota-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "status": "planned"
  },
  {
@@ -348,7 +348,7 @@
   "layanan": "SLF",
   "jenis_bangunan": "restoran",
   "cluster": "slf-bogor",
-  "service_link": "/slf-kota-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "status": "planned"
  },
  {
@@ -524,7 +524,7 @@
   "layanan": "SLF",
   "jenis_bangunan": "menara BTS",
   "cluster": "umum-bogor",
-  "service_link": "/slf-kota-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "status": "planned"
  },
  {
@@ -535,7 +535,7 @@
   "layanan": "SLF",
   "jenis_bangunan": "gedung serbaguna",
   "cluster": "slf-bogor",
-  "service_link": "/slf-kota-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "status": "planned"
  },
  {

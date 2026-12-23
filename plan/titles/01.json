@@ -55,7 +55,7 @@
   "layanan": "SLF",
   "jenis_bangunan": "rumah kos",
   "cluster": "slf-bogor",
-  "service_link": "/slf-kota-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "status": "published",
   "published": "2026-12-18"
  },
@@ -163,7 +163,7 @@
   "layanan": "SLF",
   "jenis_bangunan": "gedung parkir",
   "cluster": "umum-bogor",
-  "service_link": "/slf-kota-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "status": "published",
   "published": "2026-12-20"
  },
@@ -308,9 +308,10 @@
   "layanan": "SLF",
   "jenis_bangunan": "Umum",
   "cluster": "slf-bogor",
-  "service_link": "/slf-kota-bogor",
-  "status": "published",
-  "published": "2026-12-23"
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "merged",
+  "published": "2026-12-23",
+  "merged_into": "jasa-pbg-bogor-barat-kota-bogor-alur-dan-dokumen-yang-disiapkan"
  },
  {
   "slug": "pbg-rumah-kos-bogor-selatan-panduan-pengurusan-di-kota-bogor",
@@ -321,8 +322,9 @@
   "jenis_bangunan": "rumah kos",
   "cluster": "pbg-bogor",
   "service_link": "/pbg-kota-bogor",
-  "status": "published",
-  "published": "2026-12-23"
+  "status": "merged",
+  "published": "2026-12-23",
+  "merged_into": "slf-rumah-kos-bogor-selatan-pemeriksaan-kelaikan-fungsi-di-kota-bogor"
  },
  {
   "slug": "slf-kafe-bogor-tengah-pemeriksaan-kelaikan-fungsi-di-kota-bogor",
@@ -332,7 +334,7 @@
   "layanan": "SLF",
   "jenis_bangunan": "kafe",
   "cluster": "slf-bogor",
-  "service_link": "/slf-kota-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "status": "published",
   "published": "2026-12-23"
  },
@@ -344,7 +346,7 @@
   "layanan": "SLF",
   "jenis_bangunan": "hotel",
   "cluster": "slf-hotel",
-  "service_link": "/slf-kota-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "status": "published",
   "published": "2026-12-23"
  },
@@ -356,9 +358,10 @@
   "layanan": "SLF",
   "jenis_bangunan": "rumah sakit",
   "cluster": "slf-rumah-sakit",
-  "service_link": "/slf-kota-bogor",
-  "status": "published",
-  "published": "2026-12-23"
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
+  "status": "merged",
+  "published": "2026-12-23",
+  "merged_into": "slf-rumah-sakit-dan-persyaratan-teknis-bangunan-kemenkes"
  },
  {
   "slug": "slf-kantor-tanah-sareal-pemeriksaan-kelaikan-fungsi-di-kota-bogor",
@@ -368,7 +371,7 @@
   "layanan": "SLF",
   "jenis_bangunan": "kantor",
   "cluster": "slf-bogor",
-  "service_link": "/slf-kota-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "status": "published",
   "published": "2026-12-23"
  },
@@ -406,8 +409,9 @@
   "jenis_bangunan": "pabrik",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "published",
-  "published": "2026-12-23"
+  "status": "merged",
+  "published": "2026-12-23",
+  "merged_into": "slf-pabrik-cileungsi-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor"
  },
  {
   "slug": "pbg-cold-storage-citeureup-panduan-pengurusan-di-kabupaten-bogor",
@@ -428,7 +432,7 @@
   "layanan": "SLF",
   "jenis_bangunan": "showroom",
   "cluster": "umum-bogor",
-  "service_link": "/slf-kota-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "status": "planned"
  },
  {

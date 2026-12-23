@@ -18,7 +18,7 @@
   "layanan": "SLF",
   "jenis_bangunan": "rumah kos",
   "cluster": "slf-bogor",
-  "service_link": "/slf-kota-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "status": "planned"
  },
  {
@@ -216,7 +216,7 @@
   "layanan": "SLF",
   "jenis_bangunan": "papan reklame",
   "cluster": "umum-bogor",
-  "service_link": "/slf-kota-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "status": "planned"
  },
  {
@@ -238,7 +238,7 @@
   "layanan": "SLF",
   "jenis_bangunan": "Umum",
   "cluster": "slf-bogor",
-  "service_link": "/slf-kota-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "status": "planned"
  },
  {
@@ -249,7 +249,7 @@
   "layanan": "SLF",
   "jenis_bangunan": "Umum",
   "cluster": "slf-bogor",
-  "service_link": "/slf-kota-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "status": "planned"
  },
  {
@@ -271,7 +271,7 @@
   "layanan": "SLF",
   "jenis_bangunan": "kafe",
   "cluster": "slf-bogor",
-  "service_link": "/slf-kota-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "status": "planned"
  },
  {
@@ -282,7 +282,7 @@
   "layanan": "SLF",
   "jenis_bangunan": "hotel",
   "cluster": "slf-hotel",
-  "service_link": "/slf-kota-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "status": "planned"
  },
  {
@@ -458,7 +458,7 @@
   "layanan": "SLF",
   "jenis_bangunan": "kolam renang",
   "cluster": "umum-bogor",
-  "service_link": "/slf-kota-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "status": "planned"
  },
  {
@@ -480,7 +480,7 @@
   "layanan": "SLF",
   "jenis_bangunan": "Umum",
   "cluster": "slf-bogor",
-  "service_link": "/slf-kota-bogor",
+  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "status": "planned"
  },
  {
