@@ -26,8 +26,10 @@ Artikel baru hanya untuk mendukung delapan kata kunci ini, karena pencarinya sud
 - Istilah IMB dipakai untuk menjawab pencari, tetapi jelaskan bahwa IMB baru tidak lagi diterbitkan dan izinnya sekarang PBG. Jangan menawarkan "pembuatan IMB".
 
 ## Memilih judul
-- `plan/titles/01.json` memuat 40 judul prioritas di bagian atas (berstatus `planned`, sudah diselang-seling antar prioritas). Ambil SESUAI URUTAN.
-- 968 judul lama (jenis bangunan × kecamatan) berstatus `ditunda` di file 01–21. Jangan menulis judul `ditunda`. Pemilik yang memutuskan bila sebagian akan diaktifkan lagi.
+- `plan/titles/01.json` memuat 180 judul prioritas di bagian atas (berstatus `planned`, sudah diselang-seling antar prioritas). Ambil SESUAI URUTAN.
+- 968 judul lama (jenis bangunan × kecamatan) sudah diubah ke kata kunci prioritas dan berstatus `diubah` (permintaan pemilik 24 Des 2026). `artikel_prioritas` menunjukkan artikel yang sekarang membahasnya. Jangan menulis judul `diubah` sebagai artikel sendiri.
+- Judul tingkat Bogor: artikel "jasa PBG ..." membahas membangun atau mengubah bangunan, artikel "SLF ..." membahas bangunan yang dipakai. Jangan mengulang isi pasangannya, cukup tautkan.
+- Judul "Biaya ..." hanya ditulis bila ada penjelasan yang khas untuk jenis bangunan itu. Bila isinya akan sama dengan artikel biaya lain, tandai `skipped` dengan alasan.
 - Lewati judul yang topiknya sudah dibahas artikel lain di `content/articles.json`; tandai `skipped` dengan alasan.
 - Satu artikel untuk PBG dan SLF bila jenis bangunan dan kecamatannya sama (permintaan pemilik 24 Des 2026: halaman mirip digabung). Bila pasangannya sudah terbit di `content/articles.json`, jangan terbitkan artikel kedua: tandai `skipped` dengan alasan "sudah digabung: <slug>".
 - Jangan membuat halaman yang bersaing dengan halaman utama: jasa PBG `/pbg-kota-bogor`, jasa SLF `/layanan/slf-sertifikat-laik-fungsi`, biaya `/artikel/biaya-pbg-kota-bogor`, syarat dan cara `/artikel/syarat-pbg-kota-bogor`.

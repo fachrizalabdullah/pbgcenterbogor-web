@@ -8,7 +8,10 @@
   "jenis_bangunan": "gudang",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 1,
+  "kata_kunci_prioritas": "jasa PBG Bogor",
+  "artikel_prioritas": "jasa-pbg-gudang-bogor-rangka-baja-lantai-kerja-dan-akses-truk"
  },
  {
   "slug": "pbg-masjid-kemang-panduan-pengurusan-di-kabupaten-bogor",
@@ -19,7 +22,10 @@
   "jenis_bangunan": "masjid",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 1,
+  "kata_kunci_prioritas": "jasa PBG Bogor",
+  "artikel_prioritas": "jasa-pbg-rumah-ibadah-di-bogor-masjid-musala-dan-gereja"
  },
  {
   "slug": "slf-untuk-izin-usaha-oss-di-ciomas-kabupaten-bogor",
@@ -30,7 +36,10 @@
   "jenis_bangunan": "Umum",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 2,
+  "kata_kunci_prioritas": "jasa SLF Bogor",
+  "artikel_prioritas": "slf-untuk-izin-usaha-di-oss-kapan-diminta-dan-apa-yang-disiapkan"
  },
  {
   "slug": "syarat-slf-kafe-di-dramaga-kabupaten-bogor",
@@ -41,7 +50,10 @@
   "jenis_bangunan": "kafe",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 7,
+  "kata_kunci_prioritas": "jasa SLF Bogor",
+  "artikel_prioritas": "jasa-slf-restoran-dan-kafe-di-bogor-dapur-gas-dan-kapasitas"
  },
  {
   "slug": "jasa-slf-ciawi-kabupaten-bogor-tahapan-pemeriksaan-bangunan",
@@ -52,7 +64,10 @@
   "jenis_bangunan": "Umum",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 1,
+  "kata_kunci_prioritas": "jasa PBG Bogor",
+  "artikel_prioritas": "jasa-pbg-ciawi-rumah-rumah-makan-dan-penginapan-di-jalur-puncak"
  },
  {
   "slug": "slf-mal-di-bogor-persyaratan-dan-tahapan-untuk-pemilik-bangunan",
@@ -63,7 +78,10 @@
   "jenis_bangunan": "mal",
   "cluster": "umum-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 7,
+  "kata_kunci_prioritas": "jasa SLF Bogor",
+  "artikel_prioritas": "jasa-slf-mal-dan-pasar-di-bogor-pengunjung-eskalator-dan-penyewa"
  },
  {
   "slug": "pbg-klinik-bogor-barat-panduan-pengurusan-di-kota-bogor",
@@ -74,7 +92,10 @@
   "jenis_bangunan": "klinik",
   "cluster": "pbg-bogor",
   "service_link": "/pbg-kota-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 1,
+  "kata_kunci_prioritas": "jasa PBG Bogor",
+  "artikel_prioritas": "jasa-pbg-klinik-bogor-alur-pasien-limbah-dan-akses-difabel"
  },
  {
   "slug": "pbg-sekolah-bogor-selatan-panduan-pengurusan-di-kota-bogor",
@@ -85,7 +106,10 @@
   "jenis_bangunan": "sekolah",
   "cluster": "pbg-bogor",
   "service_link": "/pbg-kota-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 1,
+  "kata_kunci_prioritas": "jasa PBG Bogor",
+  "artikel_prioritas": "jasa-pbg-sekolah-bogor-ruang-kelas-tangga-dan-halaman-kumpul"
  },
  {
   "slug": "pbg-masjid-bogor-tengah-panduan-pengurusan-di-kota-bogor",
@@ -96,7 +120,10 @@
   "jenis_bangunan": "masjid",
   "cluster": "pbg-bogor",
   "service_link": "/pbg-kota-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 1,
+  "kata_kunci_prioritas": "jasa PBG Bogor",
+  "artikel_prioritas": "jasa-pbg-rumah-ibadah-di-bogor-masjid-musala-dan-gereja"
  },
  {
   "slug": "pbg-gedung-serbaguna-bogor-timur-panduan-pengurusan-di-kota-bogor",
@@ -107,7 +134,10 @@
   "jenis_bangunan": "gedung serbaguna",
   "cluster": "pbg-bogor",
   "service_link": "/pbg-kota-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 1,
+  "kata_kunci_prioritas": "jasa PBG Bogor",
+  "artikel_prioritas": "jasa-pbg-gedung-serbaguna-di-bogor-bentang-lebar-kapasitas-dan-pintu"
  },
  {
   "slug": "slf-untuk-izin-usaha-oss-di-bogor-utara-kota-bogor",
@@ -118,7 +148,10 @@
   "jenis_bangunan": "Umum",
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 2,
+  "kata_kunci_prioritas": "jasa SLF Bogor",
+  "artikel_prioritas": "slf-untuk-izin-usaha-di-oss-kapan-diminta-dan-apa-yang-disiapkan"
  },
  {
   "slug": "jasa-slf-tanah-sareal-kota-bogor-tahapan-pemeriksaan-bangunan",
@@ -129,7 +162,10 @@
   "jenis_bangunan": "Umum",
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 1,
+  "kata_kunci_prioritas": "jasa PBG Bogor",
+  "artikel_prioritas": "jasa-pbg-tanah-sareal-koridor-sholeh-iskandar-dan-perumahan"
  },
  {
   "slug": "slf-sekolah-cibinong-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -140,7 +176,10 @@
   "jenis_bangunan": "sekolah",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 7,
+  "kata_kunci_prioritas": "jasa SLF Bogor",
+  "artikel_prioritas": "jasa-slf-sekolah-di-bogor-gedung-tangga-dan-evakuasi-siswa"
  },
  {
   "slug": "pbg-perumahan-gunung-putri-panduan-pengurusan-di-kabupaten-bogor",
@@ -151,7 +190,10 @@
   "jenis_bangunan": "perumahan",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 1,
+  "kata_kunci_prioritas": "jasa PBG Bogor",
+  "artikel_prioritas": "jasa-pbg-perumahan-bogor-untuk-pengembang-site-plan-sampai-unit"
  },
  {
   "slug": "slf-masjid-cileungsi-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -162,7 +204,10 @@
   "jenis_bangunan": "masjid",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 7,
+  "kata_kunci_prioritas": "jasa SLF Bogor",
+  "artikel_prioritas": "jasa-slf-rumah-ibadah-di-bogor-masjid-musala-dan-gereja"
  },
  {
   "slug": "imb-lama-ke-pbg-di-citeureup-kabupaten-bogor-kapan-perlu-diurus",
@@ -173,7 +218,10 @@
   "jenis_bangunan": "Umum",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 3,
+  "kata_kunci_prioritas": "jasa IMB Bogor",
+  "artikel_prioritas": "syarat-imb-rumah-di-bogor-sekarang-dokumen-pbg-yang-menggantikannya"
  },
  {
   "slug": "pbg-cold-storage-di-bogor-persyaratan-dan-tahapan-untuk-pemilik-bangunan",
@@ -184,7 +232,10 @@
   "jenis_bangunan": "cold storage",
   "cluster": "umum-bogor",
   "service_link": "/pbg-kota-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 1,
+  "kata_kunci_prioritas": "jasa PBG Bogor",
+  "artikel_prioritas": "jasa-pbg-cold-storage-di-bogor-panel-dingin-lantai-dan-daya-listrik"
  },
  {
   "slug": "syarat-pbg-kantor-di-babakan-madang-kabupaten-bogor",
@@ -195,7 +246,10 @@
   "jenis_bangunan": "kantor",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 1,
+  "kata_kunci_prioritas": "jasa PBG Bogor",
+  "artikel_prioritas": "jasa-pbg-kantor-bogor-bangunan-baru-rumah-kantor-dan-tambah-lantai"
  },
  {
   "slug": "jasa-pbg-sukaraja-kabupaten-bogor-alur-dan-dokumen-yang-disiapkan",
@@ -206,7 +260,10 @@
   "jenis_bangunan": "Umum",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 1,
+  "kata_kunci_prioritas": "jasa PBG Bogor",
+  "artikel_prioritas": "jasa-pbg-sukaraja-perumahan-gudang-dan-tempat-usaha"
  },
  {
   "slug": "slf-rumah-kos-bojonggede-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -217,7 +274,10 @@
   "jenis_bangunan": "rumah kos",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 7,
+  "kata_kunci_prioritas": "jasa SLF Bogor",
+  "artikel_prioritas": "jasa-slf-rumah-kos-di-bogor-kos-bertingkat-dan-kos-besar"
  },
  {
   "slug": "slf-minimarket-tajurhalang-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -228,7 +288,10 @@
   "jenis_bangunan": "minimarket",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 7,
+  "kata_kunci_prioritas": "jasa SLF Bogor",
+  "artikel_prioritas": "slf-minimarket-bogor-bangunan-sewa-listrik-dan-jalur-keluar"
  },
  {
   "slug": "slf-pesantren-parung-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -239,7 +302,10 @@
   "jenis_bangunan": "pesantren",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 7,
+  "kata_kunci_prioritas": "jasa SLF Bogor",
+  "artikel_prioritas": "slf-pesantren-bogor-asrama-dapur-dan-evakuasi-santri"
  },
  {
   "slug": "slf-klinik-gunung-sindur-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -250,7 +316,10 @@
   "jenis_bangunan": "klinik",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 7,
+  "kata_kunci_prioritas": "jasa SLF Bogor",
+  "artikel_prioritas": "jasa-slf-klinik-bogor-ruko-klinik-gedung-sendiri-dan-rawat-inap"
  },
  {
   "slug": "pbg-renovasi-dan-tambah-lantai-di-kemang-kabupaten-bogor",
@@ -261,7 +330,10 @@
   "jenis_bangunan": "Umum",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 3,
+  "kata_kunci_prioritas": "jasa IMB Bogor",
+  "artikel_prioritas": "imb-tidak-sesuai-bangunan-cara-mengurus-pbg-perubahan"
  },
  {
   "slug": "konsultan-slf-ciomas-kabupaten-bogor-cara-memilih-dan-lingkup-kerja",
@@ -272,7 +344,10 @@
   "jenis_bangunan": "Umum",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 1,
+  "kata_kunci_prioritas": "jasa PBG Bogor",
+  "artikel_prioritas": "jasa-pbg-ciomas-dan-tamansari-perumahan-dan-lahan-kaki-gunung-salak"
  },
  {
   "slug": "syarat-pbg-kafe-di-dramaga-kabupaten-bogor",
@@ -283,7 +358,10 @@
   "jenis_bangunan": "kafe",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 1,
+  "kata_kunci_prioritas": "jasa PBG Bogor",
+  "artikel_prioritas": "jasa-pbg-kafe-dan-restoran-di-bogor-area-luar-dapur-dan-parkir"
  },
  {
   "slug": "slf-villa-ciawi-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -294,7 +372,10 @@
   "jenis_bangunan": "villa",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 7,
+  "kata_kunci_prioritas": "jasa SLF Bogor",
+  "artikel_prioritas": "slf-villa-puncak-dan-glamping-lereng-drainase-dan-evakuasi"
  },
  {
   "slug": "slf-cold-storage-di-bogor-persyaratan-dan-tahapan-untuk-pemilik-bangunan",
@@ -305,7 +386,10 @@
   "jenis_bangunan": "cold storage",
   "cluster": "umum-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 7,
+  "kata_kunci_prioritas": "jasa SLF Bogor",
+  "artikel_prioritas": "slf-cold-storage-citeureup-kabupaten-bogor"
  },
  {
   "slug": "slf-rumah-sakit-bogor-barat-pemeriksaan-kelaikan-fungsi-di-kota-bogor",
@@ -316,7 +400,10 @@
   "jenis_bangunan": "rumah sakit",
   "cluster": "slf-rumah-sakit",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 7,
+  "kata_kunci_prioritas": "jasa SLF Bogor",
+  "artikel_prioritas": "slf-rumah-sakit-dan-persyaratan-teknis-bangunan-kemenkes"
  },
  {
   "slug": "slf-kantor-bogor-selatan-pemeriksaan-kelaikan-fungsi-di-kota-bogor",
@@ -327,7 +414,10 @@
   "jenis_bangunan": "kantor",
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 7,
+  "kata_kunci_prioritas": "jasa SLF Bogor",
+  "artikel_prioritas": "jasa-slf-kantor-bogor-gedung-sendiri-sewa-dan-bertingkat"
  },
  {
   "slug": "slf-gereja-bogor-tengah-pemeriksaan-kelaikan-fungsi-di-kota-bogor",
@@ -338,7 +428,10 @@
   "jenis_bangunan": "gereja",
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 7,
+  "kata_kunci_prioritas": "jasa SLF Bogor",
+  "artikel_prioritas": "jasa-slf-rumah-ibadah-di-bogor-masjid-musala-dan-gereja"
  },
  {
   "slug": "pbg-renovasi-dan-tambah-lantai-di-bogor-timur-kota-bogor",
@@ -349,7 +442,10 @@
   "jenis_bangunan": "Umum",
   "cluster": "pbg-bogor",
   "service_link": "/pbg-kota-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 3,
+  "kata_kunci_prioritas": "jasa IMB Bogor",
+  "artikel_prioritas": "imb-tidak-sesuai-bangunan-cara-mengurus-pbg-perubahan"
  },
  {
   "slug": "konsultan-slf-bogor-utara-kota-bogor-cara-memilih-dan-lingkup-kerja",
@@ -360,7 +456,10 @@
   "jenis_bangunan": "Umum",
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 1,
+  "kata_kunci_prioritas": "jasa PBG Bogor",
+  "artikel_prioritas": "jasa-pbg-bogor-utara-tempat-usaha-gudang-dan-rumah-tinggal"
  },
  {
   "slug": "pbg-rumah-tinggal-tanah-sareal-panduan-pengurusan-di-kota-bogor",
@@ -371,7 +470,10 @@
   "jenis_bangunan": "rumah tinggal",
   "cluster": "pbg-bogor",
   "service_link": "/pbg-kota-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 1,
+  "kata_kunci_prioritas": "jasa PBG Bogor",
+  "artikel_prioritas": "jasa-pbg-rumah-tinggal-bogor-pekerjaan-dari-survei-sampai-terbit"
  },
  {
   "slug": "pbg-sekolah-cibinong-panduan-pengurusan-di-kabupaten-bogor",
@@ -382,7 +484,10 @@
   "jenis_bangunan": "sekolah",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 1,
+  "kata_kunci_prioritas": "jasa PBG Bogor",
+  "artikel_prioritas": "jasa-pbg-sekolah-bogor-ruang-kelas-tangga-dan-halaman-kumpul"
  },
  {
   "slug": "pbg-rumah-tinggal-gunung-putri-panduan-pengurusan-di-kabupaten-bogor",
@@ -393,7 +498,10 @@
   "jenis_bangunan": "rumah tinggal",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 1,
+  "kata_kunci_prioritas": "jasa PBG Bogor",
+  "artikel_prioritas": "jasa-pbg-rumah-tinggal-bogor-pekerjaan-dari-survei-sampai-terbit"
  },
  {
   "slug": "pbg-masjid-cileungsi-panduan-pengurusan-di-kabupaten-bogor",
@@ -404,7 +512,10 @@
   "jenis_bangunan": "masjid",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 1,
+  "kata_kunci_prioritas": "jasa PBG Bogor",
+  "artikel_prioritas": "jasa-pbg-rumah-ibadah-di-bogor-masjid-musala-dan-gereja"
  },
  {
   "slug": "slf-untuk-izin-usaha-oss-di-citeureup-kabupaten-bogor",
@@ -415,7 +526,10 @@
   "jenis_bangunan": "Umum",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 2,
+  "kata_kunci_prioritas": "jasa SLF Bogor",
+  "artikel_prioritas": "slf-untuk-izin-usaha-di-oss-kapan-diminta-dan-apa-yang-disiapkan"
  },
  {
   "slug": "pbg-klinik-di-bogor-persyaratan-dan-tahapan-untuk-pemilik-bangunan",
@@ -426,7 +540,10 @@
   "jenis_bangunan": "klinik",
   "cluster": "umum-bogor",
   "service_link": "/pbg-kota-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 1,
+  "kata_kunci_prioritas": "jasa PBG Bogor",
+  "artikel_prioritas": "jasa-pbg-klinik-bogor-alur-pasien-limbah-dan-akses-difabel"
  },
  {
   "slug": "syarat-slf-ruko-di-babakan-madang-kabupaten-bogor",
@@ -437,7 +554,10 @@
   "jenis_bangunan": "ruko",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 7,
+  "kata_kunci_prioritas": "jasa SLF Bogor",
+  "artikel_prioritas": "jasa-slf-ruko-bogor-pemeriksaan-untuk-toko-kantor-dan-klinik"
  },
  {
   "slug": "jasa-slf-sukaraja-kabupaten-bogor-tahapan-pemeriksaan-bangunan",
@@ -448,7 +568,10 @@
   "jenis_bangunan": "Umum",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 1,
+  "kata_kunci_prioritas": "jasa PBG Bogor",
+  "artikel_prioritas": "jasa-pbg-sukaraja-perumahan-gudang-dan-tempat-usaha"
  },
  {
   "slug": "pbg-rumah-kos-bojonggede-panduan-pengurusan-di-kabupaten-bogor",
@@ -459,7 +582,10 @@
   "jenis_bangunan": "rumah kos",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 1,
+  "kata_kunci_prioritas": "jasa PBG Bogor",
+  "artikel_prioritas": "jasa-pbg-rumah-kos-bogor-jumlah-kamar-tangga-dan-parkir"
  },
  {
   "slug": "pbg-minimarket-tajurhalang-panduan-pengurusan-di-kabupaten-bogor",
@@ -470,7 +596,10 @@
   "jenis_bangunan": "minimarket",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 1,
+  "kata_kunci_prioritas": "jasa PBG Bogor",
+  "artikel_prioritas": "jasa-pbg-minimarket-di-bogor-lahan-sewa-parkir-dan-tampak-depan"
  },
  {
   "slug": "pbg-pesantren-parung-panduan-pengurusan-di-kabupaten-bogor",
@@ -481,7 +610,10 @@
   "jenis_bangunan": "pesantren",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 1,
+  "kata_kunci_prioritas": "jasa PBG Bogor",
+  "artikel_prioritas": "jasa-pbg-pesantren-di-bogor-asrama-ruang-belajar-dan-dapur-umum"
  },
  {
   "slug": "pbg-klinik-gunung-sindur-panduan-pengurusan-di-kabupaten-bogor",
@@ -492,7 +624,10 @@
   "jenis_bangunan": "klinik",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 1,
+  "kata_kunci_prioritas": "jasa PBG Bogor",
+  "artikel_prioritas": "jasa-pbg-klinik-bogor-alur-pasien-limbah-dan-akses-difabel"
  },
  {
   "slug": "slf-bangunan-eksisting-di-kemang-kabupaten-bogor",
@@ -503,7 +638,10 @@
   "jenis_bangunan": "Umum",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 2,
+  "kata_kunci_prioritas": "jasa SLF Bogor",
+  "artikel_prioritas": "slf-bangunan-eksisting-di-bogor-ukur-ulang-uji-dan-perbaikan"
  },
  {
   "slug": "syarat-slf-rumah-kos-di-ciomas-kabupaten-bogor",
@@ -514,7 +652,10 @@
   "jenis_bangunan": "rumah kos",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 7,
+  "kata_kunci_prioritas": "jasa SLF Bogor",
+  "artikel_prioritas": "jasa-slf-rumah-kos-di-bogor-kos-bertingkat-dan-kos-besar"
  },
  {
   "slug": "syarat-slf-sekolah-di-dramaga-kabupaten-bogor",
@@ -525,7 +666,10 @@
   "jenis_bangunan": "sekolah",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 7,
+  "kata_kunci_prioritas": "jasa SLF Bogor",
+  "artikel_prioritas": "jasa-slf-sekolah-di-bogor-gedung-tangga-dan-evakuasi-siswa"
  },
  {
   "slug": "pbg-villa-ciawi-panduan-pengurusan-di-kabupaten-bogor",
@@ -536,7 +680,10 @@
   "jenis_bangunan": "villa",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 1,
+  "kata_kunci_prioritas": "jasa PBG Bogor",
+  "artikel_prioritas": "jasa-pbg-villa-bogor-lereng-dinding-penahan-dan-sempadan-sungai"
  },
  {
   "slug": "slf-klinik-di-bogor-persyaratan-dan-tahapan-untuk-pemilik-bangunan",
@@ -547,6 +694,9 @@
   "jenis_bangunan": "klinik",
   "cluster": "umum-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
-  "status": "ditunda"
+  "status": "diubah",
+  "prioritas": 7,
+  "kata_kunci_prioritas": "jasa SLF Bogor",
+  "artikel_prioritas": "jasa-slf-klinik-bogor-ruko-klinik-gedung-sendiri-dan-rawat-inap"
  }
 ]
