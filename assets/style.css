@@ -39,3 +39,14 @@ form.needs label{display:block;font-weight:600;font-size:.92rem;margin-bottom:12
 .wa-float{width:auto;height:auto;padding:12px 18px 12px 14px;border-radius:999px;display:flex;align-items:center;gap:8px;font-size:15px;line-height:1}
 .wa-float .wa-ico{display:block;flex:none}
 @media (max-width:480px){.wa-float{right:14px;bottom:14px;padding:11px 15px 11px 12px;font-size:14px}}
+
+/* Beranda ringkas 25 Des 2026 */
+.need-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.need{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--acc);border-radius:14px;padding:22px;display:flex;flex-direction:column}
+.need img{width:64px;height:64px}.need h3{margin:.4em 0 .3em;font-size:1.15rem}.need h3 a{color:var(--g);text-decoration:none}.need h3 a:hover{text-decoration:underline}
+.need p{margin:0 0 16px;color:var(--mut)}.need .btn{margin-top:auto;text-align:center}
+.links-row{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font-size:.95rem}.links-row b{color:var(--g)}
+.steps.steps4{grid-template-columns:repeat(4,1fr)}
+.cta-band{background:var(--g);color:#f7f0e3}.cta-band h2{color:#fff}.cta-band p{max-width:760px;opacity:.92}.cta-band .btn-ghost{background:transparent;color:#fff;border-color:#f7f0e3}
+@media(max-width:900px){.need-grid{grid-template-columns:1fr}.steps.steps4{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.steps.steps4{grid-template-columns:1fr}.hero{padding:56px 0 48px}.ticks{gap:6px 14px;font-size:.95rem}}
