@@ -8,7 +8,7 @@
   "jenis_bangunan": "pesantren",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "slf-masjid-cariu-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -19,7 +19,7 @@
   "jenis_bangunan": "masjid",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "pbg-bengkel-di-bogor-persyaratan-dan-tahapan-untuk-pemilik-bangunan",
@@ -30,6 +30,6 @@
   "jenis_bangunan": "bengkel",
   "cluster": "umum-bogor",
   "service_link": "/pbg-kota-bogor",
-  "status": "planned"
+  "status": "ditunda"
  }
 ]

@@ -8,7 +8,7 @@
   "jenis_bangunan": "SPBU",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "slf-ruko-rumpin-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -19,7 +19,7 @@
   "jenis_bangunan": "ruko",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "slf-hotel-cisarua-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -30,7 +30,7 @@
   "jenis_bangunan": "hotel",
   "cluster": "slf-hotel",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "slf-restoran-megamendung-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -41,7 +41,7 @@
   "jenis_bangunan": "restoran",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "slf-kafe-caringin-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -52,7 +52,7 @@
   "jenis_bangunan": "kafe",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "jasa-slf-cigombong-kabupaten-bogor-tahapan-pemeriksaan-bangunan",
@@ -63,7 +63,7 @@
   "jenis_bangunan": "Umum",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "pbg-hotel-cijeruk-panduan-pengurusan-di-kabupaten-bogor",
@@ -74,7 +74,7 @@
   "jenis_bangunan": "hotel",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "pbg-restoran-tamansari-panduan-pengurusan-di-kabupaten-bogor",
@@ -85,7 +85,7 @@
   "jenis_bangunan": "restoran",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "pbg-ruko-ciampea-panduan-pengurusan-di-kabupaten-bogor",
@@ -96,7 +96,7 @@
   "jenis_bangunan": "ruko",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "pbg-perumahan-ciseeng-panduan-pengurusan-di-kabupaten-bogor",
@@ -107,7 +107,7 @@
   "jenis_bangunan": "perumahan",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "slf-sekolah-rancabungur-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -118,7 +118,7 @@
   "jenis_bangunan": "sekolah",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "pbg-toko-leuwiliang-panduan-pengurusan-di-kabupaten-bogor",
@@ -129,7 +129,7 @@
   "jenis_bangunan": "toko",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "pbg-perumahan-klapanunggal-panduan-pengurusan-di-kabupaten-bogor",
@@ -140,7 +140,7 @@
   "jenis_bangunan": "perumahan",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "pbg-pabrik-jonggol-panduan-pengurusan-di-kabupaten-bogor",
@@ -151,7 +151,7 @@
   "jenis_bangunan": "pabrik",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "slf-bengkel-parung-panjang-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -162,7 +162,7 @@
   "jenis_bangunan": "bengkel",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "pbg-ruko-rumpin-panduan-pengurusan-di-kabupaten-bogor",
@@ -173,7 +173,7 @@
   "jenis_bangunan": "ruko",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "pbg-hotel-cisarua-panduan-pengurusan-di-kabupaten-bogor",
@@ -184,7 +184,7 @@
   "jenis_bangunan": "hotel",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "pbg-restoran-megamendung-panduan-pengurusan-di-kabupaten-bogor",
@@ -195,7 +195,7 @@
   "jenis_bangunan": "restoran",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "pbg-kafe-caringin-panduan-pengurusan-di-kabupaten-bogor",
@@ -206,7 +206,7 @@
   "jenis_bangunan": "kafe",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "slf-villa-cigombong-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -217,7 +217,7 @@
   "jenis_bangunan": "villa",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "slf-glamping-cijeruk-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -228,7 +228,7 @@
   "jenis_bangunan": "glamping",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "slf-homestay-tamansari-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -239,7 +239,7 @@
   "jenis_bangunan": "homestay",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "pbg-rumah-tinggal-ciampea-panduan-pengurusan-di-kabupaten-bogor",
@@ -250,7 +250,7 @@
   "jenis_bangunan": "rumah tinggal",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "pbg-rumah-tinggal-ciseeng-panduan-pengurusan-di-kabupaten-bogor",
@@ -261,7 +261,7 @@
   "jenis_bangunan": "rumah tinggal",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "pbg-sekolah-rancabungur-panduan-pengurusan-di-kabupaten-bogor",
@@ -272,7 +272,7 @@
   "jenis_bangunan": "sekolah",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "slf-ruko-leuwiliang-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -283,7 +283,7 @@
   "jenis_bangunan": "ruko",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "jasa-pbg-klapanunggal-kabupaten-bogor-alur-dan-dokumen-yang-disiapkan",
@@ -294,7 +294,7 @@
   "jenis_bangunan": "Umum",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "slf-gudang-jonggol-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -305,7 +305,7 @@
   "jenis_bangunan": "gudang",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "pbg-bengkel-parung-panjang-panduan-pengurusan-di-kabupaten-bogor",
@@ -316,7 +316,7 @@
   "jenis_bangunan": "bengkel",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "slf-masjid-rumpin-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -327,7 +327,7 @@
   "jenis_bangunan": "masjid",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "slf-glamping-cisarua-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -338,7 +338,7 @@
   "jenis_bangunan": "glamping",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "slf-homestay-megamendung-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -349,7 +349,7 @@
   "jenis_bangunan": "homestay",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "pbg-rumah-tinggal-caringin-panduan-pengurusan-di-kabupaten-bogor",
@@ -360,7 +360,7 @@
   "jenis_bangunan": "rumah tinggal",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "pbg-villa-cigombong-panduan-pengurusan-di-kabupaten-bogor",
@@ -371,7 +371,7 @@
   "jenis_bangunan": "villa",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "pbg-glamping-cijeruk-panduan-pengurusan-di-kabupaten-bogor",
@@ -382,7 +382,7 @@
   "jenis_bangunan": "glamping",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "pbg-homestay-tamansari-panduan-pengurusan-di-kabupaten-bogor",
@@ -393,7 +393,7 @@
   "jenis_bangunan": "homestay",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "jasa-pbg-ciampea-kabupaten-bogor-alur-dan-dokumen-yang-disiapkan",
@@ -404,7 +404,7 @@
   "jenis_bangunan": "Umum",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "slf-rumah-kos-ciseeng-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -415,7 +415,7 @@
   "jenis_bangunan": "rumah kos",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "slf-kampus-rancabungur-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -426,7 +426,7 @@
   "jenis_bangunan": "kampus",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "pbg-ruko-leuwiliang-panduan-pengurusan-di-kabupaten-bogor",
@@ -437,7 +437,7 @@
   "jenis_bangunan": "ruko",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "jasa-slf-klapanunggal-kabupaten-bogor-tahapan-pemeriksaan-bangunan",
@@ -448,7 +448,7 @@
   "jenis_bangunan": "Umum",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "pbg-gudang-jonggol-panduan-pengurusan-di-kabupaten-bogor",
@@ -459,7 +459,7 @@
   "jenis_bangunan": "gudang",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "pbg-rumah-tinggal-parung-panjang-panduan-pengurusan-di-kabupaten-bogor",
@@ -470,7 +470,7 @@
   "jenis_bangunan": "rumah tinggal",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "pbg-masjid-rumpin-panduan-pengurusan-di-kabupaten-bogor",
@@ -481,7 +481,7 @@
   "jenis_bangunan": "masjid",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "pbg-glamping-cisarua-panduan-pengurusan-di-kabupaten-bogor",
@@ -492,7 +492,7 @@
   "jenis_bangunan": "glamping",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "pbg-homestay-megamendung-panduan-pengurusan-di-kabupaten-bogor",
@@ -503,7 +503,7 @@
   "jenis_bangunan": "homestay",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "jasa-pbg-caringin-kabupaten-bogor-alur-dan-dokumen-yang-disiapkan",
@@ -514,7 +514,7 @@
   "jenis_bangunan": "Umum",
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "slf-hotel-cigombong-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -525,7 +525,7 @@
   "jenis_bangunan": "hotel",
   "cluster": "slf-hotel",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "slf-restoran-cijeruk-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -536,7 +536,7 @@
   "jenis_bangunan": "restoran",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  },
  {
   "slug": "slf-kafe-tamansari-pemeriksaan-kelaikan-fungsi-di-kabupaten-bogor",
@@ -547,6 +547,6 @@
   "jenis_bangunan": "kafe",
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
-  "status": "planned"
+  "status": "ditunda"
  }
 ]

@@ -6,9 +6,28 @@ Brand: PBG Center Bogor, konsultan swasta jasa PBG & SLF untuk seluruh Bogor: Ko
 ## Jadwal (diperbarui 18 Des 2026)
 - 10 artikel setiap 3 hari, langsung terbit ke branch `main` (tanpa pratinjau).
 
+## Fokus prioritas (permintaan pemilik 24 Des 2026)
+Artikel baru hanya untuk mendukung delapan kata kunci ini, karena pencarinya sudah butuh jasa:
+
+| No | Kata kunci prioritas | Halaman utama |
+|---|---|---|
+| 1 | jasa PBG Bogor, jasa pengurusan PBG Bogor | /pbg-kota-bogor |
+| 2 | jasa SLF Bogor, konsultan SLF Bogor | /layanan/slf-sertifikat-laik-fungsi |
+| 3 | jasa IMB Bogor, jasa pengurusan IMB Bogor | /pbg-kota-bogor (Kabupaten: /pbg-slf-kabupaten-bogor) |
+| 4 | perpanjangan SLF, jasa perpanjangan SLF | /layanan/perpanjangan-slf |
+| 5 | konsultan legalitas bangunan Bogor | /layanan/konsultasi-cek-dokumen |
+| 6 | jasa pengurusan sertifikat laik fungsi | /layanan/slf-sertifikat-laik-fungsi |
+| 7 | jasa SLF hotel, SLF rumah sakit, jasa SLF sekolah, SLF kawasan industri | artikel per jenis bangunan |
+| 8 | biaya PBG Kota Bogor | /artikel/biaya-pbg-kota-bogor |
+
+- Artikel membahas pertanyaan yang lebih khusus (`keyword`), bukan mengulang halaman utama. Kata kunci prioritas dipegang halaman utama: jangan memakainya sebagai judul artikel.
+- Setiap artikel wajib menautkan ke `halaman_utama` memakai teks tautan `kata_kunci_prioritas` (boleh disesuaikan supaya kalimatnya wajar), minimal satu kali di isi.
+- Ikuti `arahan` pada setiap judul: di situ tertulis sudut pandang dan artikel yang tidak boleh diulang.
+- Istilah IMB dipakai untuk menjawab pencari, tetapi jelaskan bahwa IMB baru tidak lagi diterbitkan dan izinnya sekarang PBG. Jangan menawarkan "pembuatan IMB".
+
 ## Memilih judul
-- `plan/titles/01.json` sampai `plan/titles/21.json` (50 judul per file) berisi 1000 judul yang disusun dari rekap 1000 kata kunci (Sheet "Rekap 1000 Kata Kunci PBG & SLF Bogor"). Setiap entri punya `keyword`, `kecamatan`, `layanan` (PBG/SLF), `jenis_bangunan`, `cluster`, `service_link`.
-- Ambil judul berstatus `planned` SESUAI URUTAN: file 01, 02, dst., dan urutan di dalam file (sudah diurutkan dari prioritas tertinggi dan sudah dicampur antar kecamatan dan topik).
+- `plan/titles/01.json` memuat 40 judul prioritas di bagian atas (berstatus `planned`, sudah diselang-seling antar prioritas). Ambil SESUAI URUTAN.
+- 968 judul lama (jenis bangunan × kecamatan) berstatus `ditunda` di file 01–21. Jangan menulis judul `ditunda`. Pemilik yang memutuskan bila sebagian akan diaktifkan lagi.
 - Lewati judul yang topiknya sudah dibahas artikel lain di `content/articles.json`; tandai `skipped` dengan alasan.
 - Satu artikel untuk PBG dan SLF bila jenis bangunan dan kecamatannya sama (permintaan pemilik 24 Des 2026: halaman mirip digabung). Bila pasangannya sudah terbit di `content/articles.json`, jangan terbitkan artikel kedua: tandai `skipped` dengan alasan "sudah digabung: <slug>".
 - Jangan membuat halaman yang bersaing dengan halaman utama: jasa PBG `/pbg-kota-bogor`, jasa SLF `/layanan/slf-sertifikat-laik-fungsi`, biaya `/artikel/biaya-pbg-kota-bogor`, syarat dan cara `/artikel/syarat-pbg-kota-bogor`.
