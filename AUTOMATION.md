@@ -26,7 +26,7 @@ Artikel baru hanya untuk mendukung delapan kata kunci ini, karena pencarinya sud
 - Istilah IMB dipakai untuk menjawab pencari, tetapi jelaskan bahwa IMB baru tidak lagi diterbitkan dan izinnya sekarang PBG. Jangan menawarkan "pembuatan IMB".
 
 ## Memilih judul
-- `plan/titles/01.json` memuat 180 judul prioritas di bagian atas (berstatus `planned`, sudah diselang-seling antar prioritas). Ambil SESUAI URUTAN.
+- `plan/titles/01.json` memuat 174 judul prioritas di bagian atas (berstatus `planned`, sudah diselang-seling antar prioritas). Ambil SESUAI URUTAN. Judul dengan `peran` "pendukung" ditaruh paling akhir karena kata kuncinya tidak memuat kata kunci prioritas.
 - 968 judul lama (jenis bangunan × kecamatan) sudah diubah ke kata kunci prioritas dan berstatus `diubah` (permintaan pemilik 24 Des 2026). `artikel_prioritas` menunjukkan artikel yang sekarang membahasnya. Jangan menulis judul `diubah` sebagai artikel sendiri.
 - Judul tingkat Bogor: artikel "jasa PBG ..." membahas membangun atau mengubah bangunan, artikel "SLF ..." membahas bangunan yang dipakai. Jangan mengulang isi pasangannya, cukup tautkan.
 - Judul "Biaya ..." hanya ditulis bila ada penjelasan yang khas untuk jenis bangunan itu. Bila isinya akan sama dengan artikel biaya lain, tandai `skipped` dengan alasan.

@@ -13,7 +13,8 @@
   "service_link": "/pbg-kota-bogor",
   "arahan": "Untuk pemilik rumah yang akan membangun. Jelaskan pekerjaan tiap tahap, apa yang diserahkan, dan kapan cukup diurus sendiri. Jangan mengulang daftar syarat (sudah ada di syarat-pbg-kota-bogor).",
   "status": "planned",
-  "mencakup_judul_lama": 54
+  "mencakup_judul_lama": 54,
+  "peran": "utama"
  },
  {
   "slug": "syarat-slf-bogor-dan-cara-mengurusnya-untuk-bangunan-usaha",
@@ -29,7 +30,8 @@
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Halaman syarat dan cara SLF tingkat umum, Kota dan Kabupaten dibedakan. Tautkan ke artikel SLF per jenis bangunan.",
   "status": "planned",
-  "mencakup_judul_lama": 2
+  "mencakup_judul_lama": 2,
+  "peran": "utama"
  },
  {
   "slug": "rumah-belum-punya-imb-di-bogor-cara-mengurus-izinnya-sekarang",
@@ -44,7 +46,8 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/pbg-bangunan-sudah-berdiri",
   "arahan": "Rumah lama yang sudah dihuni. Jalur PBG bersamaan SLF (Perda Kota Bogor 13/2025 Pasal 15), ukur ulang, gambar, dan yang dicek pada struktur.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "syarat-perpanjangan-slf-dokumen-pemeriksaan-dan-waktu-mulainya",
@@ -59,7 +62,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/perpanjangan-slf",
   "arahan": "Fokus pada berkas dan jadwal mundur dari tanggal habis. Jangan mengulang masa-berlaku-slf.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "legalitas-bangunan-usaha-di-bogor-urutan-kkpr-pbg-dan-slf",
@@ -74,7 +78,8 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/konsultasi-cek-dokumen",
   "arahan": "Peta urutan izin bagi pelaku usaha, hubungan OSS dan SIMBG menurut PP 28/2025.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "sertifikat-laik-fungsi-bangunan-baru-tugas-pemilik-kontraktor",
@@ -89,7 +94,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Siapa menyiapkan apa sebelum serah terima: gambar terbangun, hasil uji, surat pernyataan kelaikan fungsi.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-slf-sekolah-di-bogor-gedung-tangga-dan-evakuasi-siswa",
@@ -105,7 +111,8 @@
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Untuk yayasan dan kepala sekolah, tingkat Bogor. Beda dari artikel SLF sekolah Babakan Madang: bahas lingkup jasa, jadwal saat libur, dan gedung yang ditambah lantai.",
   "status": "planned",
-  "mencakup_judul_lama": 35
+  "mencakup_judul_lama": 35,
+  "peran": "utama"
  },
  {
   "slug": "slf-kawasan-industri-di-kabupaten-bogor-tugas-pengelola-dan-penyewa",
@@ -120,7 +127,8 @@
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Siapa yang mengurus SLF: pengelola kawasan, pemilik gedung, atau penyewa. Beda dari artikel pabrik Cileungsi.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "biaya-pbg-kabupaten-bogor-retribusi-keringanan-dan-biaya-jasa",
@@ -135,7 +143,8 @@
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Aturan Kabupaten saja (perda retribusi Kabupaten dan Perbup MBR). Tanpa angka rupiah. Beda dari biaya-pbg-kota-bogor.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "perpanjangan-slf-hotel-di-bogor-tanpa-menutup-operasional",
@@ -150,7 +159,8 @@
   "cluster": "slf-hotel",
   "service_link": "/layanan/perpanjangan-slf",
   "arahan": "Jadwal per area, catatan pemeliharaan, uji fungsi. Tautkan ke artikel jasa SLF hotel (slf-hotel-panduan-lengkap-untuk-pengelola).",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-ruko-bogor-cek-lahan-gambar-dan-pengajuan",
@@ -166,7 +176,8 @@
   "service_link": "/pbg-kota-bogor",
   "arahan": "Ruko satu unit dan deret: sempadan, parkir, tangga, dinding bersama. Beda dari PBG ruko Bogor Tengah.",
   "status": "planned",
-  "mencakup_judul_lama": 31
+  "mencakup_judul_lama": 31,
+  "peran": "utama"
  },
  {
   "slug": "biaya-slf-bogor-komponen-dan-faktor-yang-menentukan",
@@ -181,7 +192,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Tanpa angka. Komponen pekerjaan, uji tambahan, gambar ulang, dan cara membaca penawaran.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "cek-imb-rumah-di-bogor-sebelum-membeli-yang-harus-dicocokkan",
@@ -196,7 +208,8 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/konsultasi-cek-dokumen",
   "arahan": "Sudut pembeli: keaslian, luas, lantai, fungsi, dan sempadan dibanding kondisi rumah.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "slf-habis-masa-berlaku-risiko-dan-langkah-memperpanjangnya",
@@ -211,7 +224,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/perpanjangan-slf",
   "arahan": "Untuk yang sudah terlambat. Langkah pertama, prioritas perbaikan, dan dampaknya ke izin usaha.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "cek-legalitas-bangunan-sebelum-membeli-atau-menyewa-gedung-usaha",
@@ -226,12 +240,13 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/konsultasi-cek-dokumen",
   "arahan": "Gedung, ruko, dan gudang untuk usaha. Beda dari cek IMB rumah.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
-  "slug": "laporan-kajian-slf-isi-daftar-simak-dan-cara-membacanya",
-  "title": "Laporan Kajian SLF: Isi, Daftar Simak, dan Cara Membacanya",
-  "keyword": "laporan kajian SLF",
+  "slug": "laporan-kajian-sertifikat-laik-fungsi-isi-daftar-simak",
+  "title": "Laporan Kajian Sertifikat Laik Fungsi: Isi, Daftar Simak, dan Cara Membacanya",
+  "keyword": "laporan kajian sertifikat laik fungsi",
   "prioritas": 6,
   "kata_kunci_prioritas": "jasa pengurusan sertifikat laik fungsi",
   "halaman_utama": "/layanan/slf-sertifikat-laik-fungsi",
@@ -241,7 +256,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Jelaskan bagian laporan dan cara pemilik menindaklanjuti temuan.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "slf-guest-house-dan-hotel-kecil-di-bogor-skala-pemeriksaannya",
@@ -257,7 +273,8 @@
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Penginapan kecil di bangunan bekas rumah: perubahan fungsi, tangga, dapur, proteksi kebakaran sederhana. Dukung kata kunci jasa SLF hotel.",
   "status": "planned",
-  "mencakup_judul_lama": 7
+  "mencakup_judul_lama": 7,
+  "peran": "utama"
  },
  {
   "slug": "slf-gudang-bogor-rak-lantai-hidran-dan-akses-truk",
@@ -273,7 +290,8 @@
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Gudang sewa dan gudang distribusi. Beban rak, lantai, proteksi kebakaran, perubahan isi gudang.",
   "status": "planned",
-  "mencakup_judul_lama": 18
+  "mencakup_judul_lama": 18,
+  "peran": "utama"
  },
  {
   "slug": "konsultan-pbg-bogor-cara-membandingkan-penawaran-dan-lingkup-kerja",
@@ -288,7 +306,8 @@
   "cluster": "pbg-bogor",
   "service_link": "/pbg-kota-bogor",
   "arahan": "Pertanyaan untuk konsultan, isi penawaran, tanda bahaya. Padanan dari memilih-konsultan-slf-kota-bogor.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jual-beli-rumah-tanpa-imb-risiko-dan-cara-mengurus-izinnya",
@@ -303,22 +322,8 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/pbg-bangunan-sudah-berdiri",
   "arahan": "Sudut penjual: izin diurus sebelum atau sesudah transaksi, pembagian tanggung jawab. Sarankan notaris/PPAT untuk urusan hukumnya.",
-  "status": "planned"
- },
- {
-  "slug": "pbg-dikembalikan-simbg-arti-catatan-pemeriksa-dan-cara-memperbaikinya",
-  "title": "PBG Dikembalikan SIMBG: Arti Catatan Pemeriksa dan Cara Memperbaikinya",
-  "keyword": "PBG dikembalikan SIMBG",
-  "prioritas": 1,
-  "kata_kunci_prioritas": "jasa PBG Bogor",
-  "halaman_utama": "/pbg-kota-bogor",
-  "kecamatan": "",
-  "layanan": "PBG",
-  "jenis_bangunan": "Umum",
-  "cluster": "pbg-bogor",
-  "service_link": "/pbg-kota-bogor",
-  "arahan": "Untuk pemohon yang sedang macet. Jenis catatan arsitektur, struktur, MEP, dan tata ruang. Jangan menulis seolah mewakili pemeriksa atau dinas.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "slf-untuk-izin-usaha-di-oss-kapan-diminta-dan-apa-yang-disiapkan",
@@ -334,7 +339,8 @@
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "PP 28/2025: persyaratan dasar, siapa yang wajib, dan bila gedung disewa.",
   "status": "planned",
-  "mencakup_judul_lama": 20
+  "mencakup_judul_lama": 20,
+  "peran": "utama"
  },
  {
   "slug": "denda-bangunan-tanpa-imb-atau-pbg-di-kota-bogor-sanksi-menurut-perda",
@@ -349,42 +355,13 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/pbg-bangunan-sudah-berdiri",
   "arahan": "Perda Kota Bogor 13/2025 Pasal 14. Sebut jenis sanksinya tanpa angka rupiah. Nada tenang, bukan menakut-nakuti.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
-  "slug": "pemeriksaan-berkala-bangunan-gedung-untuk-perpanjangan-slf",
-  "title": "Pemeriksaan Berkala Bangunan Gedung untuk Perpanjangan SLF",
-  "keyword": "pemeriksaan berkala bangunan gedung",
-  "prioritas": 4,
-  "kata_kunci_prioritas": "perpanjangan SLF",
-  "halaman_utama": "/layanan/perpanjangan-slf",
-  "kecamatan": "",
-  "layanan": "SLF",
-  "jenis_bangunan": "Umum",
-  "cluster": "slf-bogor",
-  "service_link": "/layanan/perpanjangan-slf",
-  "arahan": "Beda pemeriksaan berkala, pemeliharaan, dan perawatan. Contoh jadwal tahunan pengelola.",
-  "status": "planned"
- },
- {
-  "slug": "ubah-rumah-jadi-tempat-usaha-di-kota-bogor-kapan-wajib-pbg-perubahan",
-  "title": "Ubah Rumah Jadi Tempat Usaha di Kota Bogor: Kapan Wajib PBG Perubahan",
-  "keyword": "ubah rumah jadi tempat usaha",
-  "prioritas": 5,
-  "kata_kunci_prioritas": "konsultan legalitas bangunan Bogor",
-  "halaman_utama": "/layanan/konsultasi-cek-dokumen",
-  "kecamatan": "",
-  "layanan": "PBG",
-  "jenis_bangunan": "rumah tinggal",
-  "cluster": "pbg-bogor",
-  "service_link": "/layanan/konsultasi-cek-dokumen",
-  "arahan": "Perda 13/2025 Pasal 7 ayat (3): fungsi berubah lebih dari 20% luas lantai.",
-  "status": "planned"
- },
- {
-  "slug": "pengkaji-teknis-slf-siapa-sertifikatnya-dan-cara-memeriksanya",
-  "title": "Pengkaji Teknis SLF: Siapa, Sertifikatnya, dan Cara Memeriksanya",
-  "keyword": "pengkaji teknis SLF",
+  "slug": "pengkaji-teknis-sertifikat-laik-fungsi-tugas-sertifikat",
+  "title": "Pengkaji Teknis Sertifikat Laik Fungsi: Tugas, Sertifikat, dan Cara Mengeceknya",
+  "keyword": "pengkaji teknis sertifikat laik fungsi",
   "prioritas": 6,
   "kata_kunci_prioritas": "jasa pengurusan sertifikat laik fungsi",
   "halaman_utama": "/layanan/slf-sertifikat-laik-fungsi",
@@ -394,7 +371,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Definisi di Perda 13/2025 Pasal 1 dan PP 16/2021. Cara memeriksa sertifikat kompetensi. Jangan mengklaim sertifikat milik PBG Center Bogor.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "slf-villa-puncak-dan-glamping-lereng-drainase-dan-evakuasi",
@@ -410,7 +388,8 @@
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Ciawi, Megamendung, Cisarua. Aturan Kabupaten Bogor dan kondisi lereng.",
   "status": "planned",
-  "mencakup_judul_lama": 17
+  "mencakup_judul_lama": 17,
+  "peran": "utama"
  },
  {
   "slug": "slf-gedung-serbaguna-bogor-kapasitas-pintu-keluar-dan-listrik-acara",
@@ -426,7 +405,8 @@
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Gedung pertemuan dan pernikahan: kapasitas orang, pintu keluar, genset, parkir.",
   "status": "planned",
-  "mencakup_judul_lama": 7
+  "mencakup_judul_lama": 7,
+  "peran": "utama"
  },
  {
   "slug": "biaya-pbg-bangunan-sudah-berdiri-apa-yang-membuatnya-berbeda",
@@ -441,22 +421,8 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/pbg-bangunan-sudah-berdiri",
   "arahan": "Ukur ulang, gambar terbangun, pemeriksaan struktur, dan SLF bersamaan. Tanpa angka.",
-  "status": "planned"
- },
- {
-  "slug": "pbg-untuk-kpr-dan-kredit-bank-dokumen-bangunan-yang-biasanya-diminta",
-  "title": "PBG untuk KPR dan Kredit Bank: Dokumen Bangunan yang Biasanya Diminta",
-  "keyword": "PBG untuk KPR",
-  "prioritas": 1,
-  "kata_kunci_prioritas": "jasa PBG Bogor",
-  "halaman_utama": "/pbg-kota-bogor",
-  "kecamatan": "",
-  "layanan": "PBG",
-  "jenis_bangunan": "rumah tinggal",
-  "cluster": "pbg-bogor",
-  "service_link": "/pbg-kota-bogor",
-  "arahan": "Pemilik yang diminta PBG oleh bank. Tegaskan persyaratan tiap bank berbeda.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-perumahan-bogor-untuk-pengembang-site-plan-sampai-unit",
@@ -472,7 +438,8 @@
   "service_link": "/pbg-kota-bogor",
   "arahan": "Pengembang kecil: urutan site plan, prasarana, PBG kolektif (PP 16/2021), dan SLF sebelum serah terima.",
   "status": "planned",
-  "mencakup_judul_lama": 25
+  "mencakup_judul_lama": 25,
+  "peran": "utama"
  },
  {
   "slug": "slf-tanpa-pbg-untuk-bangunan-usaha-yang-sudah-berdiri-dua-jalurnya",
@@ -487,7 +454,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Jalur SLF eksisting bersama PBG di SIMBG, dan jalur OSS menurut Pasal 123 PP 28/2025. Cek teks pasal sebelum mengutip.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "imb-hilang-cara-mendapatkan-salinan-dan-bila-arsip-tidak-ditemukan",
@@ -502,7 +470,8 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/konsultasi-cek-dokumen",
   "arahan": "Langkah ke instansi penerbit, dokumen pendukung, dan pilihan bila arsip tidak ada. Bedakan Kota dan Kabupaten.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "perpanjangan-slf-pabrik-dan-gudang-di-kabupaten-bogor",
@@ -517,7 +486,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/perpanjangan-slf",
   "arahan": "Mesin baru, mezanin, beban panel, hidran. Beda dari artikel pabrik Cileungsi.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "legalitas-bangunan-kafe-dan-restoran-di-bogor-izin-sebelum-buka",
@@ -532,12 +502,13 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/konsultasi-cek-dokumen",
   "arahan": "Dari sewa bangunan sampai buka: fungsi, PBG perubahan, SLF. Beda dari PBG restoran Bogor Timur dan SLF kafe Bogor Tengah.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
-  "slug": "proteksi-kebakaran-untuk-slf-apar-hidran-alarm-dan-jalur-evakuasi",
-  "title": "Proteksi Kebakaran untuk SLF: APAR, Hidran, Alarm, dan Jalur Evakuasi",
-  "keyword": "proteksi kebakaran untuk SLF",
+  "slug": "syarat-sertifikat-laik-fungsi-proteksi-kebakaran-tangga-darurat",
+  "title": "Syarat Sertifikat Laik Fungsi: Proteksi Kebakaran, Tangga Darurat, dan Akses Difabel",
+  "keyword": "syarat sertifikat laik fungsi",
   "prioritas": 6,
   "kata_kunci_prioritas": "jasa pengurusan sertifikat laik fungsi",
   "halaman_utama": "/layanan/slf-sertifikat-laik-fungsi",
@@ -546,13 +517,14 @@
   "jenis_bangunan": "Umum",
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
-  "arahan": "Permen PU 26/PRT/M/2008. Kebutuhan menurut jenis dan tinggi bangunan, cek pasalnya.",
-  "status": "planned"
+  "arahan": "Syarat keselamatan dan kemudahan bangunan. Angka hanya dari peraturan atau SNI yang dicek. Syarat dokumen sudah dibahas di syarat SLF Bogor.",
+  "status": "planned",
+  "peran": "utama"
  },
  {
-  "slug": "uji-struktur-untuk-slf-kapan-hammer-test-dan-uji-beton-diperlukan",
-  "title": "Uji Struktur untuk SLF: Kapan Hammer Test dan Uji Beton Diperlukan",
-  "keyword": "uji struktur untuk SLF",
+  "slug": "uji-struktur-untuk-sertifikat-laik-fungsi-retak-hammer-test-dan-uji",
+  "title": "Uji Struktur untuk Sertifikat Laik Fungsi: Retak, Hammer Test, dan Uji Beton",
+  "keyword": "uji struktur untuk sertifikat laik fungsi",
   "prioritas": 6,
   "kata_kunci_prioritas": "jasa pengurusan sertifikat laik fungsi",
   "halaman_utama": "/layanan/slf-sertifikat-laik-fungsi",
@@ -561,8 +533,9 @@
   "jenis_bangunan": "Umum",
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
-  "arahan": "Kapan cukup visual, kapan perlu uji. Rujuk SNI yang masih berlaku.",
-  "status": "planned"
+  "arahan": "Retak plester dan retak struktur, kapan cukup visual, kapan perlu uji. Rujuk SNI yang masih berlaku.",
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "slf-minimarket-bogor-bangunan-sewa-listrik-dan-jalur-keluar",
@@ -578,7 +551,8 @@
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Toko ritel di ruko sewa: siapa yang mengurus, beban listrik pendingin, pintu keluar belakang.",
   "status": "planned",
-  "mencakup_judul_lama": 7
+  "mencakup_judul_lama": 7,
+  "peran": "utama"
  },
  {
   "slug": "slf-pesantren-bogor-asrama-dapur-dan-evakuasi-santri",
@@ -594,7 +568,8 @@
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Asrama bertingkat, dapur umum, sanitasi, tangga kedua. Kota dan Kabupaten dibedakan.",
   "status": "planned",
-  "mencakup_judul_lama": 20
+  "mencakup_judul_lama": 20,
+  "peran": "utama"
  },
  {
   "slug": "imb-tidak-sesuai-bangunan-cara-mengurus-pbg-perubahan",
@@ -610,7 +585,8 @@
   "service_link": "/layanan/pbg-bangunan-sudah-berdiri",
   "arahan": "Bangunan terlanjur berbeda dari IMB: lantai, luas, atau tata letak. Beda dari PBG renovasi yang belum dibangun.",
   "status": "planned",
-  "mencakup_judul_lama": 20
+  "mencakup_judul_lama": 20,
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-kantor-bogor-bangunan-baru-rumah-kantor-dan-tambah-lantai",
@@ -626,7 +602,8 @@
   "service_link": "/pbg-kota-bogor",
   "arahan": "Kantor baru dan rumah yang dijadikan kantor. Tata ruang, parkir, beban lantai arsip dan server.",
   "status": "planned",
-  "mencakup_judul_lama": 18
+  "mencakup_judul_lama": 18,
+  "peran": "utama"
  },
  {
   "slug": "jasa-slf-hotel-puncak-cisarua-megamendung-dan-ciawi",
@@ -642,7 +619,8 @@
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Hotel di lereng, akses pemadam, air, cuaca. Tautkan ke artikel jasa SLF hotel utama.",
   "status": "planned",
-  "mencakup_judul_lama": 4
+  "mencakup_judul_lama": 4,
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-bogor-selatan-lahan-berkontur-perumahan-dan-tempat-usaha",
@@ -658,22 +636,8 @@
   "service_link": "/pbg-kota-bogor",
   "arahan": "Satu halaman untuk PBG, SLF, dan IMB lama di wilayah ini. Wajib memuat bahan khas: tata ruang, kondisi lahan, jenis bangunan yang banyak dibangun. Bila tidak ada bahan khas, tandai skipped..",
   "status": "planned",
-  "mencakup_judul_lama": 3
- },
- {
-  "slug": "krk-kota-bogor-isi-kegunaan-dan-kapan-diperlukan-sebelum-pbg",
-  "title": "KRK Kota Bogor: Isi, Kegunaan, dan Kapan Diperlukan sebelum PBG",
-  "keyword": "KRK Kota Bogor",
-  "prioritas": 5,
-  "kata_kunci_prioritas": "konsultan legalitas bangunan Bogor",
-  "halaman_utama": "/layanan/konsultasi-cek-dokumen",
-  "kecamatan": "",
-  "layanan": "PBG",
-  "jenis_bangunan": "Umum",
-  "cluster": "pbg-bogor",
-  "service_link": "/layanan/konsultasi-cek-dokumen",
-  "arahan": "Cek istilah dan layanan yang masih berlaku di Kota Bogor.",
-  "status": "planned"
+  "mencakup_judul_lama": 3,
+  "peran": "utama"
  },
  {
   "slug": "contoh-sertifikat-laik-fungsi-isi-lampiran-dan-cara-mengecek",
@@ -688,7 +652,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Uraikan isinya dalam tabel. Jangan membuat tiruan dokumen.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "pemutihan-imb-bogor-masih-ada-atau-sudah-diganti-pbg",
@@ -703,7 +668,8 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/pbg-bangunan-sudah-berdiri",
   "arahan": "Cek sumber resmi Kota dan Kabupaten. Bila tidak ada program, katakan jelas dan jelaskan jalur sekarang.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "perpanjangan-slf-rumah-sakit-jadwal-pemeriksaan-tanpa-mengganggu",
@@ -718,7 +684,8 @@
   "cluster": "slf-rumah-sakit",
   "service_link": "/layanan/perpanjangan-slf",
   "arahan": "Pemeriksaan bertahap per gedung dan catatan pemeliharaan alat.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-gudang-bogor-rangka-baja-lantai-kerja-dan-akses-truk",
@@ -734,7 +701,8 @@
   "service_link": "/pbg-kota-bogor",
   "arahan": "Beda dari syarat PBG gudang Gunung Putri: bahas gambar dan struktur gudang, bukan daftar syarat.",
   "status": "planned",
-  "mencakup_judul_lama": 16
+  "mencakup_judul_lama": 16,
+  "peran": "utama"
  },
  {
   "slug": "biaya-pbg-ruko-di-bogor-luas-lantai-dan-gambar-yang-menentukan",
@@ -749,7 +717,8 @@
   "cluster": "pbg-bogor",
   "service_link": "/pbg-kota-bogor",
   "arahan": "Tanpa angka.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "bangunan-yang-wajib-slf-di-bogor-cek-jenis-luas-dan-fungsinya",
@@ -764,7 +733,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Jawab langsung di paragraf pertama. Kota dan Kabupaten dibedakan.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-slf-kantor-bogor-gedung-sendiri-sewa-dan-bertingkat",
@@ -780,7 +750,8 @@
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Beda dari SLF kantor Tanah Sareal dan syarat SLF kantor Cibinong.",
   "status": "planned",
-  "mencakup_judul_lama": 16
+  "mencakup_judul_lama": 16,
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-cibinong-perkantoran-ruko-dan-perumahan-di-pusat-kabupaten",
@@ -796,7 +767,8 @@
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Satu halaman untuk PBG, SLF, dan IMB lama di wilayah ini. Wajib memuat bahan khas: tata ruang, kondisi lahan, jenis bangunan yang banyak dibangun. Bila tidak ada bahan khas, tandai skipped.. Tautkan ke artikel konsultan SLF Cibinong.",
   "status": "planned",
-  "mencakup_judul_lama": 2
+  "mencakup_judul_lama": 2,
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-kafe-dan-restoran-di-bogor-area-luar-dapur-dan-parkir",
@@ -812,7 +784,8 @@
   "service_link": "/pbg-kota-bogor",
   "arahan": "Untuk membangun atau mengubah bangunan. Beda dari legalitas bangunan kafe (urutan izin) dan PBG restoran Bogor Timur.",
   "status": "planned",
-  "mencakup_judul_lama": 38
+  "mencakup_judul_lama": 38,
+  "peran": "utama"
  },
  {
   "slug": "legalitas-bangunan-pabrik-dan-gudang-di-bogor-daftar-izin-yang-dicek",
@@ -827,12 +800,13 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/konsultasi-cek-dokumen",
   "arahan": "Untuk pemilik dan calon penyewa. Dokumen lingkungan, PBG, SLF, proteksi kebakaran.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
-  "slug": "slf-dikembalikan-di-simbg-temuan-yang-sering-muncul-dan-perbaikannya",
-  "title": "SLF Dikembalikan di SIMBG: Temuan yang Sering Muncul dan Perbaikannya",
-  "keyword": "SLF dikembalikan",
+  "slug": "sertifikat-laik-fungsi-dikembalikan-di-simbg-temuan-yang-sering-muncul",
+  "title": "Sertifikat Laik Fungsi Dikembalikan di SIMBG: Temuan yang Sering Muncul",
+  "keyword": "sertifikat laik fungsi dikembalikan",
   "prioritas": 6,
   "kata_kunci_prioritas": "jasa pengurusan sertifikat laik fungsi",
   "halaman_utama": "/layanan/slf-sertifikat-laik-fungsi",
@@ -842,7 +816,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Padanan dari PBG dikembalikan SIMBG. Jangan menulis seolah mewakili pemeriksa.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-sentul-dan-babakan-madang-rumah-hotel-dan-lahan-berbukit",
@@ -858,7 +833,8 @@
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Satu halaman untuk PBG, SLF, dan IMB lama di wilayah ini. Wajib memuat bahan khas: tata ruang, kondisi lahan, jenis bangunan yang banyak dibangun. Bila tidak ada bahan khas, tandai skipped..",
   "status": "planned",
-  "mencakup_judul_lama": 3
+  "mencakup_judul_lama": 3,
+  "peran": "utama"
  },
  {
   "slug": "jasa-slf-pabrik-bogor-mesin-hidran-dan-bangunan-tambahan",
@@ -874,7 +850,8 @@
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Tingkat Kabupaten. Beda dari SLF pabrik Cileungsi dan SLF kawasan industri.",
   "status": "planned",
-  "mencakup_judul_lama": 3
+  "mencakup_judul_lama": 3,
+  "peran": "utama"
  },
  {
   "slug": "syarat-imb-rumah-di-bogor-sekarang-dokumen-pbg-yang-menggantikannya",
@@ -890,7 +867,8 @@
   "service_link": "/pbg-kota-bogor",
   "arahan": "Tabel istilah lama dan baru. Daftar lengkap tetap di syarat-pbg-kota-bogor.",
   "status": "planned",
-  "mencakup_judul_lama": 19
+  "mencakup_judul_lama": 19,
+  "peran": "utama"
  },
  {
   "slug": "perpanjangan-slf-kantor-di-bogor-yang-diperiksa-ulang-di-gedung",
@@ -905,7 +883,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/perpanjangan-slf",
   "arahan": "Lift, tangga darurat, listrik, dan ruang yang sekatnya berubah.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-rumah-kos-bogor-jumlah-kamar-tangga-dan-parkir",
@@ -921,7 +900,8 @@
   "service_link": "/pbg-kota-bogor",
   "arahan": "Kos baru dan rumah yang ditambah kamar. Ventilasi, tangga, sanitasi, parkir.",
   "status": "planned",
-  "mencakup_judul_lama": 23
+  "mencakup_judul_lama": 23,
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-gunung-putri-pabrik-gudang-dan-perumahan",
@@ -937,12 +917,13 @@
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Satu halaman untuk PBG, SLF, dan IMB lama di wilayah ini. Wajib memuat bahan khas: tata ruang, kondisi lahan, jenis bangunan yang banyak dibangun. Bila tidak ada bahan khas, tandai skipped.. Tautkan ke syarat PBG gudang Gunung Putri.",
   "status": "planned",
-  "mencakup_judul_lama": 3
+  "mencakup_judul_lama": 3,
+  "peran": "utama"
  },
  {
-  "slug": "slf-rumah-sakit-untuk-izin-operasional-urutan-dan-dokumen-gedung",
-  "title": "SLF Rumah Sakit untuk Izin Operasional: Urutan dan Dokumen Gedung",
-  "keyword": "SLF rumah sakit untuk izin operasional",
+  "slug": "jasa-slf-rumah-sakit-untuk-izin-operasional-urutan-dan-dokumen-gedung",
+  "title": "Jasa SLF Rumah Sakit untuk Izin Operasional: Urutan dan Dokumen Gedung",
+  "keyword": "jasa SLF rumah sakit",
   "prioritas": 7,
   "kata_kunci_prioritas": "jasa SLF Bogor",
   "halaman_utama": "/layanan/slf-sertifikat-laik-fungsi",
@@ -951,8 +932,9 @@
   "jenis_bangunan": "rumah sakit",
   "cluster": "slf-rumah-sakit",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
-  "arahan": "Hubungan SLF dan perizinan rumah sakit menurut aturan Kemenkes terbaru.",
-  "status": "planned"
+  "arahan": "Lingkup jasa dan hubungannya dengan perizinan rumah sakit menurut aturan Kemenkes terbaru. Beda dari artikel persyaratan teknis Kemenkes yang sudah terbit.",
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "biaya-pbg-rumah-2-lantai-di-bogor-yang-membedakan-dari-1-lantai",
@@ -967,7 +949,8 @@
   "cluster": "pbg-bogor",
   "service_link": "/pbg-kota-bogor",
   "arahan": "Tanpa angka. Hitungan struktur dan indeks retribusi.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-rumah-2-lantai-di-bogor-gambar-dan-hitungan-struktur",
@@ -983,27 +966,13 @@
   "service_link": "/pbg-kota-bogor",
   "arahan": "Isi gambar struktur dan hitungan yang diperiksa. Jangan mengulang jasa PBG rumah tinggal.",
   "status": "planned",
-  "mencakup_judul_lama": 7
+  "mencakup_judul_lama": 7,
+  "peran": "utama"
  },
  {
-  "slug": "kkpr-untuk-bangunan-usaha-di-bogor-cek-lokasi-sebelum-membeli-lahan",
-  "title": "KKPR untuk Bangunan Usaha di Bogor: Cek Lokasi sebelum Membeli Lahan",
-  "keyword": "KKPR untuk bangunan usaha",
-  "prioritas": 5,
-  "kata_kunci_prioritas": "konsultan legalitas bangunan Bogor",
-  "halaman_utama": "/layanan/konsultasi-cek-dokumen",
-  "kecamatan": "",
-  "layanan": "PBG",
-  "jenis_bangunan": "Umum",
-  "cluster": "pbg-bogor",
-  "service_link": "/layanan/konsultasi-cek-dokumen",
-  "arahan": "KKPR menurut PP 28/2025 dan hubungannya dengan PBG.",
-  "status": "planned"
- },
- {
-  "slug": "gambar-terbangun-untuk-slf-isi-ketelitian-dan-cara-membuatnya",
-  "title": "Gambar Terbangun untuk SLF: Isi, Ketelitian, dan Cara Membuatnya",
-  "keyword": "gambar terbangun",
+  "slug": "gambar-terbangun-untuk-sertifikat-laik-fungsi-isi-dan-cara-membuatnya",
+  "title": "Gambar Terbangun untuk Sertifikat Laik Fungsi: Isi dan Cara Membuatnya",
+  "keyword": "gambar terbangun untuk sertifikat laik fungsi",
   "prioritas": 6,
   "kata_kunci_prioritas": "jasa pengurusan sertifikat laik fungsi",
   "halaman_utama": "/layanan/slf-sertifikat-laik-fungsi",
@@ -1013,7 +982,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/gambar-teknis-bangunan",
   "arahan": "As-built drawing dari pengukuran lapangan.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "lama-pengurusan-slf-di-bogor-tahap-yang-paling-memakan-waktu",
@@ -1028,7 +998,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Bedakan waktu pemeriksaan, perbaikan, dan proses di SIMBG. Jangan menjanjikan tanggal terbit.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-cisarua-dan-megamendung-vila-dan-hotel-di-kawasan-puncak",
@@ -1044,7 +1015,8 @@
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Satu halaman untuk PBG, SLF, dan IMB lama di wilayah ini. Wajib memuat bahan khas: tata ruang, kondisi lahan, jenis bangunan yang banyak dibangun. Bila tidak ada bahan khas, tandai skipped.. Aturan kawasan Puncak, lereng, resapan air.",
   "status": "planned",
-  "mencakup_judul_lama": 4
+  "mencakup_judul_lama": 4,
+  "peran": "utama"
  },
  {
   "slug": "jasa-slf-klinik-bogor-ruko-klinik-gedung-sendiri-dan-rawat-inap",
@@ -1060,7 +1032,8 @@
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Termasuk puskesmas. Beda dari SLF klinik Sukaraja.",
   "status": "planned",
-  "mencakup_judul_lama": 22
+  "mencakup_judul_lama": 22,
+  "peran": "utama"
  },
  {
   "slug": "imb-ruko-di-bogor-cek-izin-lama-sebelum-renovasi-atau-disewakan",
@@ -1075,7 +1048,8 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/pbg-bangunan-sudah-berdiri",
   "arahan": "Ruko lama: luas, lantai, dan fungsi di IMB dibanding kondisi sekarang.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "biaya-perpanjangan-slf-kapan-lebih-ringan-dari-slf-pertama",
@@ -1090,7 +1064,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/perpanjangan-slf",
   "arahan": "Tanpa angka. Faktor: arsip laporan lama, gambar, perubahan bangunan, uji alat.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-hotel-bogor-ketinggian-parkir-dan-tangga-darurat",
@@ -1106,7 +1081,8 @@
   "service_link": "/pbg-kota-bogor",
   "arahan": "Hotel baru, tambah lantai, dan ubah fungsi menjadi hotel.",
   "status": "planned",
-  "mencakup_judul_lama": 18
+  "mencakup_judul_lama": 18,
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-cileungsi-ruko-gudang-dan-perumahan",
@@ -1122,7 +1098,8 @@
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Satu halaman untuk PBG, SLF, dan IMB lama di wilayah ini. Wajib memuat bahan khas: tata ruang, kondisi lahan, jenis bangunan yang banyak dibangun. Bila tidak ada bahan khas, tandai skipped..",
   "status": "planned",
-  "mencakup_judul_lama": 3
+  "mencakup_judul_lama": 3,
+  "peran": "utama"
  },
  {
   "slug": "legalitas-bangunan-hotel-dan-villa-di-bogor-pbg-slf-dan-lingkungan",
@@ -1137,12 +1114,13 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/konsultasi-cek-dokumen",
   "arahan": "Tautkan ke jasa SLF hotel dan jasa PBG hotel.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
-  "slug": "pemeriksaan-listrik-untuk-slf-panel-pembumian-dan-sertifikat-laik",
-  "title": "Pemeriksaan Listrik untuk SLF: Panel, Pembumian, dan Sertifikat Laik Operasi",
-  "keyword": "pemeriksaan listrik untuk SLF",
+  "slug": "pemeriksaan-sertifikat-laik-fungsi-listrik-lift-dan-penangkal-petir",
+  "title": "Pemeriksaan Sertifikat Laik Fungsi: Listrik, Lift, dan Penangkal Petir",
+  "keyword": "pemeriksaan sertifikat laik fungsi",
   "prioritas": 6,
   "kata_kunci_prioritas": "jasa pengurusan sertifikat laik fungsi",
   "halaman_utama": "/layanan/slf-sertifikat-laik-fungsi",
@@ -1151,8 +1129,9 @@
   "jenis_bangunan": "Umum",
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
-  "arahan": "Bedakan SLO listrik dan SLF bangunan.",
-  "status": "planned"
+  "arahan": "Pemeriksaan alat dan dokumen ujinya. Bedakan SLO listrik, izin K3 lift, dan SLF bangunan.",
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-slf-hotel-sentul-kamar-ballroom-dan-area-berbukit",
@@ -1168,7 +1147,8 @@
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Babakan Madang: hotel pertemuan dan resor.",
   "status": "planned",
-  "mencakup_judul_lama": 1
+  "mencakup_judul_lama": 1,
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-klinik-bogor-alur-pasien-limbah-dan-akses-difabel",
@@ -1184,7 +1164,8 @@
   "service_link": "/pbg-kota-bogor",
   "arahan": "Klinik baru dan ruko yang dijadikan klinik. Beda dari PBG klinik Bogor Utara.",
   "status": "planned",
-  "mencakup_judul_lama": 22
+  "mencakup_judul_lama": 22,
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-bogor-tengah-lahan-sempit-ruko-lama-dan-cagar-budaya",
@@ -1200,7 +1181,8 @@
   "service_link": "/pbg-kota-bogor",
   "arahan": "Satu halaman untuk PBG, SLF, dan IMB lama di wilayah ini. Wajib memuat bahan khas: tata ruang, kondisi lahan, jenis bangunan yang banyak dibangun. Bila tidak ada bahan khas, tandai skipped.. Bangunan cagar budaya memerlukan rekomendasi tersendiri, cek aturannya.",
   "status": "planned",
-  "mencakup_judul_lama": 3
+  "mencakup_judul_lama": 3,
+  "peran": "utama"
  },
  {
   "slug": "biaya-gambar-pbg-arsitektur-struktur-dan-instalasi",
@@ -1215,7 +1197,8 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/gambar-teknis-bangunan",
   "arahan": "Tanpa angka. Yang membuat pekerjaan gambar bertambah.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "balik-nama-imb-setelah-jual-beli-atau-warisan-perlukah-diurus",
@@ -1230,7 +1213,8 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/konsultasi-cek-dokumen",
   "arahan": "Perda Kota Bogor 13/2025 Pasal 15: ganti pemilik tidak memerlukan PBG perubahan.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "perpanjangan-slf-sekolah-manfaatkan-libur-untuk-pemeriksaan",
@@ -1245,7 +1229,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/perpanjangan-slf",
   "arahan": "Jadwal menurut kalender sekolah.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-slf-ruko-bogor-pemeriksaan-untuk-toko-kantor-dan-klinik",
@@ -1261,7 +1246,8 @@
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Lingkup kerja jasa. Syaratnya sudah di syarat-slf-ruko-kota-bogor.",
   "status": "planned",
-  "mencakup_judul_lama": 37
+  "mencakup_judul_lama": 37,
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-pabrik-bogor-site-plan-dokumen-lingkungan-dan-struktur",
@@ -1277,7 +1263,8 @@
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Pabrik baru dan perluasan di Kabupaten Bogor.",
   "status": "planned",
-  "mencakup_judul_lama": 8
+  "mencakup_judul_lama": 8,
+  "peran": "utama"
  },
  {
   "slug": "slf-gedung-sewa-diurus-pemilik-atau-penyewa",
@@ -1292,7 +1279,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Pembagian tugas dan isi perjanjian sewa. Sarankan ahli hukum untuk kontraknya.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-bojonggede-dan-tajurhalang-perumahan-ruko-dan-rumah-kos",
@@ -1308,26 +1296,12 @@
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Satu halaman untuk PBG, SLF, dan IMB lama di wilayah ini. Wajib memuat bahan khas: tata ruang, kondisi lahan, jenis bangunan yang banyak dibangun. Bila tidak ada bahan khas, tandai skipped..",
   "status": "planned",
-  "mencakup_judul_lama": 6
+  "mencakup_judul_lama": 6,
+  "peran": "utama"
  },
  {
-  "slug": "persetujuan-lingkungan-dan-pbg-kapan-sppl-ukl-upl-atau-amdal",
-  "title": "Persetujuan Lingkungan dan PBG: Kapan SPPL, UKL-UPL, atau AMDAL",
-  "keyword": "persetujuan lingkungan dan PBG",
-  "prioritas": 5,
-  "kata_kunci_prioritas": "konsultan legalitas bangunan Bogor",
-  "halaman_utama": "/layanan/konsultasi-cek-dokumen",
-  "kecamatan": "",
-  "layanan": "PBG",
-  "jenis_bangunan": "Umum",
-  "cluster": "pbg-bogor",
-  "service_link": "/layanan/konsultasi-cek-dokumen",
-  "arahan": "Cek PP 22/2021 dan PP 28/2025.",
-  "status": "planned"
- },
- {
-  "slug": "surat-pernyataan-kelaikan-fungsi-siapa-yang-membuat-dan-isinya",
-  "title": "Surat Pernyataan Kelaikan Fungsi: Siapa yang Membuat dan Isinya",
+  "slug": "surat-pernyataan-kelaikan-fungsi-untuk-sertifikat-laik-fungsi",
+  "title": "Surat Pernyataan Kelaikan Fungsi untuk Sertifikat Laik Fungsi: Siapa yang Membuat",
   "keyword": "surat pernyataan kelaikan fungsi",
   "prioritas": 6,
   "kata_kunci_prioritas": "jasa pengurusan sertifikat laik fungsi",
@@ -1338,7 +1312,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Peran pengawas, manajemen konstruksi, dan pengkaji teknis menurut PP 16/2021.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-villa-bogor-lereng-dinding-penahan-dan-sempadan-sungai",
@@ -1354,7 +1329,8 @@
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Vila baru dan vila yang sudah berdiri. Kestabilan lereng dan drainase.",
   "status": "planned",
-  "mencakup_judul_lama": 9
+  "mencakup_judul_lama": 9,
+  "peran": "utama"
  },
  {
   "slug": "slf-sekolah-untuk-izin-operasional-yang-disiapkan-yayasan",
@@ -1369,7 +1345,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Sekolah swasta, PAUD, dan madrasah. Cek syarat izin yang berlaku.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-bogor-timur-koridor-pajajaran-tajur-dan-perumahan",
@@ -1385,7 +1362,8 @@
   "service_link": "/pbg-kota-bogor",
   "arahan": "Satu halaman untuk PBG, SLF, dan IMB lama di wilayah ini. Wajib memuat bahan khas: tata ruang, kondisi lahan, jenis bangunan yang banyak dibangun. Bila tidak ada bahan khas, tandai skipped..",
   "status": "planned",
-  "mencakup_judul_lama": 3
+  "mencakup_judul_lama": 3,
+  "peran": "utama"
  },
  {
   "slug": "imb-rumah-kos-di-bogor-bila-izinnya-masih-rumah-tinggal",
@@ -1400,7 +1378,8 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/pbg-bangunan-sudah-berdiri",
   "arahan": "Fungsi berubah dan kamar bertambah. Aturan 20% luas lantai.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "slf-hilang-atau-laporan-lama-tidak-ada-cara-memperpanjangnya",
@@ -1415,7 +1394,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/perpanjangan-slf",
   "arahan": "Meminta salinan, data di SIMBG, menyusun ulang gambar.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-sekolah-bogor-ruang-kelas-tangga-dan-halaman-kumpul",
@@ -1431,7 +1411,8 @@
   "service_link": "/pbg-kota-bogor",
   "arahan": "Gedung baru dan tambah lantai. Beda dari PBG sekolah Tanah Sareal.",
   "status": "planned",
-  "mencakup_judul_lama": 31
+  "mencakup_judul_lama": 31,
+  "peran": "utama"
  },
  {
   "slug": "jasa-slf-restoran-dan-kafe-di-bogor-dapur-gas-dan-kapasitas",
@@ -1447,7 +1428,8 @@
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Beda dari SLF kafe Bogor Tengah.",
   "status": "planned",
-  "mencakup_judul_lama": 38
+  "mencakup_judul_lama": 38,
+  "peran": "utama"
  },
  {
   "slug": "biaya-pbg-gudang-dan-pabrik-di-bogor-fungsi-usaha-dan-luas",
@@ -1462,7 +1444,8 @@
   "cluster": "pbg-bogor",
   "service_link": "/pbg-kota-bogor",
   "arahan": "Tanpa angka.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "legalitas-bangunan-klinik-di-bogor-izin-gedung-sebelum-izin",
@@ -1477,22 +1460,8 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/konsultasi-cek-dokumen",
   "arahan": "Urutan izin bagi pemilik klinik.",
-  "status": "planned"
- },
- {
-  "slug": "tangga-darurat-untuk-slf-lebar-jarak-dan-pintu-keluar",
-  "title": "Tangga Darurat untuk SLF: Lebar, Jarak, dan Pintu Keluar",
-  "keyword": "tangga darurat untuk SLF",
-  "prioritas": 6,
-  "kata_kunci_prioritas": "jasa pengurusan sertifikat laik fungsi",
-  "halaman_utama": "/layanan/slf-sertifikat-laik-fungsi",
-  "kecamatan": "",
-  "layanan": "SLF",
-  "jenis_bangunan": "Umum",
-  "cluster": "slf-bogor",
-  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
-  "arahan": "Angka hanya dari peraturan atau SNI yang dicek.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-citeureup-dan-klapanunggal-kawasan-industri-dan-permukiman",
@@ -1508,7 +1477,8 @@
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Satu halaman untuk PBG, SLF, dan IMB lama di wilayah ini. Wajib memuat bahan khas: tata ruang, kondisi lahan, jenis bangunan yang banyak dibangun. Bila tidak ada bahan khas, tandai skipped..",
   "status": "planned",
-  "mencakup_judul_lama": 5
+  "mencakup_judul_lama": 5,
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-minimarket-di-bogor-lahan-sewa-parkir-dan-tampak-depan",
@@ -1524,7 +1494,8 @@
   "service_link": "/pbg-kota-bogor",
   "arahan": "Toko swalayan dan toko baru. Siapa yang mengajukan bila lahannya disewa.",
   "status": "planned",
-  "mencakup_judul_lama": 8
+  "mencakup_judul_lama": 8,
+  "peran": "utama"
  },
  {
   "slug": "slf-pabrik-gunung-putri-perluasan-gudang-dan-proteksi-kebakaran",
@@ -1540,7 +1511,8 @@
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Kawasan industri setempat. Harus ada bahan khas wilayah.",
   "status": "planned",
-  "mencakup_judul_lama": 2
+  "mencakup_judul_lama": 2,
+  "peran": "utama"
  },
  {
   "slug": "slf-kabupaten-bogor-dan-kota-bogor-beda-instansi-aturan-dan-pengajuan",
@@ -1555,7 +1527,8 @@
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Perbandingan dua daerah dalam tabel.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-tanah-sareal-koridor-sholeh-iskandar-dan-perumahan",
@@ -1571,7 +1544,8 @@
   "service_link": "/pbg-kota-bogor",
   "arahan": "Satu halaman untuk PBG, SLF, dan IMB lama di wilayah ini. Wajib memuat bahan khas: tata ruang, kondisi lahan, jenis bangunan yang banyak dibangun. Bila tidak ada bahan khas, tandai skipped..",
   "status": "planned",
-  "mencakup_judul_lama": 3
+  "mencakup_judul_lama": 3,
+  "peran": "utama"
  },
  {
   "slug": "urus-imb-tanah-ajb-atau-girik-di-bogor-dokumen-yang-dipakai-untuk-pbg",
@@ -1586,7 +1560,8 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/konsultasi-cek-dokumen",
   "arahan": "Bukti penguasaan tanah untuk PBG. Sarankan notaris atau kantor pertanahan untuk status tanahnya.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "perpanjangan-slf-klinik-di-bogor-hubungannya-dengan-izin-operasional",
@@ -1601,7 +1576,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/perpanjangan-slf",
   "arahan": "Urutan tanggal habis SLF dan izin operasional.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-rumah-sakit-di-bogor-zonasi-ruang-listrik-cadangan",
@@ -1617,7 +1593,8 @@
   "service_link": "/pbg-kota-bogor",
   "arahan": "Gedung baru dan perluasan. Aturan teknis Kemenkes terbaru.",
   "status": "planned",
-  "mencakup_judul_lama": 10
+  "mencakup_judul_lama": 10,
+  "peran": "utama"
  },
  {
   "slug": "audit-legalitas-bangunan-perusahaan-mendata-izin-banyak-lokasi",
@@ -1632,7 +1609,8 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/konsultasi-cek-dokumen",
   "arahan": "Perusahaan dengan beberapa cabang. Contoh tabel pendataan.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "sertifikat-laik-fungsi-rumah-tinggal-kapan-diperlukan",
@@ -1647,7 +1625,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Pengecualian dari aturan SLF bukan rumah tinggal. Masa berlaku 20 tahun untuk rumah tunggal dan deret.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-slf-rumah-kos-di-bogor-kos-bertingkat-dan-kos-besar",
@@ -1663,7 +1642,8 @@
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Beda dari SLF rumah kos Bogor Selatan dan Kemang.",
   "status": "planned",
-  "mencakup_judul_lama": 22
+  "mencakup_judul_lama": 22,
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-bogor-utara-tempat-usaha-gudang-dan-rumah-tinggal",
@@ -1679,7 +1659,8 @@
   "service_link": "/pbg-kota-bogor",
   "arahan": "Satu halaman untuk PBG, SLF, dan IMB lama di wilayah ini. Wajib memuat bahan khas: tata ruang, kondisi lahan, jenis bangunan yang banyak dibangun. Bila tidak ada bahan khas, tandai skipped..",
   "status": "planned",
-  "mencakup_judul_lama": 3
+  "mencakup_judul_lama": 3,
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-homestay-di-bogor-dari-rumah-menjadi-penginapan",
@@ -1695,22 +1676,8 @@
   "service_link": "/pbg-kota-bogor",
   "arahan": "Perubahan fungsi rumah. Tautkan ke SLF guest house.",
   "status": "planned",
-  "mencakup_judul_lama": 7
- },
- {
-  "slug": "pbg-gratis-untuk-mbr-di-bogor-siapa-yang-memenuhi-syarat",
-  "title": "PBG Gratis untuk MBR di Bogor: Siapa yang Memenuhi Syarat",
-  "keyword": "PBG gratis untuk MBR",
-  "prioritas": 8,
-  "kata_kunci_prioritas": "biaya PBG Kota Bogor",
-  "halaman_utama": "/artikel/biaya-pbg-kota-bogor",
-  "kecamatan": "",
-  "layanan": "PBG",
-  "jenis_bangunan": "rumah tinggal",
-  "cluster": "pbg-bogor",
-  "service_link": "/pbg-kota-bogor",
-  "arahan": "Keringanan retribusi. Cek perda dan perbup Kota serta Kabupaten.",
-  "status": "planned"
+  "mencakup_judul_lama": 7,
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-parung-dan-ciseeng-ruko-rumah-dan-lahan-usaha",
@@ -1726,7 +1693,8 @@
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Satu halaman untuk PBG, SLF, dan IMB lama di wilayah ini. Wajib memuat bahan khas: tata ruang, kondisi lahan, jenis bangunan yang banyak dibangun. Bila tidak ada bahan khas, tandai skipped.. Tautkan ke syarat PBG rumah tinggal Parung.",
   "status": "planned",
-  "mencakup_judul_lama": 5
+  "mencakup_judul_lama": 5,
+  "peran": "utama"
  },
  {
   "slug": "biaya-slf-hotel-kamar-alat-dan-gambar-yang-menentukan",
@@ -1741,7 +1709,8 @@
   "cluster": "slf-hotel",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Tanpa angka. Beda dari biaya SLF Bogor.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "legalitas-bangunan-waralaba-dan-minimarket-di-bogor-cek-sebelum-sewa",
@@ -1756,22 +1725,8 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/konsultasi-cek-dokumen",
   "arahan": "Sudut pembeli waralaba yang menyewa bangunan.",
-  "status": "planned"
- },
- {
-  "slug": "pemeriksaan-lift-untuk-slf-uji-berkala-dan-dokumen-yang-diminta",
-  "title": "Pemeriksaan Lift untuk SLF: Uji Berkala dan Dokumen yang Diminta",
-  "keyword": "pemeriksaan lift untuk SLF",
-  "prioritas": 6,
-  "kata_kunci_prioritas": "jasa pengurusan sertifikat laik fungsi",
-  "halaman_utama": "/layanan/slf-sertifikat-laik-fungsi",
-  "kecamatan": "",
-  "layanan": "SLF",
-  "jenis_bangunan": "Umum",
-  "cluster": "slf-bogor",
-  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
-  "arahan": "Hubungan izin K3 lift dan SLF.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-gedung-serbaguna-di-bogor-bentang-lebar-kapasitas-dan-pintu",
@@ -1787,7 +1742,8 @@
   "service_link": "/pbg-kota-bogor",
   "arahan": "Gedung pertemuan dan pernikahan, tahap perencanaan. SLF-nya sudah punya artikel sendiri.",
   "status": "planned",
-  "mencakup_judul_lama": 7
+  "mencakup_judul_lama": 7,
+  "peran": "utama"
  },
  {
   "slug": "imb-pabrik-dan-gudang-lama-di-bogor-menyesuaikannya-dengan-pbg",
@@ -1802,7 +1758,8 @@
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Bangunan tambahan, mezanin, dan site plan yang berubah sejak IMB.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "perpanjangan-slf-setelah-renovasi-kapan-perlu-pbg-perubahan-dulu",
@@ -1817,7 +1774,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/perpanjangan-slf",
   "arahan": "Perubahan ringan dan perubahan yang butuh izin.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-dramaga-dan-ciampea-rumah-kos-ruko-dan-perumahan",
@@ -1833,7 +1791,8 @@
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Satu halaman untuk PBG, SLF, dan IMB lama di wilayah ini. Wajib memuat bahan khas: tata ruang, kondisi lahan, jenis bangunan yang banyak dibangun. Bila tidak ada bahan khas, tandai skipped. sekitar kampus.",
   "status": "planned",
-  "mencakup_judul_lama": 5
+  "mencakup_judul_lama": 5,
+  "peran": "utama"
  },
  {
   "slug": "penawaran-jasa-slf-rincian-yang-harus-tertulis-sebelum-kontrak",
@@ -1848,7 +1807,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Isi kontrak dan hasil kerja. Beda dari memilih konsultan SLF dan biaya SLF.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-slf-mal-dan-pasar-di-bogor-pengunjung-eskalator-dan-penyewa",
@@ -1864,7 +1824,8 @@
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Pusat belanja, pasar, toko besar.",
   "status": "planned",
-  "mencakup_judul_lama": 8
+  "mencakup_judul_lama": 8,
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-pesantren-di-bogor-asrama-ruang-belajar-dan-dapur-umum",
@@ -1880,7 +1841,8 @@
   "service_link": "/pbg-kota-bogor",
   "arahan": "Tahap membangun dan menambah gedung, termasuk site plan kompleks.",
   "status": "planned",
-  "mencakup_judul_lama": 9
+  "mencakup_judul_lama": 9,
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-sukaraja-perumahan-gudang-dan-tempat-usaha",
@@ -1896,37 +1858,8 @@
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Satu halaman untuk PBG, SLF, dan IMB lama di wilayah ini. Wajib memuat bahan khas: tata ruang, kondisi lahan, jenis bangunan yang banyak dibangun. Bila tidak ada bahan khas, tandai skipped..",
   "status": "planned",
-  "mencakup_judul_lama": 3
- },
- {
-  "slug": "bangunan-di-sempadan-sungai-atau-jalan-di-bogor-bisakah-izinnya-diurus",
-  "title": "Bangunan di Sempadan Sungai atau Jalan di Bogor: Bisakah Izinnya Diurus?",
-  "keyword": "bangunan di sempadan",
-  "prioritas": 5,
-  "kata_kunci_prioritas": "konsultan legalitas bangunan Bogor",
-  "halaman_utama": "/layanan/konsultasi-cek-dokumen",
-  "kecamatan": "",
-  "layanan": "PBG",
-  "jenis_bangunan": "Umum",
-  "cluster": "pbg-bogor",
-  "service_link": "/layanan/konsultasi-cek-dokumen",
-  "arahan": "Garis sempadan, cek peta, dan pilihan penyesuaian. Jawaban jujur bila tidak bisa.",
-  "status": "planned"
- },
- {
-  "slug": "akses-difabel-untuk-slf-ramp-toilet-dan-parkir",
-  "title": "Akses Difabel untuk SLF: Ramp, Toilet, dan Parkir",
-  "keyword": "akses difabel untuk SLF",
-  "prioritas": 6,
-  "kata_kunci_prioritas": "jasa pengurusan sertifikat laik fungsi",
-  "halaman_utama": "/layanan/slf-sertifikat-laik-fungsi",
-  "kecamatan": "",
-  "layanan": "SLF",
-  "jenis_bangunan": "Umum",
-  "cluster": "slf-bogor",
-  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
-  "arahan": "Permen PUPR 14/PRT/M/2017, cek masih berlaku.",
-  "status": "planned"
+  "mencakup_judul_lama": 3,
+  "peran": "utama"
  },
  {
   "slug": "biaya-pbg-rumah-kos-di-bogor-jumlah-kamar-dan-perubahan-fungsi",
@@ -1941,7 +1874,8 @@
   "cluster": "pbg-bogor",
   "service_link": "/pbg-kota-bogor",
   "arahan": "Tanpa angka.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "slf-pabrik-citeureup-dan-klapanunggal-bangunan-berat-dan-area-mesin",
@@ -1957,7 +1891,8 @@
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Harus ada bahan khas wilayah. Tautkan ke SLF cold storage Citeureup.",
   "status": "planned",
-  "mencakup_judul_lama": 3
+  "mencakup_judul_lama": 3,
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-rumah-ibadah-di-bogor-masjid-musala-dan-gereja",
@@ -1973,7 +1908,8 @@
   "service_link": "/pbg-kota-bogor",
   "arahan": "Netral antar agama. Aturan pendirian rumah ibadah dan keringanan retribusi, cek teksnya. Beda dari PBG masjid Ciawi.",
   "status": "planned",
-  "mencakup_judul_lama": 38
+  "mencakup_judul_lama": 38,
+  "peran": "utama"
  },
  {
   "slug": "cek-nomor-imb-di-bogor-cara-mencocokkan-arsip-dan-keaslian-izin",
@@ -1988,7 +1924,8 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/konsultasi-cek-dokumen",
   "arahan": "Cara menanyakan arsip ke instansi. Beda dari cek IMB rumah sebelum membeli.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "perpanjangan-slf-restoran-dan-kafe-dapur-gas-dan-jalur-keluar",
@@ -2003,7 +1940,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/perpanjangan-slf",
   "arahan": "Pemeriksaan ulang setelah tata ruang berubah.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-ciawi-rumah-rumah-makan-dan-penginapan-di-jalur-puncak",
@@ -2019,7 +1957,8 @@
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Satu halaman untuk PBG, SLF, dan IMB lama di wilayah ini. Wajib memuat bahan khas: tata ruang, kondisi lahan, jenis bangunan yang banyak dibangun. Bila tidak ada bahan khas, tandai skipped..",
   "status": "planned",
-  "mencakup_judul_lama": 3
+  "mencakup_judul_lama": 3,
+  "peran": "utama"
  },
  {
   "slug": "jasa-slf-rumah-ibadah-di-bogor-masjid-musala-dan-gereja",
@@ -2035,7 +1974,8 @@
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Netral antar agama. Beda dari SLF masjid Bojonggede.",
   "status": "planned",
-  "mencakup_judul_lama": 38
+  "mencakup_judul_lama": 38,
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-kontrakan-di-bogor-petak-ventilasi-dan-sempadan",
@@ -2051,7 +1991,8 @@
   "service_link": "/pbg-kota-bogor",
   "arahan": "Rumah petak sewa. Beda dari rumah kos.",
   "status": "planned",
-  "mencakup_judul_lama": 6
+  "mencakup_judul_lama": 6,
+  "peran": "utama"
  },
  {
   "slug": "legalitas-bangunan-sekolah-dan-yayasan-di-bogor-izin-tiap-gedung",
@@ -2066,7 +2007,8 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/konsultasi-cek-dokumen",
   "arahan": "Kompleks yang gedungnya dibangun bertahap.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "sertifikat-laik-fungsi-setelah-renovasi-perlu-baru-atau-tetap-berlaku",
@@ -2081,7 +2023,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Beda dari perpanjangan SLF setelah renovasi: SLF masih berlaku saat bangunan diubah.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-ciomas-dan-tamansari-perumahan-dan-lahan-kaki-gunung-salak",
@@ -2097,7 +2040,8 @@
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Satu halaman untuk PBG, SLF, dan IMB lama di wilayah ini. Wajib memuat bahan khas: tata ruang, kondisi lahan, jenis bangunan yang banyak dibangun. Bila tidak ada bahan khas, tandai skipped..",
   "status": "planned",
-  "mencakup_judul_lama": 5
+  "mencakup_judul_lama": 5,
+  "peran": "utama"
  },
  {
   "slug": "slf-bangunan-eksisting-di-bogor-ukur-ulang-uji-dan-perbaikan",
@@ -2113,7 +2057,8 @@
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Gedung lama yang punya IMB atau PBG. Yang belum punya izin dibahas di SLF tanpa PBG.",
   "status": "planned",
-  "mencakup_judul_lama": 20
+  "mencakup_judul_lama": 20,
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-glamping-di-bogor-bangunan-permanen-dek-dan-fasilitas-bersama",
@@ -2129,7 +2074,8 @@
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Bagian mana yang termasuk bangunan gedung. Tautkan ke SLF villa dan glamping.",
   "status": "planned",
-  "mencakup_judul_lama": 8
+  "mencakup_judul_lama": 8,
+  "peran": "utama"
  },
  {
   "slug": "pemeriksaan-slf-hotel-ballroom-dapur-dan-kolam-renang",
@@ -2144,7 +2090,8 @@
   "cluster": "slf-hotel",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Daftar periksa per area untuk pengelola. Jangan mengulang panduan utama.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "pecah-imb-perumahan-dari-izin-induk-pengembang-ke-pemilik-rumah",
@@ -2159,7 +2106,8 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/konsultasi-cek-dokumen",
   "arahan": "IMB induk, salinan untuk pemilik unit, dan renovasi rumah di perumahan.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "perpanjangan-slf-mal-dan-pusat-belanja-koordinasi-dengan-penyewa",
@@ -2174,22 +2122,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/perpanjangan-slf",
   "arahan": "Area bersama dan area penyewa.",
-  "status": "planned"
- },
- {
-  "slug": "skrd-pbg-arti-tagihan-retribusi-dan-cara-membayarnya",
-  "title": "SKRD PBG: Arti Tagihan Retribusi dan Cara Membayarnya",
-  "keyword": "SKRD PBG",
-  "prioritas": 8,
-  "kata_kunci_prioritas": "biaya PBG Kota Bogor",
-  "halaman_utama": "/artikel/biaya-pbg-kota-bogor",
-  "kecamatan": "",
-  "layanan": "PBG",
-  "jenis_bangunan": "Umum",
-  "cluster": "pbg-bogor",
-  "service_link": "/pbg-kota-bogor",
-  "arahan": "Pembayaran hanya ke kas daerah. Cara mengenali tagihan yang tidak resmi.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-kemang-bogor-dan-rancabungur-rumah-ruko-dan-gudang",
@@ -2205,7 +2139,8 @@
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Satu halaman untuk PBG, SLF, dan IMB lama di wilayah ini. Wajib memuat bahan khas: tata ruang, kondisi lahan, jenis bangunan yang banyak dibangun. Bila tidak ada bahan khas, tandai skipped..",
   "status": "planned",
-  "mencakup_judul_lama": 5
+  "mencakup_judul_lama": 5,
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-spbu-di-bogor-kanopi-tangki-dan-jarak-aman",
@@ -2221,27 +2156,13 @@
   "service_link": "/pbg-kota-bogor",
   "arahan": "Kanopi, kantor, tangki timbun, akses jalan.",
   "status": "planned",
-  "mencakup_judul_lama": 9
+  "mencakup_judul_lama": 9,
+  "peran": "utama"
  },
  {
-  "slug": "andalalin-dan-pbg-kapan-bangunan-perlu-analisis-lalu-lintas",
-  "title": "Andalalin dan PBG: Kapan Bangunan Perlu Analisis Lalu Lintas",
-  "keyword": "andalalin dan PBG",
-  "prioritas": 5,
-  "kata_kunci_prioritas": "konsultan legalitas bangunan Bogor",
-  "halaman_utama": "/layanan/konsultasi-cek-dokumen",
-  "kecamatan": "",
-  "layanan": "PBG",
-  "jenis_bangunan": "Umum",
-  "cluster": "pbg-bogor",
-  "service_link": "/layanan/konsultasi-cek-dokumen",
-  "arahan": "Peraturan Menteri Perhubungan yang berlaku. Kriteria ukuran, dicek dulu.",
-  "status": "planned"
- },
- {
-  "slug": "sanitasi-untuk-slf-air-bersih-air-limbah-dan-air-hujan",
-  "title": "Sanitasi untuk SLF: Air Bersih, Air Limbah, dan Air Hujan",
-  "keyword": "sanitasi untuk SLF",
+  "slug": "sertifikat-laik-fungsi-dan-kesehatan-bangunan-air-ventilasi-dan-cahaya",
+  "title": "Sertifikat Laik Fungsi dan Kesehatan Bangunan: Air, Ventilasi, dan Cahaya",
+  "keyword": "sertifikat laik fungsi dan kesehatan bangunan",
   "prioritas": 6,
   "kata_kunci_prioritas": "jasa pengurusan sertifikat laik fungsi",
   "halaman_utama": "/layanan/slf-sertifikat-laik-fungsi",
@@ -2250,8 +2171,9 @@
   "jenis_bangunan": "Umum",
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
-  "arahan": "Pemeriksaan kesehatan bangunan.",
-  "status": "planned"
+  "arahan": "Air bersih, air limbah, ventilasi, pencahayaan. Angka hanya dari SNI atau peraturan yang dicek.",
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-slf-spbu-di-bogor-kanopi-tangki-timbun-dan-proteksi-kebakaran",
@@ -2267,7 +2189,8 @@
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Bangunan, kanopi, dan alat pemadam.",
   "status": "planned",
-  "mencakup_judul_lama": 9
+  "mencakup_judul_lama": 9,
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-cigombong-caringin-dan-cijeruk-vila-rumah-dan-wisata",
@@ -2283,7 +2206,8 @@
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Satu halaman untuk PBG, SLF, dan IMB lama di wilayah ini. Wajib memuat bahan khas: tata ruang, kondisi lahan, jenis bangunan yang banyak dibangun. Bila tidak ada bahan khas, tandai skipped..",
   "status": "planned",
-  "mencakup_judul_lama": 6
+  "mencakup_judul_lama": 6,
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-bengkel-di-bogor-lantai-kerja-limbah-oli-dan-akses-kendaraan",
@@ -2299,7 +2223,8 @@
   "service_link": "/pbg-kota-bogor",
   "arahan": "Bengkel motor dan mobil. Tautkan ke PBG showroom.",
   "status": "planned",
-  "mencakup_judul_lama": 3
+  "mencakup_judul_lama": 3,
+  "peran": "utama"
  },
  {
   "slug": "imb-villa-dan-hotel-lama-di-puncak-cek-luas-fungsi-dan-lereng",
@@ -2314,7 +2239,8 @@
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Vila dan penginapan lama di Kabupaten Bogor.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "perpanjangan-slf-ruko-di-bogor-satu-unit-atau-satu-deret",
@@ -2329,7 +2255,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/perpanjangan-slf",
   "arahan": "Siapa mengurus bila ruko milik banyak orang.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-slf-kampus-di-bogor-gedung-kuliah-laboratorium-dan-asrama",
@@ -2345,7 +2272,8 @@
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Banyak gedung dalam satu kompleks.",
   "status": "planned",
-  "mencakup_judul_lama": 3
+  "mencakup_judul_lama": 3,
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-jonggol-cariu-dan-sukamakmur-perumahan-dan-lahan-luas",
@@ -2361,7 +2289,8 @@
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Satu halaman untuk PBG, SLF, dan IMB lama di wilayah ini. Wajib memuat bahan khas: tata ruang, kondisi lahan, jenis bangunan yang banyak dibangun. Bila tidak ada bahan khas, tandai skipped., termasuk Tanjungsari.",
   "status": "planned",
-  "mencakup_judul_lama": 8
+  "mencakup_judul_lama": 8,
+  "peran": "utama"
  },
  {
   "slug": "slf-bangunan-campuran-toko-kantor-dan-hunian-dalam-satu-gedung",
@@ -2376,7 +2305,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Pemisahan fungsi, jalur keluar, satu atau beberapa pengelola.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "legalitas-perumahan-di-bogor-yang-dicek-pembeli-dan-pengembang",
@@ -2391,22 +2321,8 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/konsultasi-cek-dokumen",
   "arahan": "Site plan, izin induk, dan izin per unit.",
-  "status": "planned"
- },
- {
-  "slug": "penangkal-petir-untuk-slf-bangunan-yang-memerlukan-dan-cara-ujinya",
-  "title": "Penangkal Petir untuk SLF: Bangunan yang Memerlukan dan Cara Ujinya",
-  "keyword": "penangkal petir untuk SLF",
-  "prioritas": 6,
-  "kata_kunci_prioritas": "jasa pengurusan sertifikat laik fungsi",
-  "halaman_utama": "/layanan/slf-sertifikat-laik-fungsi",
-  "kecamatan": "",
-  "layanan": "SLF",
-  "jenis_bangunan": "Umum",
-  "cluster": "slf-bogor",
-  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
-  "arahan": "Bogor sering petir, cek data BMKG dan SNI.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-cold-storage-di-bogor-panel-dingin-lantai-dan-daya-listrik",
@@ -2422,7 +2338,8 @@
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Tahap membangun. SLF cold storage sudah punya artikel Citeureup.",
   "status": "planned",
-  "mencakup_judul_lama": 6
+  "mencakup_judul_lama": 6,
+  "peran": "utama"
  },
  {
   "slug": "biaya-pbg-hotel-dan-villa-di-bogor-gambar-kajian-dan-retribusi",
@@ -2437,7 +2354,8 @@
   "cluster": "pbg-bogor",
   "service_link": "/pbg-kota-bogor",
   "arahan": "Tanpa angka.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-slf-bengkel-dan-showroom-di-bogor-ventilasi-oli-dan-listrik",
@@ -2453,7 +2371,8 @@
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Bengkel dan ruang pamer kendaraan.",
   "status": "planned",
-  "mencakup_judul_lama": 4
+  "mencakup_judul_lama": 4,
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-parung-panjang-dan-rumpin-perumahan-ruko-dan-gudang",
@@ -2469,7 +2388,8 @@
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Satu halaman untuk PBG, SLF, dan IMB lama di wilayah ini. Wajib memuat bahan khas: tata ruang, kondisi lahan, jenis bangunan yang banyak dibangun. Bila tidak ada bahan khas, tandai skipped., termasuk Tenjo.",
   "status": "planned",
-  "mencakup_judul_lama": 6
+  "mencakup_judul_lama": 6,
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-kampus-di-bogor-gedung-kuliah-laboratorium-dan-site-plan",
@@ -2485,7 +2405,8 @@
   "service_link": "/pbg-kota-bogor",
   "arahan": "Kompleks beberapa gedung dan pentahapan izin.",
   "status": "planned",
-  "mencakup_judul_lama": 4
+  "mencakup_judul_lama": 4,
+  "peran": "utama"
  },
  {
   "slug": "imb-kantor-lama-di-bogor-kapan-cukup-dan-kapan-perlu-pbg",
@@ -2500,7 +2421,8 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/pbg-bangunan-sudah-berdiri",
   "arahan": "Ganti sekat, tambah lantai, ganti fungsi.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "perpanjangan-slf-apartemen-tugas-pengelola-dan-penghuni",
@@ -2515,7 +2437,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/perpanjangan-slf",
   "arahan": "Peran perhimpunan pemilik dan pengelola.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "slf-gudang-bahan-berbahaya-sekat-ventilasi-dan-pemadam",
@@ -2530,7 +2453,8 @@
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Penyimpanan bahan kimia dan mudah terbakar. Beda dari SLF gudang Bogor. Tetap umum, tanpa rincian bahan.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-leuwiliang-dan-cibungbulang-ruko-rumah-dan-fasilitas-umum",
@@ -2546,7 +2470,8 @@
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Satu halaman untuk PBG, SLF, dan IMB lama di wilayah ini. Wajib memuat bahan khas: tata ruang, kondisi lahan, jenis bangunan yang banyak dibangun. Bila tidak ada bahan khas, tandai skipped. barat, termasuk Pamijahan, Leuwisadeng, Tenjolaya.",
   "status": "planned",
-  "mencakup_judul_lama": 10
+  "mencakup_judul_lama": 10,
+  "peran": "utama"
  },
  {
   "slug": "dokumen-legalitas-bangunan-arsip-yang-perlu-disimpan-pemilik",
@@ -2561,22 +2486,8 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/konsultasi-cek-dokumen",
   "arahan": "Daftar arsip dan masa berlakunya.",
-  "status": "planned"
- },
- {
-  "slug": "retak-bangunan-saat-pemeriksaan-slf-mana-yang-perlu-ditangani-dulu",
-  "title": "Retak Bangunan saat Pemeriksaan SLF: Mana yang Perlu Ditangani Dulu",
-  "keyword": "retak bangunan saat pemeriksaan SLF",
-  "prioritas": 6,
-  "kata_kunci_prioritas": "jasa pengurusan sertifikat laik fungsi",
-  "halaman_utama": "/layanan/slf-sertifikat-laik-fungsi",
-  "kecamatan": "",
-  "layanan": "SLF",
-  "jenis_bangunan": "Umum",
-  "cluster": "slf-bogor",
-  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
-  "arahan": "Retak plester, retak struktur, dan kapan perlu uji.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-pusat-perbelanjaan-di-bogor-mal-pasar-dan-toko-besar",
@@ -2592,7 +2503,8 @@
   "service_link": "/pbg-kota-bogor",
   "arahan": "Arus pengunjung, parkir, proteksi kebakaran sejak gambar. Termasuk pasar.",
   "status": "planned",
-  "mencakup_judul_lama": 5
+  "mencakup_judul_lama": 5,
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-jasinga-cigudeg-dan-nanggung-rumah-dan-bangunan-usaha",
@@ -2608,7 +2520,8 @@
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Satu halaman untuk PBG, SLF, dan IMB lama di wilayah ini. Wajib memuat bahan khas: tata ruang, kondisi lahan, jenis bangunan yang banyak dibangun. Bila tidak ada bahan khas, tandai skipped. barat jauh, termasuk Sukajaya.",
   "status": "planned",
-  "mencakup_judul_lama": 8
+  "mencakup_judul_lama": 8,
+  "peran": "utama"
  },
  {
   "slug": "jasa-slf-apartemen-di-bogor-lift-tangga-darurat-dan-hidran",
@@ -2624,7 +2537,8 @@
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "SLF pertama sebelum serah terima unit.",
   "status": "planned",
-  "mencakup_judul_lama": 1
+  "mencakup_judul_lama": 1,
+  "peran": "utama"
  },
  {
   "slug": "survei-slf-persiapan-pemilik-sebelum-tim-pemeriksa-datang",
@@ -2639,7 +2553,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Daftar persiapan yang bisa dicentang: akses ruang, dokumen, petugas pendamping.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "biaya-pbg-kantor-di-bogor-bangunan-baru-dan-rumah-kantor",
@@ -2654,7 +2569,8 @@
   "cluster": "pbg-bogor",
   "service_link": "/pbg-kota-bogor",
   "arahan": "Tanpa angka.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-apartemen-di-bogor-struktur-tinggi-lift-dan-parkir",
@@ -2670,7 +2586,8 @@
   "service_link": "/pbg-kota-bogor",
   "arahan": "Bangunan tinggi, penyelidikan tanah, evakuasi.",
   "status": "planned",
-  "mencakup_judul_lama": 1
+  "mencakup_judul_lama": 1,
+  "peran": "utama"
  },
  {
   "slug": "imb-sekolah-dan-rumah-ibadah-lama-di-bogor-izin-untuk-gedung-tambahan",
@@ -2685,7 +2602,8 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/pbg-bangunan-sudah-berdiri",
   "arahan": "Yayasan dengan gedung yang bertambah bertahap.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "perpanjangan-slf-rumah-kos-tangga-listrik-kamar-dan-alat-pemadam",
@@ -2700,7 +2618,8 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/perpanjangan-slf",
   "arahan": "Kos bertingkat dan kos besar.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "legalitas-rumah-kos-di-bogor-izin-bangunan-sebelum-menerima-penghuni",
@@ -2715,22 +2634,8 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/konsultasi-cek-dokumen",
   "arahan": "Urutan izin, bukan teknis bangunan.",
-  "status": "planned"
- },
- {
-  "slug": "ventilasi-dan-pencahayaan-untuk-slf-ukuran-dan-cara-memeriksanya",
-  "title": "Ventilasi dan Pencahayaan untuk SLF: Ukuran dan Cara Memeriksanya",
-  "keyword": "ventilasi dan pencahayaan untuk SLF",
-  "prioritas": 6,
-  "kata_kunci_prioritas": "jasa pengurusan sertifikat laik fungsi",
-  "halaman_utama": "/layanan/slf-sertifikat-laik-fungsi",
-  "kecamatan": "",
-  "layanan": "SLF",
-  "jenis_bangunan": "Umum",
-  "cluster": "slf-bogor",
-  "service_link": "/layanan/slf-sertifikat-laik-fungsi",
-  "arahan": "Angka hanya dari SNI atau peraturan yang dicek.",
-  "status": "planned"
+  "status": "planned",
+  "peran": "utama"
  },
  {
   "slug": "jasa-pbg-gedung-olahraga-di-bogor-lapangan-kolam-renang-dan-tribun",
@@ -2746,7 +2651,8 @@
   "service_link": "/pbg-kota-bogor",
   "arahan": "Lapangan tertutup, kolam renang umum, tribun penonton.",
   "status": "planned",
-  "mencakup_judul_lama": 2
+  "mencakup_judul_lama": 2,
+  "peran": "utama"
  },
  {
   "slug": "jasa-slf-gedung-olahraga-di-bogor-atap-bentang-lebar-dan-kolam-renang",
@@ -2762,7 +2668,184 @@
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Lapangan tertutup, kolam renang umum, tribun.",
   "status": "planned",
-  "mencakup_judul_lama": 2
+  "mencakup_judul_lama": 2,
+  "peran": "utama"
+ },
+ {
+  "slug": "pbg-dikembalikan-simbg-arti-catatan-pemeriksa-dan-cara-memperbaikinya",
+  "title": "PBG Dikembalikan SIMBG: Arti Catatan Pemeriksa dan Cara Memperbaikinya",
+  "keyword": "PBG dikembalikan SIMBG",
+  "prioritas": 1,
+  "kata_kunci_prioritas": "jasa PBG Bogor",
+  "halaman_utama": "/pbg-kota-bogor",
+  "kecamatan": "",
+  "layanan": "PBG",
+  "jenis_bangunan": "Umum",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "arahan": "Untuk pemohon yang sedang macet. Jenis catatan arsitektur, struktur, MEP, dan tata ruang. Jangan menulis seolah mewakili pemeriksa atau dinas.",
+  "status": "planned",
+  "peran": "pendukung"
+ },
+ {
+  "slug": "pemeriksaan-berkala-bangunan-gedung-untuk-perpanjangan-slf",
+  "title": "Pemeriksaan Berkala Bangunan Gedung untuk Perpanjangan SLF",
+  "keyword": "pemeriksaan berkala bangunan gedung",
+  "prioritas": 4,
+  "kata_kunci_prioritas": "perpanjangan SLF",
+  "halaman_utama": "/layanan/perpanjangan-slf",
+  "kecamatan": "",
+  "layanan": "SLF",
+  "jenis_bangunan": "Umum",
+  "cluster": "slf-bogor",
+  "service_link": "/layanan/perpanjangan-slf",
+  "arahan": "Beda pemeriksaan berkala, pemeliharaan, dan perawatan. Contoh jadwal tahunan pengelola.",
+  "status": "planned",
+  "peran": "pendukung"
+ },
+ {
+  "slug": "ubah-rumah-jadi-tempat-usaha-di-kota-bogor-kapan-wajib-pbg-perubahan",
+  "title": "Ubah Rumah Jadi Tempat Usaha di Kota Bogor: Kapan Wajib PBG Perubahan",
+  "keyword": "ubah rumah jadi tempat usaha",
+  "prioritas": 5,
+  "kata_kunci_prioritas": "konsultan legalitas bangunan Bogor",
+  "halaman_utama": "/layanan/konsultasi-cek-dokumen",
+  "kecamatan": "",
+  "layanan": "PBG",
+  "jenis_bangunan": "rumah tinggal",
+  "cluster": "pbg-bogor",
+  "service_link": "/layanan/konsultasi-cek-dokumen",
+  "arahan": "Perda 13/2025 Pasal 7 ayat (3): fungsi berubah lebih dari 20% luas lantai.",
+  "status": "planned",
+  "peran": "pendukung"
+ },
+ {
+  "slug": "pbg-untuk-kpr-dan-kredit-bank-dokumen-bangunan-yang-biasanya-diminta",
+  "title": "PBG untuk KPR dan Kredit Bank: Dokumen Bangunan yang Biasanya Diminta",
+  "keyword": "PBG untuk KPR",
+  "prioritas": 1,
+  "kata_kunci_prioritas": "jasa PBG Bogor",
+  "halaman_utama": "/pbg-kota-bogor",
+  "kecamatan": "",
+  "layanan": "PBG",
+  "jenis_bangunan": "rumah tinggal",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "arahan": "Pemilik yang diminta PBG oleh bank. Tegaskan persyaratan tiap bank berbeda.",
+  "status": "planned",
+  "peran": "pendukung"
+ },
+ {
+  "slug": "krk-kota-bogor-isi-kegunaan-dan-kapan-diperlukan-sebelum-pbg",
+  "title": "KRK Kota Bogor: Isi, Kegunaan, dan Kapan Diperlukan sebelum PBG",
+  "keyword": "KRK Kota Bogor",
+  "prioritas": 5,
+  "kata_kunci_prioritas": "konsultan legalitas bangunan Bogor",
+  "halaman_utama": "/layanan/konsultasi-cek-dokumen",
+  "kecamatan": "",
+  "layanan": "PBG",
+  "jenis_bangunan": "Umum",
+  "cluster": "pbg-bogor",
+  "service_link": "/layanan/konsultasi-cek-dokumen",
+  "arahan": "Cek istilah dan layanan yang masih berlaku di Kota Bogor.",
+  "status": "planned",
+  "peran": "pendukung"
+ },
+ {
+  "slug": "kkpr-untuk-bangunan-usaha-di-bogor-cek-lokasi-sebelum-membeli-lahan",
+  "title": "KKPR untuk Bangunan Usaha di Bogor: Cek Lokasi sebelum Membeli Lahan",
+  "keyword": "KKPR untuk bangunan usaha",
+  "prioritas": 5,
+  "kata_kunci_prioritas": "konsultan legalitas bangunan Bogor",
+  "halaman_utama": "/layanan/konsultasi-cek-dokumen",
+  "kecamatan": "",
+  "layanan": "PBG",
+  "jenis_bangunan": "Umum",
+  "cluster": "pbg-bogor",
+  "service_link": "/layanan/konsultasi-cek-dokumen",
+  "arahan": "KKPR menurut PP 28/2025 dan hubungannya dengan PBG.",
+  "status": "planned",
+  "peran": "pendukung"
+ },
+ {
+  "slug": "persetujuan-lingkungan-dan-pbg-kapan-sppl-ukl-upl-atau-amdal",
+  "title": "Persetujuan Lingkungan dan PBG: Kapan SPPL, UKL-UPL, atau AMDAL",
+  "keyword": "persetujuan lingkungan dan PBG",
+  "prioritas": 5,
+  "kata_kunci_prioritas": "konsultan legalitas bangunan Bogor",
+  "halaman_utama": "/layanan/konsultasi-cek-dokumen",
+  "kecamatan": "",
+  "layanan": "PBG",
+  "jenis_bangunan": "Umum",
+  "cluster": "pbg-bogor",
+  "service_link": "/layanan/konsultasi-cek-dokumen",
+  "arahan": "Cek PP 22/2021 dan PP 28/2025.",
+  "status": "planned",
+  "peran": "pendukung"
+ },
+ {
+  "slug": "pbg-gratis-untuk-mbr-di-bogor-siapa-yang-memenuhi-syarat",
+  "title": "PBG Gratis untuk MBR di Bogor: Siapa yang Memenuhi Syarat",
+  "keyword": "PBG gratis untuk MBR",
+  "prioritas": 8,
+  "kata_kunci_prioritas": "biaya PBG Kota Bogor",
+  "halaman_utama": "/artikel/biaya-pbg-kota-bogor",
+  "kecamatan": "",
+  "layanan": "PBG",
+  "jenis_bangunan": "rumah tinggal",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "arahan": "Keringanan retribusi. Cek perda dan perbup Kota serta Kabupaten.",
+  "status": "planned",
+  "peran": "pendukung"
+ },
+ {
+  "slug": "bangunan-di-sempadan-sungai-atau-jalan-di-bogor-bisakah-izinnya-diurus",
+  "title": "Bangunan di Sempadan Sungai atau Jalan di Bogor: Bisakah Izinnya Diurus?",
+  "keyword": "bangunan di sempadan",
+  "prioritas": 5,
+  "kata_kunci_prioritas": "konsultan legalitas bangunan Bogor",
+  "halaman_utama": "/layanan/konsultasi-cek-dokumen",
+  "kecamatan": "",
+  "layanan": "PBG",
+  "jenis_bangunan": "Umum",
+  "cluster": "pbg-bogor",
+  "service_link": "/layanan/konsultasi-cek-dokumen",
+  "arahan": "Garis sempadan, cek peta, dan pilihan penyesuaian. Jawaban jujur bila tidak bisa.",
+  "status": "planned",
+  "peran": "pendukung"
+ },
+ {
+  "slug": "skrd-pbg-arti-tagihan-retribusi-dan-cara-membayarnya",
+  "title": "SKRD PBG: Arti Tagihan Retribusi dan Cara Membayarnya",
+  "keyword": "SKRD PBG",
+  "prioritas": 8,
+  "kata_kunci_prioritas": "biaya PBG Kota Bogor",
+  "halaman_utama": "/artikel/biaya-pbg-kota-bogor",
+  "kecamatan": "",
+  "layanan": "PBG",
+  "jenis_bangunan": "Umum",
+  "cluster": "pbg-bogor",
+  "service_link": "/pbg-kota-bogor",
+  "arahan": "Pembayaran hanya ke kas daerah. Cara mengenali tagihan yang tidak resmi.",
+  "status": "planned",
+  "peran": "pendukung"
+ },
+ {
+  "slug": "andalalin-dan-pbg-kapan-bangunan-perlu-analisis-lalu-lintas",
+  "title": "Andalalin dan PBG: Kapan Bangunan Perlu Analisis Lalu Lintas",
+  "keyword": "andalalin dan PBG",
+  "prioritas": 5,
+  "kata_kunci_prioritas": "konsultan legalitas bangunan Bogor",
+  "halaman_utama": "/layanan/konsultasi-cek-dokumen",
+  "kecamatan": "",
+  "layanan": "PBG",
+  "jenis_bangunan": "Umum",
+  "cluster": "pbg-bogor",
+  "service_link": "/layanan/konsultasi-cek-dokumen",
+  "arahan": "Peraturan Menteri Perhubungan yang berlaku. Kriteria ukuran, dicek dulu.",
+  "status": "planned",
+  "peran": "pendukung"
  },
  {
   "slug": "pbg-menara-bts-dan-papan-reklame-di-bogor-prasarana-yang-perlu-izin",
@@ -2778,7 +2861,8 @@
   "service_link": "/pbg-kota-bogor",
   "arahan": "Prasarana bangunan gedung menurut PP 16/2021 dan aturan daerah.",
   "status": "planned",
-  "mencakup_judul_lama": 4
+  "mencakup_judul_lama": 4,
+  "peran": "pendukung"
  },
  {
   "slug": "pbg-renovasi-dan-tambah-lantai-di-kota-bogor",
