@@ -12,9 +12,10 @@
   "cluster": "pbg-bogor",
   "service_link": "/pbg-kota-bogor",
   "arahan": "Untuk pemilik rumah yang akan membangun. Jelaskan pekerjaan tiap tahap, apa yang diserahkan, dan kapan cukup diurus sendiri. Jangan mengulang daftar syarat (sudah ada di syarat-pbg-kota-bogor).",
-  "status": "planned",
+  "status": "published",
   "mencakup_judul_lama": 54,
-  "peran": "utama"
+  "peran": "utama",
+  "published": "2026-12-26"
  },
  {
   "slug": "syarat-slf-bogor-dan-cara-mengurusnya-untuk-bangunan-usaha",
@@ -29,9 +30,10 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Halaman syarat dan cara SLF tingkat umum, Kota dan Kabupaten dibedakan. Tautkan ke artikel SLF per jenis bangunan.",
-  "status": "planned",
+  "status": "published",
   "mencakup_judul_lama": 2,
-  "peran": "utama"
+  "peran": "utama",
+  "published": "2026-12-26"
  },
  {
   "slug": "rumah-belum-punya-imb-di-bogor-cara-mengurus-izinnya-sekarang",
@@ -46,8 +48,9 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/pbg-bangunan-sudah-berdiri",
   "arahan": "Rumah lama yang sudah dihuni. Jalur PBG bersamaan SLF (Perda Kota Bogor 13/2025 Pasal 15), ukur ulang, gambar, dan yang dicek pada struktur.",
-  "status": "planned",
-  "peran": "utama"
+  "status": "published",
+  "peran": "utama",
+  "published": "2026-12-26"
  },
  {
   "slug": "syarat-perpanjangan-slf-dokumen-pemeriksaan-dan-waktu-mulainya",
@@ -62,8 +65,9 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/perpanjangan-slf",
   "arahan": "Fokus pada berkas dan jadwal mundur dari tanggal habis. Jangan mengulang masa-berlaku-slf.",
-  "status": "planned",
-  "peran": "utama"
+  "status": "published",
+  "peran": "utama",
+  "published": "2026-12-26"
  },
  {
   "slug": "legalitas-bangunan-usaha-di-bogor-urutan-kkpr-pbg-dan-slf",
@@ -78,8 +82,9 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/konsultasi-cek-dokumen",
   "arahan": "Peta urutan izin bagi pelaku usaha, hubungan OSS dan SIMBG menurut PP 28/2025.",
-  "status": "planned",
-  "peran": "utama"
+  "status": "published",
+  "peran": "utama",
+  "published": "2026-12-26"
  },
  {
   "slug": "sertifikat-laik-fungsi-bangunan-baru-tugas-pemilik-kontraktor",
@@ -94,8 +99,9 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Siapa menyiapkan apa sebelum serah terima: gambar terbangun, hasil uji, surat pernyataan kelaikan fungsi.",
-  "status": "planned",
-  "peran": "utama"
+  "status": "published",
+  "peran": "utama",
+  "published": "2026-12-26"
  },
  {
   "slug": "jasa-slf-sekolah-di-bogor-gedung-tangga-dan-evakuasi-siswa",
@@ -110,9 +116,10 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Untuk yayasan dan kepala sekolah, tingkat Bogor. Beda dari artikel SLF sekolah Babakan Madang: bahas lingkup jasa, jadwal saat libur, dan gedung yang ditambah lantai.",
-  "status": "planned",
+  "status": "published",
   "mencakup_judul_lama": 35,
-  "peran": "utama"
+  "peran": "utama",
+  "published": "2026-12-26"
  },
  {
   "slug": "slf-kawasan-industri-di-kabupaten-bogor-tugas-pengelola-dan-penyewa",
@@ -127,8 +134,9 @@
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Siapa yang mengurus SLF: pengelola kawasan, pemilik gedung, atau penyewa. Beda dari artikel pabrik Cileungsi.",
-  "status": "planned",
-  "peran": "utama"
+  "status": "published",
+  "peran": "utama",
+  "published": "2026-12-26"
  },
  {
   "slug": "biaya-pbg-kabupaten-bogor-retribusi-keringanan-dan-biaya-jasa",
@@ -143,8 +151,9 @@
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Aturan Kabupaten saja (perda retribusi Kabupaten dan Perbup MBR). Tanpa angka rupiah. Beda dari biaya-pbg-kota-bogor.",
-  "status": "planned",
-  "peran": "utama"
+  "status": "published",
+  "peran": "utama",
+  "published": "2026-12-26"
  },
  {
   "slug": "perpanjangan-slf-hotel-di-bogor-tanpa-menutup-operasional",
@@ -159,8 +168,9 @@
   "cluster": "slf-hotel",
   "service_link": "/layanan/perpanjangan-slf",
   "arahan": "Jadwal per area, catatan pemeliharaan, uji fungsi. Tautkan ke artikel jasa SLF hotel (slf-hotel-panduan-lengkap-untuk-pengelola).",
-  "status": "planned",
-  "peran": "utama"
+  "status": "published",
+  "peran": "utama",
+  "published": "2026-12-26"
  },
  {
   "slug": "jasa-pbg-ruko-bogor-cek-lahan-gambar-dan-pengajuan",

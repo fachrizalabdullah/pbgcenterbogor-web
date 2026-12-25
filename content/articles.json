@@ -214,5 +214,65 @@
   "title": "Syarat SLF Kantor di Cibinong, Kabupaten Bogor",
   "cluster": "slf-kab-bogor",
   "date": "2026-12-23"
+ },
+ {
+  "slug": "jasa-pbg-rumah-tinggal-bogor-pekerjaan-dari-survei-sampai-terbit",
+  "title": "Jasa PBG Rumah Tinggal Bogor: Pekerjaan dari Survei sampai Terbit",
+  "cluster": "pbg-bogor",
+  "date": "2026-12-26"
+ },
+ {
+  "slug": "syarat-slf-bogor-dan-cara-mengurusnya-untuk-bangunan-usaha",
+  "title": "Syarat SLF Bogor dan Cara Mengurusnya untuk Bangunan Usaha",
+  "cluster": "slf-bogor",
+  "date": "2026-12-26"
+ },
+ {
+  "slug": "rumah-belum-punya-imb-di-bogor-cara-mengurus-izinnya-sekarang",
+  "title": "Rumah Belum Punya IMB di Bogor: Cara Mengurus Izinnya Sekarang",
+  "cluster": "pbg-bogor",
+  "date": "2026-12-26"
+ },
+ {
+  "slug": "syarat-perpanjangan-slf-dokumen-pemeriksaan-dan-waktu-mulainya",
+  "title": "Syarat Perpanjangan SLF: Dokumen, Pemeriksaan, dan Waktu Mulainya",
+  "cluster": "slf-bogor",
+  "date": "2026-12-26"
+ },
+ {
+  "slug": "legalitas-bangunan-usaha-di-bogor-urutan-kkpr-pbg-dan-slf",
+  "title": "Legalitas Bangunan Usaha di Bogor: Urutan KKPR, PBG, dan SLF",
+  "cluster": "pbg-bogor",
+  "date": "2026-12-26"
+ },
+ {
+  "slug": "sertifikat-laik-fungsi-bangunan-baru-tugas-pemilik-kontraktor",
+  "title": "Sertifikat Laik Fungsi Bangunan Baru: Tugas Pemilik, Kontraktor, dan Pengawas",
+  "cluster": "slf-bogor",
+  "date": "2026-12-26"
+ },
+ {
+  "slug": "jasa-slf-sekolah-di-bogor-gedung-tangga-dan-evakuasi-siswa",
+  "title": "Jasa SLF Sekolah di Bogor: Gedung, Tangga, dan Evakuasi Siswa",
+  "cluster": "slf-bogor",
+  "date": "2026-12-26"
+ },
+ {
+  "slug": "slf-kawasan-industri-di-kabupaten-bogor-tugas-pengelola-dan-penyewa",
+  "title": "SLF Kawasan Industri di Kabupaten Bogor: Tugas Pengelola dan Penyewa",
+  "cluster": "slf-kab-bogor",
+  "date": "2026-12-26"
+ },
+ {
+  "slug": "biaya-pbg-kabupaten-bogor-retribusi-keringanan-dan-biaya-jasa",
+  "title": "Biaya PBG Kabupaten Bogor: Retribusi, Keringanan, dan Biaya Jasa",
+  "cluster": "pbg-kab-bogor",
+  "date": "2026-12-26"
+ },
+ {
+  "slug": "perpanjangan-slf-hotel-di-bogor-tanpa-menutup-operasional",
+  "title": "Perpanjangan SLF Hotel di Bogor Tanpa Menutup Operasional",
+  "cluster": "slf-hotel",
+  "date": "2026-12-26"
  }
 ]
