@@ -20,6 +20,9 @@ Artikel baru hanya untuk mendukung delapan kata kunci ini, karena pencarinya sud
 | 7 | jasa SLF hotel, SLF rumah sakit, jasa SLF sekolah, SLF kawasan industri | artikel per jenis bangunan |
 | 8 | biaya PBG Kota Bogor | /artikel/biaya-pbg-kota-bogor |
 
+- Pembagian fokus halaman (26 Des 2026, supaya halaman sendiri tidak saling bersaing): beranda memegang "jasa PBG Bogor", `/pbg-kota-bogor` memegang "jasa pengurusan PBG Bogor" dan "jasa IMB Bogor", `/layanan/slf-sertifikat-laik-fungsi` memegang "jasa SLF Bogor" dan "pengurusan sertifikat laik fungsi", sedangkan "konsultan SLF Bogor" dipegang `/artikel/memilih-konsultan-slf-kota-bogor` yang sudah di halaman 1 Google. Jangan mengubah judul keempat halaman itu tanpa permintaan pemilik.
+- Teks tautan ke halaman utama divariasikan secara wajar: "jasa pengurusan PBG Bogor", "jasa PBG Bogor", "jasa pengurusan IMB Bogor yang sekarang menjadi PBG", "jasa SLF Bogor", "jasa pengurusan SLF Bogor".
+- RDTR Kota Bogor: Pemkot menargetkan tiga RDTR lain (WP B, C, E) selesai tahun 2026. Cek status terbarunya sebelum menulis bahwa suatu kelurahan "belum punya RDTR".
 - Artikel membahas pertanyaan yang lebih khusus (`keyword`), bukan mengulang halaman utama. Kata kunci prioritas dipegang halaman utama: jangan memakainya sebagai judul artikel.
 - Setiap artikel wajib menautkan ke `halaman_utama` memakai teks tautan `kata_kunci_prioritas` (boleh disesuaikan supaya kalimatnya wajar), minimal satu kali di isi.
 - Ikuti `arahan` pada setiap judul: di situ tertulis sudut pandang dan artikel yang tidak boleh diulang.
