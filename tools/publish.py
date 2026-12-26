@@ -25,6 +25,7 @@ PLAN_DIR = ROOT / "plan" / "titles"  # daftar judul dipecah per 50 judul: plan/t
 WA = "https://wa.me/6285956584400?text="
 
 BANNED = [
+    (r"(survei|survey|pengukuran|kunjungan)[^.<]{0,40}(gratis|tanpa biaya)|(konsultasi dan|gratis) (survei|survey)", "yang gratis hanya konsultasi"),
     (r"\bRp\.?\s?\d", "angka rupiah (dilarang menampilkan harga)"),
     (r"\d+\s?(juta|jt|ribu|rb)\b", "nominal harga"),
     (r"\bresmi\s+(pemkot|pemerintah)", "klaim resmi pemerintah"),

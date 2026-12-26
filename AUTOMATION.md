@@ -48,6 +48,7 @@ Artikel baru hanya untuk mendukung delapan kata kunci ini, karena pencarinya sud
 - Bahasa Indonesia yang wajar dan jelas, 650-1100 kata, minimal 3 `<h2>`, contoh kasus nyata yang masuk akal, FAQ bila relevan.
 - Riset setiap artikel dengan pencarian web. Pastikan peraturan masih berlaku (contoh: Permenkes 40/2022 sudah dicabut Permenkes 6/2026). Sebut nomor pasal hanya bila sudah dicek di teks peraturan.
 - Rujukan resmi minimal 2 (peraturan.bpk.go.id, jdih, simbg.pu.go.id, oss.go.id, dpupr.kotabogor.go.id, bogorkab.go.id, kemenkes, dll.).
+- Yang gratis hanya konsultasi (keputusan pemilik 26 Des 2026). Jangan menulis survei, pengukuran, atau kunjungan lokasi gratis di halaman, artikel, maupun data terstruktur.
 - DILARANG: angka harga/biaya jasa atau rupiah apa pun; klaim "resmi Pemkot/Pemkab"/meniru pemerintah; janji "pasti terbit"/"dijamin"; testimoni atau jumlah klien fiktif; menyebut Instagram atau nama PT; menyebut nama pribadi pemilik; nomor 0813-8502-4120.
 - Artikel "biaya" membahas komponen biaya dan faktor penentu, tanpa angka.
 - Wajib tautan internal ke halaman layanan (`service_link`) dan 1-2 artikel terkait.
