@@ -185,10 +185,11 @@
   "cluster": "pbg-depok",
   "service_link": "/layanan/gambar-teknis-bangunan",
   "arahan": "Kota Depok diproses Pemkot Depok, jangan memakai Perda Kota atau Kabupaten Bogor. Riset aturan, dinas, dan tata ruang Kota Depok di sumber resmi. Jelaskan apa adanya bahwa kantor kami di Bogor Selatan dan melayani Depok.",
-  "status": "planned",
+  "status": "published",
   "mencakup_judul_lama": 0,
   "peran": "utama",
-  "permintaan": "pemilik 28 Des 2026"
+  "permintaan": "pemilik 28 Des 2026",
+  "published": "2026-12-29"
  },
  {
   "slug": "jasa-pbg-perumahan-bogor-untuk-pengembang-site-plan-sampai-unit",
@@ -203,10 +204,11 @@
   "cluster": "pbg-bogor",
   "service_link": "/pbg-kota-bogor",
   "arahan": "Pengembang kecil: urutan site plan, prasarana, PBG kolektif (PP 16/2021), dan SLF sebelum serah terima.",
-  "status": "planned",
+  "status": "published",
   "mencakup_judul_lama": 25,
   "peran": "utama",
-  "permintaan": "pemilik 28 Des 2026"
+  "permintaan": "pemilik 28 Des 2026",
+  "published": "2026-12-29"
  },
  {
   "slug": "jasa-audit-struktur-bangunan-bogor-kapan-perlu-dan-isinya",
@@ -221,10 +223,11 @@
   "cluster": "struktur-bogor",
   "service_link": "/layanan/hitung-struktur-bangunan",
   "arahan": "Untuk pemilik pabrik, hotel, dan gedung. Jelaskan tahap pemeriksaan visual, pengujian, dan analisis. JANGAN mengklaim kami punya alat uji, laboratorium, atau sertifikat: tulis bahwa kebutuhan uji dan pelaksananya ditentukan di penawaran. Beda dari artikel uji struktur untuk SLF.",
-  "status": "planned",
+  "status": "published",
   "mencakup_judul_lama": 0,
   "peran": "utama",
-  "permintaan": "pemilik 28 Des 2026"
+  "permintaan": "pemilik 28 Des 2026",
+  "published": "2026-12-29"
  },
  {
   "slug": "jasa-slf-spbu-di-bogor-kanopi-tangki-timbun-dan-proteksi-kebakaran",
@@ -239,10 +242,11 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Bangunan, kanopi, dan alat pemadam.",
-  "status": "planned",
+  "status": "published",
   "mencakup_judul_lama": 9,
   "peran": "utama",
-  "permintaan": "pemilik 28 Des 2026"
+  "permintaan": "pemilik 28 Des 2026",
+  "published": "2026-12-29"
  },
  {
   "slug": "perhitungan-struktur-untuk-pbg-isi-laporan-yang-diperiksa",
@@ -257,10 +261,11 @@
   "cluster": "struktur-bogor",
   "service_link": "/layanan/hitung-struktur-bangunan",
   "arahan": "Susunan laporan, data yang sering tidak cocok dengan gambar, dan cara memeriksanya sebelum diunggah. Jangan memberi contoh angka desain yang bisa ditiru mentah.",
-  "status": "planned",
+  "status": "published",
   "mencakup_judul_lama": 0,
   "peran": "utama",
-  "permintaan": "pemilik 28 Des 2026"
+  "permintaan": "pemilik 28 Des 2026",
+  "published": "2026-12-29"
  },
  {
   "slug": "jasa-pbg-pabrik-bogor-site-plan-dokumen-lingkungan-dan-struktur",
@@ -275,10 +280,11 @@
   "cluster": "pbg-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Pabrik baru dan perluasan di Kabupaten Bogor.",
-  "status": "planned",
+  "status": "published",
   "mencakup_judul_lama": 8,
   "peran": "utama",
-  "permintaan": "pemilik 28 Des 2026"
+  "permintaan": "pemilik 28 Des 2026",
+  "published": "2026-12-29"
  },
  {
   "slug": "jasa-hitung-struktur-rumah-tambah-lantai-di-bogor",
@@ -293,10 +299,11 @@
   "cluster": "struktur-bogor",
   "service_link": "/layanan/hitung-struktur-bangunan",
   "arahan": "Fokus memeriksa kolom dan fondasi lama, pilihan perkuatan, dan tanda bahaya. Izinnya cukup ditautkan ke artikel PBG renovasi dan tambah lantai.",
-  "status": "planned",
+  "status": "published",
   "mencakup_judul_lama": 0,
   "peran": "utama",
-  "permintaan": "pemilik 28 Des 2026"
+  "permintaan": "pemilik 28 Des 2026",
+  "published": "2026-12-29"
  },
  {
   "slug": "krk-kota-bogor-isi-kegunaan-dan-kapan-diperlukan-sebelum-pbg",
@@ -311,9 +318,10 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/konsultasi-cek-dokumen",
   "arahan": "Cek istilah dan layanan yang masih berlaku di Kota Bogor.",
-  "status": "planned",
+  "status": "published",
   "peran": "pendukung",
-  "permintaan": "pemilik 28 Des 2026"
+  "permintaan": "pemilik 28 Des 2026",
+  "published": "2026-12-29"
  },
  {
   "slug": "kkpr-untuk-bangunan-usaha-di-bogor-cek-lokasi-sebelum-membeli-lahan",
@@ -328,9 +336,10 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/konsultasi-cek-dokumen",
   "arahan": "KKPR menurut PP 28/2025 dan hubungannya dengan PBG.",
-  "status": "planned",
+  "status": "published",
   "peran": "pendukung",
-  "permintaan": "pemilik 28 Des 2026"
+  "permintaan": "pemilik 28 Des 2026",
+  "published": "2026-12-29"
  },
  {
   "slug": "jasa-hitung-struktur-gudang-baja-di-bogor",
@@ -345,10 +354,11 @@
   "cluster": "struktur-bogor",
   "service_link": "/layanan/hitung-struktur-bangunan",
   "arahan": "Bentang, rangka, sambungan, pengaku, angin, lantai beban rak dan forklift. Jangan mengulang syarat PBG gudang.",
-  "status": "planned",
+  "status": "published",
   "mencakup_judul_lama": 0,
   "peran": "utama",
-  "permintaan": "pemilik 28 Des 2026"
+  "permintaan": "pemilik 28 Des 2026",
+  "published": "2026-12-29"
  },
  {
   "slug": "gambar-terbangun-untuk-sertifikat-laik-fungsi-isi-dan-cara-membuatnya",
