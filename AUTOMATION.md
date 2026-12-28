@@ -7,7 +7,7 @@ Brand: PBG Center Bogor, konsultan swasta jasa PBG & SLF untuk seluruh Bogor: Ko
 - 10 artikel setiap 3 hari, langsung terbit ke branch `main` (tanpa pratinjau).
 
 ## Fokus prioritas (permintaan pemilik 24 Des 2026)
-Artikel baru hanya untuk mendukung delapan kata kunci ini, karena pencarinya sudah butuh jasa:
+Artikel baru hanya untuk mendukung kata kunci di tabel ini (nomor 9–13 ditambahkan atas permintaan pemilik 28 Des 2026 dan didahulukan), karena pencarinya sudah butuh jasa:
 
 | No | Kata kunci prioritas | Halaman utama |
 |---|---|---|
@@ -19,6 +19,11 @@ Artikel baru hanya untuk mendukung delapan kata kunci ini, karena pencarinya sud
 | 6 | jasa pengurusan sertifikat laik fungsi | /layanan/slf-sertifikat-laik-fungsi |
 | 7 | jasa SLF hotel, SLF rumah sakit, jasa SLF sekolah, SLF kawasan industri | artikel per jenis bangunan |
 | 8 | biaya PBG Kota Bogor | /artikel/biaya-pbg-kota-bogor |
+| 9 | jasa hitung struktur bangunan Bogor, jasa audit struktur bangunan Bogor | /layanan/hitung-struktur-bangunan |
+| 10 | jasa as built drawing Bogor | /layanan/as-built-drawing |
+| 11 | jasa gambar PBG Bogor, jasa gambar IMB Bogor | /layanan/gambar-teknis-bangunan |
+| 12 | jasa pengurusan PBG Depok | artikel PBG Depok |
+| 13 | SLF SPBU, PBG perumahan, PBG pabrik, pengurusan KRK dan KKPR | artikel per topik |
 
 - Pembagian fokus halaman (26 Des 2026, supaya halaman sendiri tidak saling bersaing): beranda memegang "jasa PBG Bogor", `/pbg-kota-bogor` memegang "jasa pengurusan PBG Bogor" dan "jasa IMB Bogor", `/layanan/slf-sertifikat-laik-fungsi` memegang "jasa SLF Bogor" dan "pengurusan sertifikat laik fungsi", sedangkan "konsultan SLF Bogor" dipegang `/artikel/memilih-konsultan-slf-kota-bogor` yang sudah di halaman 1 Google. Jangan mengubah judul keempat halaman itu tanpa permintaan pemilik.
 - Teks tautan ke halaman utama divariasikan secara wajar: "jasa pengurusan PBG Bogor", "jasa PBG Bogor", "jasa pengurusan IMB Bogor yang sekarang menjadi PBG", "jasa SLF Bogor", "jasa pengurusan SLF Bogor".
@@ -29,7 +34,7 @@ Artikel baru hanya untuk mendukung delapan kata kunci ini, karena pencarinya sud
 - Istilah IMB dipakai untuk menjawab pencari, tetapi jelaskan bahwa IMB baru tidak lagi diterbitkan dan izinnya sekarang PBG. Jangan menawarkan "pembuatan IMB".
 
 ## Memilih judul
-- `plan/titles/01.json` memuat 174 judul prioritas di bagian atas (berstatus `planned`, sudah diselang-seling antar prioritas). Ambil SESUAI URUTAN. Judul dengan `peran` "pendukung" ditaruh paling akhir karena kata kuncinya tidak memuat kata kunci prioritas.
+- `plan/titles/01.json` memuat judul prioritas di bagian atas; judul ber-`permintaan` "pemilik 28 Des 2026" didahulukan (berstatus `planned`, sudah diselang-seling antar prioritas). Ambil SESUAI URUTAN. Judul dengan `peran` "pendukung" ditaruh paling akhir karena kata kuncinya tidak memuat kata kunci prioritas.
 - 968 judul lama (jenis bangunan × kecamatan) sudah diubah ke kata kunci prioritas dan berstatus `diubah` (permintaan pemilik 24 Des 2026). `artikel_prioritas` menunjukkan artikel yang sekarang membahasnya. Jangan menulis judul `diubah` sebagai artikel sendiri.
 - Judul tingkat Bogor: artikel "jasa PBG ..." membahas membangun atau mengubah bangunan, artikel "SLF ..." membahas bangunan yang dipakai. Jangan mengulang isi pasangannya, cukup tautkan.
 - Judul "Biaya ..." hanya ditulis bila ada penjelasan yang khas untuk jenis bangunan itu. Bila isinya akan sama dengan artikel biaya lain, tandai `skipped` dengan alasan.
@@ -61,5 +66,7 @@ Artikel baru hanya untuk mendukung delapan kata kunci ini, karena pencarinya sud
 4. Kirim laporan ringkas ke pemilik: judul, URL, dan status.
 
 ## Wilayah
+- Bangunan di Kota Depok diproses Pemkot Depok. Jangan memakai aturan Bogor untuk Depok.
+- Audit dan uji struktur: jangan mengklaim punya alat uji, laboratorium, atau sertifikat tertentu sampai pemilik memastikannya.
 - Bangunan di Kota Bogor diproses Pemkot Bogor (Perda Kota Bogor 13/2025). Bangunan di Kabupaten Bogor diproses Pemkab Bogor (DPMPTSP Kab. Bogor; Perbup Bogor 56/2024 jo. Perbup 1/2025 soal pembebasan retribusi PBG bagi MBR). Jangan mencampur aturan Kota dan Kabupaten; cek peraturan Kabupaten Bogor terbaru sebelum mengutip.
 - Artikel Kabupaten Bogor menautkan ke /pbg-slf-kabupaten-bogor.
