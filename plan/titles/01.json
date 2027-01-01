@@ -373,9 +373,10 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/gambar-teknis-bangunan",
   "arahan": "As-built drawing dari pengukuran lapangan. Tautkan ke /layanan/as-built-drawing. Bahas khusus kebutuhan SLF, jangan mengulang halaman layanan itu.",
-  "status": "planned",
+  "status": "published",
   "peran": "utama",
-  "permintaan": "pemilik 28 Des 2026"
+  "permintaan": "pemilik 28 Des 2026",
+  "published": "2027-01-02"
  },
  {
   "slug": "biaya-gambar-pbg-arsitektur-struktur-dan-instalasi",
@@ -390,9 +391,10 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/gambar-teknis-bangunan",
   "arahan": "Tanpa angka. Yang membuat pekerjaan gambar bertambah.",
-  "status": "planned",
+  "status": "published",
   "peran": "utama",
-  "permintaan": "pemilik 28 Des 2026"
+  "permintaan": "pemilik 28 Des 2026",
+  "published": "2027-01-02"
  },
  {
   "slug": "jasa-pbg-spbu-di-bogor-kanopi-tangki-dan-jarak-aman",
@@ -407,10 +409,11 @@
   "cluster": "pbg-bogor",
   "service_link": "/pbg-kota-bogor",
   "arahan": "Kanopi, kantor, tangki timbun, akses jalan.",
-  "status": "planned",
+  "status": "published",
   "mencakup_judul_lama": 9,
   "peran": "utama",
-  "permintaan": "pemilik 28 Des 2026"
+  "permintaan": "pemilik 28 Des 2026",
+  "published": "2027-01-02"
  },
  {
   "slug": "uji-struktur-untuk-sertifikat-laik-fungsi-retak-hammer-test-dan-uji",
@@ -425,9 +428,10 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Retak plester dan retak struktur, kapan cukup visual, kapan perlu uji. Rujuk SNI yang masih berlaku. Tautkan ke artikel audit struktur bangunan.",
-  "status": "planned",
+  "status": "published",
   "peran": "utama",
-  "permintaan": "pemilik 28 Des 2026"
+  "permintaan": "pemilik 28 Des 2026",
+  "published": "2027-01-02"
  },
  {
   "slug": "jasa-slf-pabrik-bogor-mesin-hidran-dan-bangunan-tambahan",
@@ -442,10 +446,11 @@
   "cluster": "slf-kab-bogor",
   "service_link": "/pbg-slf-kabupaten-bogor",
   "arahan": "Tingkat Kabupaten. Beda dari SLF pabrik Cileungsi dan SLF kawasan industri.",
-  "status": "planned",
+  "status": "published",
   "mencakup_judul_lama": 3,
   "peran": "utama",
-  "permintaan": "pemilik 28 Des 2026"
+  "permintaan": "pemilik 28 Des 2026",
+  "published": "2027-01-02"
  },
  {
   "slug": "jasa-pbg-ruko-bogor-cek-lahan-gambar-dan-pengajuan",
@@ -460,9 +465,10 @@
   "cluster": "pbg-bogor",
   "service_link": "/pbg-kota-bogor",
   "arahan": "Ruko satu unit dan deret: sempadan, parkir, tangga, dinding bersama. Beda dari PBG ruko Bogor Tengah.",
-  "status": "planned",
+  "status": "published",
   "mencakup_judul_lama": 31,
-  "peran": "utama"
+  "peran": "utama",
+  "published": "2027-01-02"
  },
  {
   "slug": "biaya-slf-bogor-komponen-dan-faktor-yang-menentukan",
@@ -477,8 +483,9 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/slf-sertifikat-laik-fungsi",
   "arahan": "Tanpa angka. Komponen pekerjaan, uji tambahan, gambar ulang, dan cara membaca penawaran.",
-  "status": "planned",
-  "peran": "utama"
+  "status": "published",
+  "peran": "utama",
+  "published": "2027-01-02"
  },
  {
   "slug": "cek-imb-rumah-di-bogor-sebelum-membeli-yang-harus-dicocokkan",
@@ -493,8 +500,9 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/konsultasi-cek-dokumen",
   "arahan": "Sudut pembeli: keaslian, luas, lantai, fungsi, dan sempadan dibanding kondisi rumah.",
-  "status": "planned",
-  "peran": "utama"
+  "status": "published",
+  "peran": "utama",
+  "published": "2027-01-02"
  },
  {
   "slug": "slf-habis-masa-berlaku-risiko-dan-langkah-memperpanjangnya",
@@ -509,8 +517,9 @@
   "cluster": "slf-bogor",
   "service_link": "/layanan/perpanjangan-slf",
   "arahan": "Untuk yang sudah terlambat. Langkah pertama, prioritas perbaikan, dan dampaknya ke izin usaha.",
-  "status": "planned",
-  "peran": "utama"
+  "status": "published",
+  "peran": "utama",
+  "published": "2027-01-02"
  },
  {
   "slug": "cek-legalitas-bangunan-sebelum-membeli-atau-menyewa-gedung-usaha",
@@ -525,8 +534,9 @@
   "cluster": "pbg-bogor",
   "service_link": "/layanan/konsultasi-cek-dokumen",
   "arahan": "Gedung, ruko, dan gudang untuk usaha. Beda dari cek IMB rumah.",
-  "status": "planned",
-  "peran": "utama"
+  "status": "published",
+  "peran": "utama",
+  "published": "2027-01-02"
  },
  {
   "slug": "laporan-kajian-sertifikat-laik-fungsi-isi-daftar-simak",
